@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T11:47:51.813225+00:00",
+  "updated": "2026-11-28T20:05:19.794163+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "8-4",
@@ -374,7 +374,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-11-28T11:48:22.299485+00:00"
+    "checked_at": "2026-11-28T20:06:22.965143+00:00"
   },
   "resources": [
     {
@@ -2956,7 +2956,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-11-28T11:47:58.532388+00:00",
+    "source_checked_at": "2026-11-28T20:05:25.834190+00:00",
     "team_summary": [
       {
         "value": "8–4",
@@ -28221,6 +28221,6 @@
       "news": "https://www.google.com/search?q=Incarnate%20Word%20football/news"
     },
     "source": "ESPN team feed / official opponent athletics site",
-    "updated": "2026-11-28T11:47:58.532460+00:00"
+    "updated": "2026-11-28T20:05:25.834265+00:00"
   }
 }
