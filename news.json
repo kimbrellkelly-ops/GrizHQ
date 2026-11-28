@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T12:34:09.869266+00:00",
+  "updated": "2026-11-28T20:34:19.723053+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,36 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "HELLGATE HEART: Finch’s Griz legacy measured in far more than touchdowns",
+      "url": "https://skylinesportsmt.com/hellgate-heart-finchs-griz-legacy-measured-in-far-more-than-touchdowns/",
+      "date": "Nov. 28, 2026",
+      "published_at": "2026-11-28T17:01:41+00:00",
+      "description": "November 28, 2026 HELLGATE HEART: Finch’s Griz legacy measured in far more than touchdowns",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Ian-Finch-Senior-Spotlight-feature-1560x940-action-Brooks-Nuanez.jpg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Ian-Finch-Senior-Spotlight-feature-1560x940-action-Brooks-Nuanez.jpg"
+    },
+    {
+      "title": "ETERNAL ELI: Gillman’s loyalty makes him a Griz legend forever",
+      "url": "https://skylinesportsmt.com/eternal-eli-gillmans-loyalty-makes-him-a-griz-legend-forever/",
+      "date": "Nov. 28, 2026",
+      "published_at": "2026-11-28T17:00:00+00:00",
+      "description": "November 28, 2026 ETERNAL ELI: Gillman’s loyalty makes him a Griz legend forever",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-Senior-Spotlight-feature-1560x940-full-body.jpg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-Senior-Spotlight-feature-1560x940-full-body.jpg"
+    },
     {
       "title": "NO TIME FOR THE REARVIEW: Griz flush the Brawl, open playoffs against red-hot Incarnate Word",
       "url": "https://skylinesportsmt.com/no-time-for-the-rearview-griz-flush-the-brawl-open-playoffs-against-red-hot-incarnate-word/",
@@ -686,21 +716,6 @@
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/b/48/b48dc58c-2aaa-4761-ba0e-8585262a449d/6afab6e10c8a7.preview.jpg?crop=1762%2C925%2C1%2C127&resize=1200%2C630&order=crop%2Cresize"
     },
     {
-      "title": "HELLGATE HEART: Finch’s Griz legacy measured in far more than touchdowns",
-      "url": "https://skylinesportsmt.com/hellgate-heart-finchs-griz-legacy-measured-in-far-more-than-touchdowns/",
-      "date": "Nov. 19, 2026",
-      "published_at": "2026-11-19T08:03:41+00:00",
-      "description": "November 19, 2026 HELLGATE HEART: Finch’s Griz legacy measured in far more than touchdowns",
-      "source": "Skyline Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Ian-Finch-Senior-Spotlight-feature-1560x940-action-Brooks-Nuanez.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Ian-Finch-Senior-Spotlight-feature-1560x940-action-Brooks-Nuanez.jpg"
-    },
-    {
       "title": "Big Sky Breakdown: Jordan Tripp & Ty Gregorak on Brawl of the Wild legacies, the trenches & slowing down the Griz",
       "url": "https://skylinesportsmt.com/big-sky-breakdown-jordan-tripp-ty-gregorak-on-brawl-of-the-wild-legacies-the-trenches-slowing-down-the-griz/",
       "date": "Nov. 19, 2026",
@@ -1254,21 +1269,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/5e/65e45fe3-1ef0-415a-85b8-7e01f7c68946/6af7e86580246.preview.jpg?crop=657%2C345%2C0%2C10"
-    },
-    {
-      "title": "ETERNAL ELI: Gillman’s loyalty makes him a Griz legend forever",
-      "url": "https://skylinesportsmt.com/eternal-eli-gillmans-loyalty-makes-him-a-griz-legend-forever/",
-      "date": "Nov. 14, 2026",
-      "published_at": "2026-11-14T00:45:00+00:00",
-      "description": "November 13, 2026 ETERNAL ELI: Gillman’s loyalty makes him a Griz legend forever",
-      "source": "Skyline Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-Senior-Spotlight-feature-1560x940-full-body.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-Senior-Spotlight-feature-1560x940-full-body.jpg"
     },
     {
       "title": "3 questions: No. 12 Grizzlies host No. 21 Idaho State in massive showdown",
