@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-29T01:17:54.744492+00:00",
+  "updated": "2026-11-29T10:26:03.046479+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
-    "record": "8-4",
+    "record": "9-4",
     "conference_record": "6-3",
-    "streak": "L12"
+    "streak": "W13"
   },
   "next_game": {
-    "opponent": "Incarnate Word",
-    "date": "Nov 28 (Sat)",
-    "time": "6 PM",
-    "venue": "Washington-Grizzly Stadium, Missoula, Mont.",
+    "opponent": "#2 Tarleton State",
+    "date": "Dec 5 (Sat)",
+    "time": "2 PM (MT)",
+    "venue": "Away",
     "url": "https://gogriz.com/sports/football/schedule"
   },
   "schedule": [
@@ -114,8 +114,16 @@
       "date": "Nov 28 (Sat)",
       "opponent": "Incarnate Word",
       "location": "Home",
-      "result": "",
+      "result": "W 48-32",
       "time": "6 PM",
+      "conference": false
+    },
+    {
+      "date": "Dec 5 (Sat)",
+      "opponent": "#2 Tarleton State",
+      "location": "Away",
+      "result": "",
+      "time": "2 PM (MT)",
       "conference": false
     }
   ],
@@ -175,6 +183,12 @@
   ],
   "news": [
     {
+      "title": "Griz out-dual Cardinals, earn 48-32 playoff win",
+      "url": "https://gogriz.com/news/2026/11/29/football-griz-out-dual-cardinals-earn-48-32-playoff-win",
+      "date": "Sun, 29 Nov 2026 00:30:00 MST",
+      "description": "MISSOULA – Montana opened the FCS playoffs with a gritty, back-and-forth, 48-32 victory over Incarnate Word in the first meeting between the two programs Saturday at Washington-Gri"
+    },
+    {
       "title": "Gillman, King named league MVPs as 15 Grizzlies earn All-Big Sky honors",
       "url": "https://gogriz.com/news/2026/11/25/football-gillman-king-named-league-mvps-as-15-grizzlies-earn-all-big-sky-honors",
       "date": "Wed, 25 Nov 2026 12:44:00 MST",
@@ -215,12 +229,6 @@
       "url": "https://gogriz.com/news/2026/11/20/football-support-eli4payton",
       "date": "Fri, 20 Nov 2026 08:16:00 MST",
       "description": ""
-    },
-    {
-      "title": "Grizzly Athletics launches the 406 Fund to support Montana-born athletes",
-      "url": "https://gogriz.com/news/2026/11/19/football-grizzly-athletics-launches-the-406-fund-to-support-montana-born-athletes",
-      "date": "Thu, 19 Nov 2026 10:38:00 MST",
-      "description": "MISSOULA – Grizzly Athletics has launched the 406 Fund, a new giving campaign to invest in student-athletes from the state of Montana, helping keep Montana talent in-state."
     }
   ],
   "depth_chart": {
@@ -374,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-11-29T01:18:23.776437+00:00"
+    "checked_at": "2026-11-29T10:26:59.091250+00:00"
   },
   "resources": [
     {
@@ -2935,9 +2943,9 @@
     }
   ],
   "stats": {
-    "through": "Official cumulative source: https://gogriz.com/sports/football/stats/2026; pending box-score verification for 12 completed game(s)",
+    "through": "Official cumulative source: https://gogriz.com/sports/football/stats/2026; pending box-score verification for 13 completed game(s)",
     "coverage": {
-      "completed_games": 12,
+      "completed_games": 13,
       "verified_boxscores": 0,
       "source_of_truth": "https://gogriz.com/sports/football/stats/2026",
       "pending": [
@@ -2952,14 +2960,15 @@
         "Eastern Washington",
         "Portland State",
         "#21 Idaho State",
-        "#2 Montana State"
+        "#2 Montana State",
+        "Incarnate Word"
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-11-29T01:18:01.432458+00:00",
+    "source_checked_at": "2026-11-29T10:26:08.242670+00:00",
     "team_summary": [
       {
-        "value": "8–4",
+        "value": "9–4",
         "label": "RECORD",
         "note": "Official GoGriz 2026 schedule"
       },
@@ -3247,6 +3256,12 @@
         "week": "Wk 12",
         "opponent": "#2 Montana State",
         "result": "L 16-42",
+        "notes": "Official GoGriz schedule result"
+      },
+      {
+        "week": "Wk 13",
+        "opponent": "Incarnate Word",
+        "result": "W 48-32",
         "notes": "Official GoGriz schedule result"
       }
     ],
@@ -27737,13 +27752,13 @@
       "rank": 4,
       "team": "Montana *",
       "conference_record": "6-3",
-      "overall_record": "8-4",
-      "home": "6-1",
+      "overall_record": "9-4",
+      "home": "7-1",
       "away": "2-3",
       "conference_points": "358-277",
-      "points": "455-353",
+      "points": "503-385",
       "conference_streak": "L1",
-      "overall_streak": "L1",
+      "overall_streak": "W1",
       "schedule_url": "https://bigskyconf.com/schedule.aspx?schedule=2538"
     },
     {
@@ -27869,9 +27884,9 @@
       {
         "name": "Gillman,Eli",
         "school": "Montana",
-        "value": "1477",
-        "secondary": "19",
-        "rate": "123.1"
+        "value": "1598",
+        "secondary": "20",
+        "rate": "122.9"
       },
       {
         "name": "Chalk,Floyd",
@@ -27906,9 +27921,9 @@
       {
         "name": "Ah Yat,Keali'i",
         "school": "Montana",
-        "value": "3532",
-        "secondary": "31",
-        "rate": "294.3"
+        "value": "3830",
+        "secondary": "35",
+        "rate": "294.6"
       },
       {
         "name": "Bell,Nate",
@@ -27943,9 +27958,9 @@
       {
         "name": "Davis,Brooks",
         "school": "Montana",
-        "value": "1413",
+        "value": "1499",
         "secondary": "13",
-        "rate": "117.8"
+        "rate": "115.3"
       },
       {
         "name": "Kjar,Noah",
@@ -27980,9 +27995,9 @@
       {
         "name": "Gillman,Eli",
         "school": "Montana",
-        "value": "162",
-        "secondary": "27",
-        "rate": "13.5"
+        "value": "168",
+        "secondary": "28",
+        "rate": "12.9"
       },
       {
         "name": "Lindberg,Mason",
@@ -28056,7 +28071,7 @@
         "school": "Montana",
         "value": "72",
         "secondary": "",
-        "rate": ".79"
+        "rate": ".73"
       },
       {
         "name": "Murphy,Devin",
@@ -28134,7 +28149,7 @@
   ],
   "big_sky_players_of_week_updated": "2026-09-20T19:00:00Z",
   "next_opponent": {
-    "opponent": "Incarnate Word",
+    "opponent": "#2 Tarleton State",
     "record": "",
     "conferenceRecord": "",
     "location": "",
@@ -28144,7 +28159,7 @@
     "stats": {},
     "recent": [],
     "players": [],
-    "intel": "Incarnate Word is Montana's next scheduled opponent.",
+    "intel": "#2 Tarleton State is Montana's next scheduled opponent.",
     "facts": [
       [
         "UPCOMING",
@@ -28163,7 +28178,7 @@
         "Latest coverage"
       ]
     ],
-    "historyTitle": "MONTANA VS. INCARNATE WORD",
+    "historyTitle": "MONTANA VS. #2 TARLETON STATE",
     "historyText": "Official matchup history is available through the Griz game center.",
     "historyRecord": "",
     "historyRecordLabel": "Series history",
@@ -28172,22 +28187,22 @@
     "historyGames": [],
     "watch": [
       [
-        "What should Montana watch against Incarnate Word?",
+        "What should Montana watch against #2 Tarleton State?",
         "Use the latest official opponent schedule, stats and game film."
       ]
     ],
     "checklist": [
       [
         "Quarterback tendencies",
-        "Review Incarnate Word's recent quarterback and offensive production."
+        "Review #2 Tarleton State's recent quarterback and offensive production."
       ],
       [
         "Explosive plays",
-        "Track Incarnate Word's recent explosive runs and passes."
+        "Track #2 Tarleton State's recent explosive runs and passes."
       ],
       [
         "Third down",
-        "Check Incarnate Word's current third-down profile."
+        "Check #2 Tarleton State's current third-down profile."
       ],
       [
         "Special teams",
@@ -28213,14 +28228,14 @@
     ],
     "media": [],
     "resources": {
-      "official": "https://www.google.com/search?q=Incarnate%20Word%20football",
-      "roster": "https://www.google.com/search?q=Incarnate%20Word%20football/roster",
-      "stats": "https://www.google.com/search?q=Incarnate%20Word%20football/stats/2026",
-      "schedule": "https://www.google.com/search?q=Incarnate%20Word%20football/schedule/2026",
-      "coaches": "https://www.google.com/search?q=Incarnate%20Word%20football/coaches",
-      "news": "https://www.google.com/search?q=Incarnate%20Word%20football/news"
+      "official": "https://www.google.com/search?q=%232%20Tarleton%20State%20football",
+      "roster": "https://www.google.com/search?q=%232%20Tarleton%20State%20football/roster",
+      "stats": "https://www.google.com/search?q=%232%20Tarleton%20State%20football/stats/2026",
+      "schedule": "https://www.google.com/search?q=%232%20Tarleton%20State%20football/schedule/2026",
+      "coaches": "https://www.google.com/search?q=%232%20Tarleton%20State%20football/coaches",
+      "news": "https://www.google.com/search?q=%232%20Tarleton%20State%20football/news"
     },
     "source": "ESPN team feed / official opponent athletics site",
-    "updated": "2026-11-29T01:18:01.432531+00:00"
+    "updated": "2026-11-29T10:26:08.242750+00:00"
   }
 }
