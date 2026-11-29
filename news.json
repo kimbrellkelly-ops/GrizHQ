@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:25:50.813390+00:00",
+  "updated": "2026-11-29T18:02:38.513724+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,36 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "3 takeaways: Grizzlies show reasons for optimism, concern in first-round win",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/3-takeaways-grizzlies-show-reasons-for-optimism-concern-in-first-round-win/article_814ec6b7-b219-4b99-82d0-e5b8602561e3.html",
+      "date": "Nov. 29, 2026",
+      "published_at": "2026-11-29T13:00:00+00:00",
+      "description": "3 takeaways: Grizzlies show reasons for optimism, concern in first-round win",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/8/14/814ec6b7-b219-4b99-82d0-e5b8602561e3/6b0bf8eaa918f.preview.jpg?crop=1763%2C926%2C0%2C33&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/8/14/814ec6b7-b219-4b99-82d0-e5b8602561e3/6b0bf8eaa918f.preview.jpg?crop=1763%2C926%2C0%2C33&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "SATURDAY CIRCUS: Gillman brothers spark Griz past Incarnate Word, into the 2nd round of FCS playoffs",
+      "url": "https://skylinesportsmt.com/gillman-fireworks-monte-eli-spark-griz-past-incarnate-word-and-into-the-second-round/",
+      "date": "Nov. 29, 2026",
+      "published_at": "2026-11-29T07:33:22+00:00",
+      "description": "November 29, 2026 SATURDAY CIRCUS: Gillman brothers spark Griz past Incarnate Word, into the 2nd round of FCS playoffs",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Monte-Gillman-back-flip-into-the-endzone-after-kick-return-touchdown.jpeg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Monte-Gillman-back-flip-into-the-endzone-after-kick-return-touchdown.jpeg"
+    },
     {
       "title": "Griz out-dual Cardinals, earn 48-32 playoff win",
       "url": "https://gogriz.com/news/2026/11/29/football-griz-out-dual-cardinals-earn-48-32-playoff-win",
@@ -24,6 +54,21 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/28/20261128_FBvsCardinals_5438_jp.jpg"
+    },
+    {
+      "title": "Bobby Kennedy, Kade Boyd & Landon Ransom-Goelz after Montana’s 48-32 FCS playoff win over UIW",
+      "url": "https://skylinesportsmt.com/bobby-kennedy-kade-boyd-landon-ransom-goelz-after-montanas-48-32-fcs-playoff-win-over-uiw/",
+      "date": "Nov. 29, 2026",
+      "published_at": "2026-11-29T07:27:14+00:00",
+      "description": "November 29, 2026 Bobby Kennedy, Kade Boyd & Landon Ransom-Goelz after Montana’s 48-32 FCS playoff win over UIW",
+      "source": "Skyline Sports",
+      "badge": "GAME STORY",
+      "short": "GAME S",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Griz-vs-Incarnate-Word-postgame-press-conference.jpg",
+      "is_video": true,
+      "youtube_id": "LMps8WUiUhg",
+      "video_url": "https://www.youtube.com/watch?v=LMps8WUiUhg",
+      "video_thumbnail": "https://i.ytimg.com/vi/LMps8WUiUhg/hqdefault.jpg"
     },
     {
       "title": "Recap: No. 15 Grizzlies vault past Incarnate Word, flip into FCS second round",
@@ -1464,51 +1509,6 @@
       "youtube_id": "vmvHgVCa-Rg",
       "video_url": "https://www.youtube.com/watch?v=vmvHgVCa-Rg",
       "video_thumbnail": "https://i.ytimg.com/vi/vmvHgVCa-Rg/hqdefault.jpg"
-    },
-    {
-      "title": "Big Sky Breakdown: Jordan Tripp on Griz vs. Idaho State & knocking Jordan Cook off his spot",
-      "url": "https://skylinesportsmt.com/big-sky-breakdown-jordan-tripp-on-griz-vs-idaho-state-knocking-jordan-cook-off-his-spot/",
-      "date": "Nov. 11, 2026",
-      "published_at": "2026-11-11T23:30:34+00:00",
-      "description": "November 11, 2026 Big Sky Breakdown: Jordan Tripp on Griz vs. Idaho State & knocking Jordan Cook off his spot",
-      "source": "Skyline Sports",
-      "badge": "GAME DAY",
-      "short": "GAME D",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-touchdown-with-a-flailing-defender-Portland-State-at-Montana-Brooks-Nuanez.jpg",
-      "is_video": true,
-      "youtube_id": "JlGM65lIsRA",
-      "video_url": "https://www.youtube.com/watch?v=JlGM65lIsRA",
-      "video_thumbnail": "https://i.ytimg.com/vi/JlGM65lIsRA/hqdefault.jpg"
-    },
-    {
-      "title": "Grizzly bear deaths in GYE climb to modern record high for third straight year",
-      "url": "https://missoulian.com/news/state-regional/article_187436f0-3ba2-5ea1-a1c7-10ef41b6b036.html",
-      "date": "Nov. 11, 2026",
-      "published_at": "2026-11-11T23:17:00+00:00",
-      "description": "Grizzlies killed for harming livestock and bears that died from accidental causes like vehicle strikes contributed to the record. Illegal killings and natural deaths spiked as well.",
-      "source": "Missoulian",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/8/5d/85d93979-8d51-536b-a914-94b0991e626f/6af231350df15.image.jpg?resize=300%2C176",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/8/5d/85d93979-8d51-536b-a914-94b0991e626f/6af231350df15.image.jpg?resize=300%2C176"
-    },
-    {
-      "title": "Limited number of Native Griz helmet decals on sale now",
-      "url": "https://gogriz.com/news/2026/11/11/football-limited-number-of-native-griz-helmet-decals-on-sale-now",
-      "date": "Nov. 11, 2026",
-      "published_at": "2026-11-11T22:07:00+00:00",
-      "description": "Own a piece of Griz history!",
-      "source": "GoGriz",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/11/1.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/11/1.jpg"
     }
   ]
 }
