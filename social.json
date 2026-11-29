@@ -1,6 +1,32 @@
 {
-  "updated": "2026-11-29T10:51:42.468969+00:00",
+  "updated": "2026-11-29T18:57:52.396471+00:00",
   "posts": [
+    {
+      "title": "Bobby Kennedy, Kade Boyd & Landon Ransom-Goelz after Montana's 48-32 FCS playoff win over UIW",
+      "url": "https://www.youtube.com/watch?v=LMps8WUiUhg",
+      "image": "https://i.ytimg.com/vi/LMps8WUiUhg/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Nov. 29, 2026",
+      "platform": "youtube",
+      "youtube_id": "LMps8WUiUhg",
+      "published_at": "2026-11-29T00:00:00+00:00"
+    },
+    {
+      "title": "RELIVE the Brawl from yesterday in Bozeman as Montana State beat Montana 42-16.",
+      "url": "https://www.youtube.com/watch?v=k9_4L1M11qk",
+      "image": "https://i.ytimg.com/vi/k9_4L1M11qk/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Nov. 28, 2026",
+      "platform": "youtube",
+      "youtube_id": "k9_4L1M11qk",
+      "published_at": "2026-11-28T18:57:53.334258+00:00"
+    },
     {
       "title": "Big Sky Breakdown: Jordan Tripp on the Brawl of the Wild atmosphere, Montana's defense & the Griz pl",
       "url": "https://www.youtube.com/watch?v=_JZ3ek1U4iU",
@@ -52,19 +78,6 @@
       "platform": "youtube",
       "youtube_id": "Sc09djEveHs",
       "published_at": "2026-11-24T00:00:00+00:00"
-    },
-    {
-      "title": "RELIVE the Brawl from yesterday in Bozeman as Montana State beat Montana 42-16.",
-      "url": "https://www.youtube.com/watch?v=k9_4L1M11qk",
-      "image": "https://i.ytimg.com/vi/k9_4L1M11qk/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Nov. 22, 2026",
-      "platform": "youtube",
-      "youtube_id": "k9_4L1M11qk",
-      "published_at": "2026-11-22T13:40:54.325238+00:00"
     }
   ],
   "profiles": [
