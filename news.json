@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:34:19.723053+00:00",
+  "updated": "2026-11-29T01:38:43.060030+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,66 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "THE CAT-GRIZ GOAT: Why Justin Lamson tops a long line of rivalry quarterback greats",
+      "url": "https://skylinesportsmt.com/the-cat-griz-goat-why-justin-lamson-tops-a-long-line-of-rivalry-quarterback-greats/",
+      "date": "Nov. 29, 2026",
+      "published_at": "2026-11-29T01:00:00+00:00",
+      "description": "Thomas Stuber November 28, 2026 THE CAT-GRIZ GOAT: Why Justin Lamson tops a long line of rivalry quarterback greats Brian Ah Yat holds the passing records and Dave Dickenson was sterling in both of his rivalry games. But Montana… Read More",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2025/12/Justin-Lamson-throws-the-greatest-ball-in-Cat-Griz-history-on-3rd-20-huck-and-chuck-to-Taco-Dowler-scaled.jpeg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2025/12/Justin-Lamson-throws-the-greatest-ball-in-Cat-Griz-history-on-3rd-20-huck-and-chuck-to-Taco-Dowler-scaled.jpeg"
+    },
+    {
+      "title": "Live updates: No. 15 Montana Grizzlies host Incarnate Word in FCS playoffs",
+      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_fb0e3382-6e10-5253-b2f6-348bee8031f7.html",
+      "date": "Nov. 29, 2026",
+      "published_at": "2026-11-29T00:45:00+00:00",
+      "description": "15th-seeded Montana hosts Incarnate Word in the first round of the FCS playoffs in Missoula.",
+      "source": "Missoulian",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/4/c7/4c7a1dd4-d49a-503a-b2f3-a7d92be1aa41/6b0b75a483b51.image.jpg?resize=300%2C200",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/4/c7/4c7a1dd4-d49a-503a-b2f3-a7d92be1aa41/6b0b75a483b51.image.jpg?resize=300%2C200"
+    },
+    {
+      "title": "Live updates: No. 15 Montana Grizzlies host Incarnate Word in FCS playoffs",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-grizzlies-football-vs-incarnate-word-playoffs-live/article_ecf6d5a5-bfa7-4556-9d69-f68a38f0bd6e.html",
+      "date": "Nov. 29, 2026",
+      "published_at": "2026-11-29T00:45:00+00:00",
+      "description": "Live updates: No. 15 Montana Grizzlies host Incarnate Word in FCS playoffs",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/e/cf/ecf6d5a5-bfa7-4556-9d69-f68a38f0bd6e/6b0b7468802fd.preview.jpg?crop=1026%2C538%2C293%2C236",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/e/cf/ecf6d5a5-bfa7-4556-9d69-f68a38f0bd6e/6b0b7468802fd.preview.jpg?crop=1026%2C538%2C293%2C236"
+    },
+    {
+      "title": "Montana vs. Incarnate Word pregame",
+      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/image_4c7a1dd4-d49a-503a-b2f3-a7d92be1aa41.html",
+      "date": "Nov. 29, 2026",
+      "published_at": "2026-11-29T00:38:00+00:00",
+      "description": "Montana running back Eli Gillman (10) warms up prior to the Grizzlies' game against Incarnate Word in the first round of the FCS playoffs on Saturday at Washington-Grizzly Stadium in Missoula.",
+      "source": "Missoulian",
+      "badge": "GAME DAY",
+      "short": "GAME D",
+      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/4/c7/4c7a1dd4-d49a-503a-b2f3-a7d92be1aa41/6b0b75a483b51.image.jpg?resize=300%2C200",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/4/c7/4c7a1dd4-d49a-503a-b2f3-a7d92be1aa41/6b0b75a483b51.image.jpg?resize=300%2C200"
+    },
     {
       "title": "HELLGATE HEART: Finch’s Griz legacy measured in far more than touchdowns",
       "url": "https://skylinesportsmt.com/hellgate-heart-finchs-griz-legacy-measured-in-far-more-than-touchdowns/",
@@ -1449,66 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/0/e4/0e494773-dff5-4da4-b133-4a798e909da8/6af3fbe883f71.preview.jpg?crop=1679%2C881%2C84%2C58&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Griz host Bengals in pivotal top 25 showdown",
-      "url": "https://gogriz.com/news/2026/11/10/football-griz-host-bengals-in-pivotal-top-25-showdown",
-      "date": "Nov. 11, 2026",
-      "published_at": "2026-11-11T00:42:00+00:00",
-      "description": "Full of mojo following a historic day and a big beat-down of Portland State the Montana Grizzlies are back home for a second straight week looking to go on a run at the business end of the season as Idaho State pays a visit.",
-      "source": "GoGriz",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/7/20261107_montanavsportlandstate_189.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/7/20261107_montanavsportlandstate_189.jpg"
-    },
-    {
-      "title": "Griz OL Dyllan Drummond adjusting to Montana winter, enjoying season",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/griz-ol-dyllan-drummond-adjusting-to-montana-winter-enjoying-season/article_a0c819db-d992-4b26-95f7-69843988bd9e.html",
-      "date": "Nov. 10, 2026",
-      "published_at": "2026-11-10T16:00:00+00:00",
-      "description": "Griz OL Dyllan Drummond adjusting to Montana winter, enjoying season",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/ff/3ff92d5a-1312-4d8b-8e38-8b1481c9446b/6af23b0d96629.image.jpg?crop=1765%2C927%2C0%2C123&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/ff/3ff92d5a-1312-4d8b-8e38-8b1481c9446b/6af23b0d96629.image.jpg?crop=1765%2C927%2C0%2C123&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "WATCH – Montana’s Bobby Kennedy, Lucas Freitas & Sage Solapek on Portland State win, Idaho State",
-      "url": "https://skylinesportsmt.com/watch-montanas-bobby-kennedy-lucas-freitas-sage-solapek-on-portland-state-win-idaho-state/",
-      "date": "Nov. 10, 2026",
-      "published_at": "2026-11-10T01:49:51+00:00",
-      "description": "Colter Nuanez November 9, 2026 WATCH – Montana’s Bobby Kennedy, Lucas Freitas & Sage Solapek on Portland State win, Idaho State Montana head coach Bobby Kennedy, Lucas Freitas and Sage Solapek met with the media Monday to look back on the…",
-      "source": "Skyline Sports",
-      "badge": "INSIDER",
-      "short": "INSIDE",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-touchdown-with-a-flailing-defender-Portland-State-at-Montana-Brooks-Nuanez.jpg",
-      "is_video": true,
-      "youtube_id": "hxV48DmMBJQ",
-      "video_url": "https://www.youtube.com/watch?v=hxV48DmMBJQ",
-      "video_thumbnail": "https://i.ytimg.com/vi/hxV48DmMBJQ/hqdefault.jpg"
-    },
-    {
-      "title": "Big Sky Breakdown: Brooks & Colter on Eli Gillman’s historic Saturday & the Cats surviving Pocatello",
-      "url": "https://skylinesportsmt.com/big-sky-breakdown-brooks-colter-on-eli-gillmans-historic-saturday-the-cats-surviving-pocatello/",
-      "date": "Nov. 10, 2026",
-      "published_at": "2026-11-10T01:49:50+00:00",
-      "description": "November 9, 2026 Big Sky Breakdown: Brooks & Colter on Eli Gillman’s historic Saturday & the Cats surviving Pocatello",
-      "source": "Skyline Sports",
-      "badge": "ANALYSIS",
-      "short": "ANALYS",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-carries-the-ball-wide-Brooks-Nuanez.jpg",
-      "is_video": true,
-      "youtube_id": "cPDwwHkrpBA",
-      "video_url": "https://www.youtube.com/watch?v=cPDwwHkrpBA",
-      "video_thumbnail": "https://i.ytimg.com/vi/cPDwwHkrpBA/hqdefault.jpg"
     }
   ]
 }
