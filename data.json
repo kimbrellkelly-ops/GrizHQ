@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:05:19.794163+00:00",
+  "updated": "2026-11-29T01:17:54.744492+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "8-4",
@@ -374,7 +374,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-11-28T20:06:22.965143+00:00"
+    "checked_at": "2026-11-29T01:18:23.776437+00:00"
   },
   "resources": [
     {
@@ -2956,7 +2956,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-11-28T20:05:25.834190+00:00",
+    "source_checked_at": "2026-11-29T01:18:01.432458+00:00",
     "team_summary": [
       {
         "value": "8–4",
@@ -27711,26 +27711,26 @@
       "rank": 2,
       "team": "Weber State *",
       "conference_record": "7-2",
-      "overall_record": "8-4",
-      "home": "5-1",
+      "overall_record": "9-4",
+      "home": "6-1",
       "away": "3-3",
       "conference_points": "305-251",
-      "points": "417-370",
+      "points": "465-380",
       "conference_streak": "W3",
-      "overall_streak": "W3",
+      "overall_streak": "W4",
       "schedule_url": "https://bigskyconf.com/schedule.aspx?schedule=2546"
     },
     {
       "rank": 3,
       "team": "Northern Arizona *",
       "conference_record": "7-2",
-      "overall_record": "9-3",
-      "home": "5-1",
+      "overall_record": "10-3",
+      "home": "6-1",
       "away": "4-2",
       "conference_points": "301-243",
-      "points": "381-329",
+      "points": "430-345",
       "conference_streak": "W1",
-      "overall_streak": "W1",
+      "overall_streak": "W2",
       "schedule_url": "https://bigskyconf.com/schedule.aspx?schedule=2540"
     },
     {
@@ -27789,13 +27789,13 @@
       "rank": 8,
       "team": "Idaho State *",
       "conference_record": "4-5",
-      "overall_record": "7-5",
+      "overall_record": "7-6",
       "home": "4-3",
-      "away": "3-2",
+      "away": "3-3",
       "conference_points": "250-220",
-      "points": "376-264",
+      "points": "414-305",
       "conference_streak": "W1",
-      "overall_streak": "W1",
+      "overall_streak": "L1",
       "schedule_url": "https://bigskyconf.com/schedule.aspx?schedule=2537"
     },
     {
@@ -27932,11 +27932,11 @@
         "rate": "261.2"
       },
       {
-        "name": "Cleeland,Treynor",
-        "school": "UC Davis",
-        "value": "2952",
-        "secondary": "26",
-        "rate": "246.0"
+        "name": "Pennington,Ty",
+        "school": "Northern Arizona",
+        "value": "3235",
+        "secondary": "20",
+        "rate": "248.8"
       }
     ],
     "receiving": [
@@ -27950,9 +27950,9 @@
       {
         "name": "Kjar,Noah",
         "school": "Weber State",
-        "value": "1179",
-        "secondary": "14",
-        "rate": "98.3"
+        "value": "1265",
+        "secondary": "15",
+        "rate": "97.3"
       },
       {
         "name": "Gbatu, Jr.,Samuel",
@@ -27987,9 +27987,9 @@
       {
         "name": "Lindberg,Mason",
         "school": "Idaho State",
-        "value": "108",
+        "value": "116",
         "secondary": "0",
-        "rate": "9.0"
+        "rate": "8.9"
       },
       {
         "name": "Sansted,Myles",
@@ -27999,18 +27999,18 @@
         "rate": "8.2"
       },
       {
+        "name": "Dellenbach,David",
+        "school": "Weber State",
+        "value": "99",
+        "secondary": "0",
+        "rate": "7.6"
+      },
+      {
         "name": "McKee,Soren",
         "school": "Eastern Washington",
         "value": "91",
         "secondary": "0",
         "rate": "7.6"
-      },
-      {
-        "name": "Chalk,Floyd",
-        "school": "Southern Utah",
-        "value": "90",
-        "secondary": "15",
-        "rate": "7.5"
       }
     ],
     "tackles": [
@@ -28063,14 +28063,7 @@
         "school": "Northern Arizona",
         "value": "57",
         "secondary": "",
-        "rate": ".71"
-      },
-      {
-        "name": "Fesili,Trehsyn",
-        "school": "Idaho State",
-        "value": "35",
-        "secondary": "",
-        "rate": ".67"
+        "rate": ".65"
       },
       {
         "name": "Alovao,Will",
@@ -28078,6 +28071,13 @@
         "value": "41",
         "secondary": "",
         "rate": ".63"
+      },
+      {
+        "name": "Fesili,Trehsyn",
+        "school": "Idaho State",
+        "value": "35",
+        "secondary": "",
+        "rate": ".62"
       },
       {
         "name": "Ducsik,Avery",
@@ -28221,6 +28221,6 @@
       "news": "https://www.google.com/search?q=Incarnate%20Word%20football/news"
     },
     "source": "ESPN team feed / official opponent athletics site",
-    "updated": "2026-11-28T20:05:25.834265+00:00"
+    "updated": "2026-11-29T01:18:01.432531+00:00"
   }
 }
