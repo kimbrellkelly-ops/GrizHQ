@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:05:22.068304+00:00",
+  "updated": "2026-11-30T08:07:03.685579+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Montana women's basketball stretches win streak to three games with OT triumph at Seattle",
+      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_f42bb091-c8a2-55f3-b859-a7fedb7fd4ed.html",
+      "date": "Nov. 30, 2026",
+      "published_at": "2026-11-30T00:15:00+00:00",
+      "description": "Junior newcomer Dominique Nesland scored 25 points and grabbed 10 rebounds in leading the Lady Griz to their first win over a Division I foe.",
+      "source": "Missoulian",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/0/94/094dc6b1-dce6-581d-805b-175c628c8367/6b09bafa5b559.image.jpg?resize=300%2C200",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/0/94/094dc6b1-dce6-581d-805b-175c628c8367/6b09bafa5b559.image.jpg?resize=300%2C200"
+    },
     {
       "title": "Week 13: No. 15 Montana Grizzlies dispatch Incarnate Word in FCS playoffs first round",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/week-13-no-15-montana-grizzlies-dispatch-incarnate-word-in-fcs-playoffs-first-round/collection_7f0e1097-235c-41af-b9d1-a64f1b388798.html",
@@ -1494,21 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/a/20/a20ed795-12db-47a0-bea1-693e50edb1a5/6af244266d830.preview.jpg?crop=1606%2C843%2C0%2C30&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Big Sky Now: Week 10 recap, Bobcats survive 3 OTs, Gillman breaks Kupp’s record, and Week 11 preview",
-      "url": "https://dailyinterlake.com/news/2026/nov/12/big-sky-now-week-10-recap-bobcats-survive-3-ots-gillman-breaks-kupps-record-and-week-11-preview/",
-      "date": "Nov. 12, 2026",
-      "published_at": "2026-11-12T10:30:00+00:00",
-      "description": "Updated 3 hours, 9 minutes ago Big Sky Now: Week 10 recap, Bobcats survive 3 OTs, Gillman breaks Kupp’s record, and Week 11 preview Montana State survives Idaho State in triple overtime, Eli Gillman breaks Cooper Kupp’s Big Sky record, and",
-      "source": "Daily Inter Lake",
-      "badge": "GAME DAY",
-      "short": "GAME D",
-      "image": "https://hagadone.media.clients.ellingtoncms.com/img/photos/2026/11/12/bsn_youtube_cover_1111_r1200x630.jpg?b7d505e466ff31ef2a911eceee85296b69915698",
-      "is_video": true,
-      "youtube_id": "1R56HRvd-y4",
-      "video_url": "https://www.youtube.com/watch?v=1R56HRvd-y4",
-      "video_thumbnail": "https://i.ytimg.com/vi/1R56HRvd-y4/hqdefault.jpg"
     }
   ]
 }
