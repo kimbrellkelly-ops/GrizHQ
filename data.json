@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:24:22.506847+00:00",
+  "updated": "2026-11-30T11:37:27.564438+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-4",
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-11-30T01:24:49.889685+00:00"
+    "checked_at": "2026-11-30T11:38:03.511388+00:00"
   },
   "resources": [
     {
@@ -2965,7 +2965,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-11-30T01:24:29.145939+00:00",
+    "source_checked_at": "2026-11-30T11:37:34.414232+00:00",
     "team_summary": [
       {
         "value": "9–4",
@@ -27705,7 +27705,7 @@
     "title": "WATCH – Montana State head coach Brent Vigen weekly press conference previewing Montana in the Brawl of the Wild",
     "date": "Tue, 17 Nov 2026 00:14:18 +0000",
     "url": "https://skylinesportsmt.com/watch-montana-state-head-coach-brent-vigen-weekly-press-conference-previewing-montana-in-the-brawl-of-the-wild/",
-    "youtube_id": "jKosj3ZAow4"
+    "youtube_id": ""
   },
   "fcs_scores_updated": "2026-09-16T06:34:43.966639+00:00",
   "big_sky_standings": [
@@ -28236,6 +28236,6 @@
       "news": "https://www.google.com/search?q=%232%20Tarleton%20State%20football/news"
     },
     "source": "ESPN team feed / official opponent athletics site",
-    "updated": "2026-11-30T01:24:29.146020+00:00"
+    "updated": "2026-11-30T11:37:34.414311+00:00"
   }
 }
