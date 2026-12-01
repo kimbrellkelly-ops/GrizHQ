@@ -1,6 +1,45 @@
 {
-  "updated": "2026-11-30T23:02:02.335908+00:00",
+  "updated": "2026-12-01T11:44:49.360343+00:00",
   "posts": [
+    {
+      "title": "Big Sky Breakdown with Brooks Nuanez: Lamson's All-Big Sky snub, the UIW circus & Tarleton State",
+      "url": "https://www.youtube.com/watch?v=YKXom6-SiKk",
+      "image": "https://i.ytimg.com/vi/YKXom6-SiKk/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 1, 2026",
+      "platform": "youtube",
+      "youtube_id": "YKXom6-SiKk",
+      "published_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "title": "Montana's Bobby Kennedy, Clay Oven & Dylan Paine preview Tarleton State in the FCS playoffs",
+      "url": "https://www.youtube.com/watch?v=_oIzfoZseFo",
+      "image": "https://i.ytimg.com/vi/_oIzfoZseFo/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 1, 2026",
+      "platform": "youtube",
+      "youtube_id": "_oIzfoZseFo",
+      "published_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "title": "Montana State's Brent Vigen, Takhari Carr & Adam Jones preview Harvard in the FCS playoffs",
+      "url": "https://www.youtube.com/watch?v=7XYVAIusnag",
+      "image": "https://i.ytimg.com/vi/7XYVAIusnag/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 1, 2026",
+      "platform": "youtube",
+      "youtube_id": "7XYVAIusnag",
+      "published_at": "2026-12-01T00:00:00+00:00"
+    },
     {
       "title": "Bobby Kennedy, Kade Boyd & Landon Ransom-Goelz after Montana's 48-32 FCS playoff win over UIW",
       "url": "https://www.youtube.com/watch?v=LMps8WUiUhg",
@@ -39,45 +78,6 @@
       "platform": "youtube",
       "youtube_id": "_JZ3ek1U4iU",
       "published_at": "2026-11-25T00:00:00+00:00"
-    },
-    {
-      "title": "Big Sky Breakdown with Brooks Nuanez: Cats dominate the Brawl of the Wild, Montana State earns the N",
-      "url": "https://www.youtube.com/watch?v=n3YZ2mLMRJw",
-      "image": "https://i.ytimg.com/vi/n3YZ2mLMRJw/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Nov. 24, 2026",
-      "platform": "youtube",
-      "youtube_id": "n3YZ2mLMRJw",
-      "published_at": "2026-11-24T00:00:00+00:00"
-    },
-    {
-      "title": "Big Sky Breakdown with Brooks Nuanez: Cats dominate the Brawl of the Wild, Montana State earns the N",
-      "url": "https://www.youtube.com/watch?v=K-P-wzzNjwc",
-      "image": "https://i.ytimg.com/vi/K-P-wzzNjwc/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Nov. 24, 2026",
-      "platform": "youtube",
-      "youtube_id": "K-P-wzzNjwc",
-      "published_at": "2026-11-24T00:00:00+00:00"
-    },
-    {
-      "title": "Montana's Bobby Kennedy, Dyllan Drummond & Nai Mose preview FCS Playoffs opener vs. Incarnate Word",
-      "url": "https://www.youtube.com/watch?v=Sc09djEveHs",
-      "image": "https://i.ytimg.com/vi/Sc09djEveHs/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Nov. 24, 2026",
-      "platform": "youtube",
-      "youtube_id": "Sc09djEveHs",
-      "published_at": "2026-11-24T00:00:00+00:00"
     }
   ],
   "profiles": [
