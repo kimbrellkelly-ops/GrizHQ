@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:22:27.874209+00:00",
+  "updated": "2026-12-01T10:02:47.232661+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "First look: No. 15/11 Montana Grizzlies at No. 2/1 Tarleton State Texans",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/first-look-no-15-11-montana-grizzlies-at-no-2-1-tarleton-state-texans/article_6c282890-3519-44a8-810b-a38713082562.html",
+      "date": "Nov. 30, 2026",
+      "published_at": "2026-11-30T23:00:00+00:00",
+      "description": "First look: No. 15/11 Montana Grizzlies at No. 2/1 Tarleton State Texans",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/c2/6c282890-3519-44a8-810b-a38713082562/6b0dff12442fc.preview.jpg?crop=1760%2C924%2C3%2C177&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/c2/6c282890-3519-44a8-810b-a38713082562/6b0dff12442fc.preview.jpg?crop=1760%2C924%2C3%2C177&resize=1200%2C630&order=crop%2Cresize"
+    },
     {
       "title": "Montana women's basketball stretches win streak to three games with OT triumph at Seattle",
       "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_f42bb091-c8a2-55f3-b859-a7fedb7fd4ed.html",
@@ -1494,21 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/48/f4891963-8682-4cbb-8061-7b14e395ff62/6af081832ef28.preview.jpg?crop=1371%2C720%2C184%2C136&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Tenacious Titus: How Grizzlies TE Titus Rohrer went from small town to big time",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/tenacious-titus-how-grizzlies-te-titus-rohrer-went-from-small-town-to-big-time/article_a20ed795-12db-47a0-bea1-693e50edb1a5.html",
-      "date": "Nov. 12, 2026",
-      "published_at": "2026-11-12T14:00:00+00:00",
-      "description": "Tenacious Titus: How Grizzlies TE Titus Rohrer went from small town to big time",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/a/20/a20ed795-12db-47a0-bea1-693e50edb1a5/6af244266d830.preview.jpg?crop=1606%2C843%2C0%2C30&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/a/20/a20ed795-12db-47a0-bea1-693e50edb1a5/6af244266d830.preview.jpg?crop=1606%2C843%2C0%2C30&resize=1200%2C630&order=crop%2Cresize"
     }
   ]
 }
