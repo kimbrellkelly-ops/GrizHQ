@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:37:27.564438+00:00",
+  "updated": "2026-12-01T02:07:47.284155+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-4",
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-11-30T11:38:03.511388+00:00"
+    "checked_at": "2026-12-01T02:08:39.563534+00:00"
   },
   "resources": [
     {
@@ -2965,7 +2965,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-11-30T11:37:34.414232+00:00",
+    "source_checked_at": "2026-12-01T02:07:53.787689+00:00",
     "team_summary": [
       {
         "value": "9–4",
@@ -28030,6 +28030,13 @@
     ],
     "tackles": [
       {
+        "name": "D'Amato,Mikey",
+        "school": "Cal Poly",
+        "value": "8",
+        "secondary": "0.5",
+        "rate": "12.0"
+      },
+      {
         "name": "Mayovsky,Myles",
         "school": "Eastern Washington",
         "value": "11",
@@ -28055,13 +28062,6 @@
         "school": "Portland State",
         "value": "29",
         "secondary": "2",
-        "rate": "8.5"
-      },
-      {
-        "name": "Reynolds,Nathan",
-        "school": "Idaho State",
-        "value": "9",
-        "secondary": "0",
         "rate": "8.5"
       }
     ],
@@ -28236,6 +28236,6 @@
       "news": "https://www.google.com/search?q=%232%20Tarleton%20State%20football/news"
     },
     "source": "ESPN team feed / official opponent athletics site",
-    "updated": "2026-11-30T11:37:34.414311+00:00"
+    "updated": "2026-12-01T02:07:53.787761+00:00"
   }
 }
