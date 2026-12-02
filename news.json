@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T10:02:47.232661+00:00",
+  "updated": "2026-12-02T07:57:43.365720+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,51 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Montana advances to face No. 2 Tarleton State",
+      "url": "https://gogriz.com/news/2026/12/1/football-montana-advances-to-face-no-2-tarleton-state",
+      "date": "Dec. 1, 2026",
+      "published_at": "2026-12-01T18:39:00+00:00",
+      "description": "Montana completes the Texas two-step this week as the Grizzlies head south to face their second opponent from the Lone Star State in as many weeks when UM takes on Tarleton State in the second round of the FCS Playoffs on Saturday.",
+      "source": "GoGriz",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/28/20261128_FBvsCardinals_6671_jp.jpg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/28/20261128_FBvsCardinals_6671_jp.jpg"
+    },
+    {
+      "title": "Grizzlies QB Cody Schweikert finds niche role in first fully healthy season",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-qb-cody-schweikert-finds-niche-role-in-first-fully-healthy-season/article_67c48054-91ce-4771-a9d1-978739c7ddec.html",
+      "date": "Dec. 1, 2026",
+      "published_at": "2026-12-01T14:01:00+00:00",
+      "description": "Grizzlies QB Cody Schweikert finds niche role in first fully healthy season",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/7c/67c48054-91ce-4771-a9d1-978739c7ddec/6b0c0a365762b.preview.jpg?crop=1760%2C924%2C2%2C94&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/7c/67c48054-91ce-4771-a9d1-978739c7ddec/6b0c0a365762b.preview.jpg?crop=1760%2C924%2C2%2C94&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "Grizzlies fall to Arizona State on the road ahead of Thursday's Big Sky opener",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-fall-to-arizona-state-on-the-road-ahead-of-thursdays-big-sky-opener/article_1bb8cf0b-96d2-43d3-89b9-9231a6775d9d.html",
+      "date": "Dec. 1, 2026",
+      "published_at": "2026-12-01T05:15:00+00:00",
+      "description": "Grizzlies fall to Arizona State on the road ahead of Thursday's Big Sky opener",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/1/bb/1bb8cf0b-96d2-43d3-89b9-9231a6775d9d/6b0e57e25076f.preview.jpg?crop=1650%2C866%2C28%2C139&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/1/bb/1bb8cf0b-96d2-43d3-89b9-9231a6775d9d/6b0e57e25076f.preview.jpg?crop=1650%2C866%2C28%2C139&resize=1200%2C630&order=crop%2Cresize"
+    },
     {
       "title": "First look: No. 15/11 Montana Grizzlies at No. 2/1 Tarleton State Texans",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/first-look-no-15-11-montana-grizzlies-at-no-2-1-tarleton-state-texans/article_6c282890-3519-44a8-810b-a38713082562.html",
@@ -1464,51 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/07/30761a97-5deb-44ad-a9e6-78ef057b6da0/6af40332241a6.preview.jpg?crop=1762%2C925%2C0%2C33&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Big Sky Breakdown: Idaho State head coach Cody Hawkins on the triple-OT loss to Montana State, Eli Gillman & Saturday at Montana",
-      "url": "https://skylinesportsmt.com/big-sky-breakdown-idaho-state-head-coach-cody-hawkins-on-the-triple-ot-loss-to-montana-state-eli-gillman-saturday-at-montana/",
-      "date": "Nov. 13, 2026",
-      "published_at": "2026-11-13T05:47:14+00:00",
-      "description": "November 12, 2026 Big Sky Breakdown: Idaho State head coach Cody Hawkins on the triple-OT loss to Montana State, Eli Gillman & Saturday at Montana",
-      "source": "Skyline Sports",
-      "badge": "ANALYSIS",
-      "short": "ANALYS",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-carries-the-ball-wide-Brooks-Nuanez.jpg",
-      "is_video": true,
-      "youtube_id": "-hJTCcSVbwc",
-      "video_url": "https://www.youtube.com/watch?v=-hJTCcSVbwc",
-      "video_thumbnail": "https://i.ytimg.com/vi/-hJTCcSVbwc/hqdefault.jpg"
-    },
-    {
-      "title": "WATCH – Brawl of the Wild Coaches’ Corner – Montana head coach Bobby Kennedy on Eli Gillman, Idaho State & Senior Day",
-      "url": "https://skylinesportsmt.com/watch-brawl-of-the-wild-coaches-corner-montana-head-coach-bobby-kennedy-on-eli-gillman-idaho-state-senior-day/",
-      "date": "Nov. 12, 2026",
-      "published_at": "2026-11-12T16:00:00+00:00",
-      "description": "November 12, 2026 WATCH – Brawl of the Wild Coaches’ Corner – Montana head coach Bobby Kennedy on Eli Gillman, Idaho State & Senior Day",
-      "source": "Skyline Sports",
-      "badge": "INSIDER",
-      "short": "INSIDE",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-carries-the-ball-wide-Brooks-Nuanez.jpg",
-      "is_video": true,
-      "youtube_id": "PANFjVt7q5k",
-      "video_url": "https://www.youtube.com/watch?v=PANFjVt7q5k",
-      "video_thumbnail": "https://i.ytimg.com/vi/PANFjVt7q5k/hqdefault.jpg"
-    },
-    {
-      "title": "Big Sky Conference football picks: 406 MT Sports panel forecasts big games for Griz, Cats",
-      "url": "https://406mtsports.com/college/big-sky-conference/montana-state-university/big-sky-conference-football-picks-406-mt-sports-panel-forecasts-big-games-for-griz-cats/article_f4891963-8682-4cbb-8061-7b14e395ff62.html",
-      "date": "Nov. 12, 2026",
-      "published_at": "2026-11-12T15:00:00+00:00",
-      "description": "Big Sky Conference football picks: 406 MT Sports panel forecasts big games for Griz, Cats",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/48/f4891963-8682-4cbb-8061-7b14e395ff62/6af081832ef28.preview.jpg?crop=1371%2C720%2C184%2C136&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/48/f4891963-8682-4cbb-8061-7b14e395ff62/6af081832ef28.preview.jpg?crop=1371%2C720%2C184%2C136&resize=1200%2C630&order=crop%2Cresize"
     }
   ]
 }
