@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-01T11:44:49.360343+00:00",
+  "updated": "2026-12-02T09:28:14.361161+00:00",
   "posts": [
+    {
+      "title": "Big Sky Breakdown: JP Flynn on the Brawl, the Big Sky awards debate & Montana State vs. Harvard",
+      "url": "https://www.youtube.com/watch?v=6kNN_7WV9V8",
+      "image": "https://i.ytimg.com/vi/6kNN_7WV9V8/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 2, 2026",
+      "platform": "youtube",
+      "youtube_id": "6kNN_7WV9V8",
+      "published_at": "2026-12-02T00:00:00+00:00"
+    },
     {
       "title": "Big Sky Breakdown with Brooks Nuanez: Lamson's All-Big Sky snub, the UIW circus & Tarleton State",
       "url": "https://www.youtube.com/watch?v=YKXom6-SiKk",
@@ -65,19 +78,6 @@
       "platform": "youtube",
       "youtube_id": "k9_4L1M11qk",
       "published_at": "2026-11-28T18:57:53.334258+00:00"
-    },
-    {
-      "title": "Big Sky Breakdown: Jordan Tripp on the Brawl of the Wild atmosphere, Montana's defense & the Griz pl",
-      "url": "https://www.youtube.com/watch?v=_JZ3ek1U4iU",
-      "image": "https://i.ytimg.com/vi/_JZ3ek1U4iU/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Nov. 25, 2026",
-      "platform": "youtube",
-      "youtube_id": "_JZ3ek1U4iU",
-      "published_at": "2026-11-25T00:00:00+00:00"
     }
   ],
   "profiles": [
