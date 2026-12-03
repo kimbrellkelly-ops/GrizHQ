@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-02T09:28:14.361161+00:00",
+  "updated": "2026-12-03T11:55:31.183599+00:00",
   "posts": [
+    {
+      "title": "Tarleton State's Todd Whitten previews hosting Montana in the FCS playoffs",
+      "url": "https://www.youtube.com/watch?v=2OuhyEfw4mQ",
+      "image": "https://i.ytimg.com/vi/2OuhyEfw4mQ/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 3, 2026",
+      "platform": "youtube",
+      "youtube_id": "2OuhyEfw4mQ",
+      "published_at": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "title": "Big Sky Breakdown: Weber State's Eric Kjar previews South Dakota State in the FCS playoffs",
+      "url": "https://www.youtube.com/watch?v=wgrdscF7dkM",
+      "image": "https://i.ytimg.com/vi/wgrdscF7dkM/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 2, 2026",
+      "platform": "youtube",
+      "youtube_id": "wgrdscF7dkM",
+      "published_at": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "title": "Tarleton State QB Kaden Anderson previews hosting Montana in the FCS playoffs",
+      "url": "https://www.youtube.com/watch?v=nA5ReedlKtw",
+      "image": "https://i.ytimg.com/vi/nA5ReedlKtw/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 2, 2026",
+      "platform": "youtube",
+      "youtube_id": "nA5ReedlKtw",
+      "published_at": "2026-12-02T00:00:00+00:00"
+    },
     {
       "title": "Big Sky Breakdown: JP Flynn on the Brawl, the Big Sky awards debate & Montana State vs. Harvard",
       "url": "https://www.youtube.com/watch?v=6kNN_7WV9V8",
