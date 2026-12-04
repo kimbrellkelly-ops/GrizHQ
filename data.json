@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:10:43.692282+00:00",
+  "updated": "2026-12-04T09:41:26.037934+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-4",
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-03T18:11:15.052492+00:00"
+    "checked_at": "2026-12-04T09:42:05.305347+00:00"
   },
   "resources": [
     {
@@ -2965,7 +2965,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-12-03T18:10:51.172661+00:00",
+    "source_checked_at": "2026-12-04T09:41:33.312367+00:00",
     "team_summary": [
       {
         "value": "9–4",
@@ -28236,6 +28236,6 @@
       "news": "https://www.google.com/search?q=%232%20Tarleton%20State%20football/news"
     },
     "source": "ESPN team feed / official opponent athletics site",
-    "updated": "2026-12-03T18:10:51.172741+00:00"
+    "updated": "2026-12-04T09:41:33.312451+00:00"
   }
 }
