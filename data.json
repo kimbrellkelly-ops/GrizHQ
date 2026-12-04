@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:41:26.037934+00:00",
+  "updated": "2026-12-04T19:05:14.915457+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-4",
@@ -183,7 +183,7 @@
   ],
   "news": [
     {
-      "title": "Griz add 27 on first day of early signing period",
+      "title": "Griz add 28 in early signing period",
       "url": "https://gogriz.com/news/2026/12/2/football-griz-add-27-on-first-day-of-early-signing-period",
       "date": "Wed, 2 Dec 2026 15:09:00 MST",
       "description": "MISSOULA - When Bobby Kennedy became Montana's 38th head coach in February, he didn't mince words. The state of Montana was going to be his top priority when it came to recruiting "
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-04T09:42:05.305347+00:00"
+    "checked_at": "2026-12-04T19:05:51.432542+00:00"
   },
   "resources": [
     {
@@ -2965,7 +2965,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-12-04T09:41:33.312367+00:00",
+    "source_checked_at": "2026-12-04T19:05:22.413144+00:00",
     "team_summary": [
       {
         "value": "9–4",
@@ -27705,7 +27705,7 @@
     "title": "WATCH – Montana State head coach Brent Vigen weekly press conference previewing Montana in the Brawl of the Wild",
     "date": "Tue, 17 Nov 2026 00:14:18 +0000",
     "url": "https://skylinesportsmt.com/watch-montana-state-head-coach-brent-vigen-weekly-press-conference-previewing-montana-in-the-brawl-of-the-wild/",
-    "youtube_id": ""
+    "youtube_id": "jKosj3ZAow4"
   },
   "fcs_scores_updated": "2026-09-16T06:34:43.966639+00:00",
   "big_sky_standings": [
@@ -28236,6 +28236,6 @@
       "news": "https://www.google.com/search?q=%232%20Tarleton%20State%20football/news"
     },
     "source": "ESPN team feed / official opponent athletics site",
-    "updated": "2026-12-04T09:41:33.312451+00:00"
+    "updated": "2026-12-04T19:05:22.413221+00:00"
   }
 }
