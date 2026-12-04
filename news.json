@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:54:24.162889+00:00",
+  "updated": "2026-12-04T22:53:33.760372+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "3 questions: Montana football team looks to conquer mirror image in Tarleton State",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/3-questions-montana-football-team-looks-to-conquer-mirror-image-in-tarleton-state/article_3d7ad4d6-140d-493c-8e9c-be4e4c03a46e.html",
+      "date": "Dec. 4, 2026",
+      "published_at": "2026-12-04T17:46:00+00:00",
+      "description": "3 questions: Montana football team looks to conquer mirror image in Tarleton State",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/d7/3d7ad4d6-140d-493c-8e9c-be4e4c03a46e/6b0fad87e571d.preview.jpg?crop=1074%2C564%2C205%2C52",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/d7/3d7ad4d6-140d-493c-8e9c-be4e4c03a46e/6b0fad87e571d.preview.jpg?crop=1074%2C564%2C205%2C52"
+    },
     {
       "title": "Lady Griz open Big Sky play with dominant win over Northern Arizona",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/lady-griz-open-big-sky-play-with-dominant-win-over-northern-arizona/article_9c8372ae-6902-4e11-9a9d-f64184ad685d.html",
@@ -1494,21 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/9c/f9cfe89a-9c5c-457d-8ef1-f51438f801d3/6af96b648e12c.preview.jpg?crop=1475%2C775%2C105%2C285&resize=1200%2C631&order=crop%2Cresize"
-    },
-    {
-      "title": "Week 11: No. 12 Montana Grizzlies outduel No. 21 Idaho State",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/week-11-no-12-montana-grizzlies-outduel-no-21-idaho-state/collection_828f9693-4a98-4745-9d61-556bd474d17c.html",
-      "date": "Nov. 15, 2026",
-      "published_at": "2026-11-15T22:00:00+00:00",
-      "description": "Week 11: No. 12 Montana Grizzlies outduel No. 21 Idaho State",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/8/28/828f9693-4a98-4745-9d61-556bd474d17c/6af96be3997b9.preview.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/8/28/828f9693-4a98-4745-9d61-556bd474d17c/6af96be3997b9.preview.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize"
     }
   ]
 }
