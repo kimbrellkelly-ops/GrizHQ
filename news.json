@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:54:30.414845+00:00",
+  "updated": "2026-12-05T21:01:20.823247+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Montana’s Bobby Kennedy, Clay Oven & Dylan Paine preview Tarleton State in the FCS playoffs",
+      "url": "https://skylinesportsmt.com/montanas-bobby-kennedy-clay-oven-dylan-paine-preview-tarleton-state-in-the-fcs-playoffs/",
+      "date": "Dec. 5, 2026",
+      "published_at": "2026-12-05T13:10:29+00:00",
+      "description": "December 5, 2026 Montana’s Bobby Kennedy, Clay Oven & Dylan Paine preview Tarleton State in the FCS playoffs",
+      "source": "Skyline Sports",
+      "badge": "GAME DAY",
+      "short": "GAME D",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/10/Bobby-Kennedy-signals-from-the-sideline-Brooks-Nuanez-scaled.jpg",
+      "is_video": true,
+      "youtube_id": "_oIzfoZseFo",
+      "video_url": "https://www.youtube.com/watch?v=_oIzfoZseFo",
+      "video_thumbnail": "https://i.ytimg.com/vi/_oIzfoZseFo/hqdefault.jpg"
+    },
     {
       "title": "3 questions: Montana football team looks to conquer mirror image in Tarleton State",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/3-questions-montana-football-team-looks-to-conquer-mirror-image-in-tarleton-state/article_3d7ad4d6-140d-493c-8e9c-be4e4c03a46e.html",
@@ -39,6 +54,21 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/9/c8/9c8372ae-6902-4e11-9a9d-f64184ad685d/6b1251801c07b.preview.jpg?crop=1680%2C882%2C40%2C65&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "Lady Griz head coach Nate Harris postgame – Northern Arizona at Montana (Dec. 3, 2026)",
+      "url": "https://skylinesportsmt.com/lady-griz-head-coach-nate-harris-postgame-northern-arizona-at-montana-dec-3-2026/",
+      "date": "Dec. 4, 2026",
+      "published_at": "2026-12-04T05:05:00+00:00",
+      "description": "December 3, 2026 Lady Griz head coach Nate Harris postgame – Northern Arizona at Montana (Dec. 3, 2026)",
+      "source": "Skyline Sports",
+      "badge": "INSIDER",
+      "short": "INSIDE",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/03/Emond_LadyGrizvsWeber-18-Nate-Harris-hollering-scaled.jpg",
+      "is_video": true,
+      "youtube_id": "qhfRGcBbWDs",
+      "video_url": "https://www.youtube.com/watch?v=qhfRGcBbWDs",
+      "video_thumbnail": "https://i.ytimg.com/vi/qhfRGcBbWDs/hqdefault.jpg"
     },
     {
       "title": "SWEEP START: Griz, Lady Griz both rout Northern Arizona to open Big Sky play",
@@ -110,9 +140,9 @@
       "badge": "GRIZ NEWS",
       "short": "GRIZ N",
       "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Bobby-Kennedy-celebrates-a-penalty-on-The-Cats.jpeg",
-      "is_video": false,
+      "is_video": true,
       "youtube_id": "",
-      "video_url": "",
+      "video_url": "https://skylinesportsmt.com/griz-signing-day-capsules-on-all-27-signees-in-bobby-kennedys-first-montana-class/",
       "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Bobby-Kennedy-celebrates-a-penalty-on-The-Cats.jpeg"
     },
     {
@@ -129,6 +159,21 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/bc/fbc81376-5551-49c7-94cd-d03f4d043a83/6b10a321f2a73.preview.jpg?crop=1761%2C925%2C2%2C86&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "Montana’s Bobby Kennedy & Keaton Johnson on the Griz 2027 signing class",
+      "url": "https://skylinesportsmt.com/montanas-bobby-kennedy-keaton-johnson-on-the-griz-2027-signing-class/",
+      "date": "Dec. 2, 2026",
+      "published_at": "2026-12-02T23:33:00+00:00",
+      "description": "December 2, 2026 Montana’s Bobby Kennedy & Keaton Johnson on the Griz 2027 signing class Montana head coach Bobby Kennedy and director of recruiting Keaton Johnson break down the Griz’s 27-man 2027 signing class, the…",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/10/Bobby-Kennedy-walks-the-Griz-sideline-Brooks-Nuanez.jpg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/10/Bobby-Kennedy-walks-the-Griz-sideline-Brooks-Nuanez.jpg"
     },
     {
       "title": "Griz add 27 on first day of early signing period",
@@ -1464,51 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/e/e7/ee72820f-5699-4de1-8efb-0019fae46000/6afaba767808a.preview.jpg?crop=1215%2C638%2C0%2C117&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "WATCH – Montana’s Bobby Kennedy, Peyton Wing, Tanner Huff & Keali’i Ah Yat preview the Brawl of the Wild",
-      "url": "https://skylinesportsmt.com/watch-montanas-bobby-kennedy-peyton-wing-tanner-huff-kealii-ah-yat-preview-the-brawl-of-the-wild/",
-      "date": "Nov. 17, 2026",
-      "published_at": "2026-11-17T00:14:20+00:00",
-      "description": "Colter Nuanez November 16, 2026 WATCH – Montana’s Bobby Kennedy, Peyton Wing, Tanner Huff & Keali’i Ah Yat preview the Brawl of the Wild Montana head coach Bobby Kennedy, Peyton Wing, Tanner Huff and Keali’i Ah Yat met the media at the Griz",
-      "source": "Skyline Sports",
-      "badge": "INSIDER",
-      "short": "INSIDE",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/10/Bobby-Kennedy-yells-from-the-sideline-Brooks-Nuanez.jpg",
-      "is_video": true,
-      "youtube_id": "-VbnY0QsPGg",
-      "video_url": "https://www.youtube.com/watch?v=-VbnY0QsPGg",
-      "video_thumbnail": "https://i.ytimg.com/vi/-VbnY0QsPGg/hqdefault.jpg"
-    },
-    {
-      "title": "Nuanez Now November 16, 2026 – Hour 1 – Montana Football Hour with Bobby Kennedy, Brent Vigen & Justin Lamson",
-      "url": "https://skylinesportsmt.com/nuanez-now-november-16-2026-hour-1-montana-football-hour-with-bobby-kennedy-brent-vigen-justin-lamson/",
-      "date": "Nov. 16, 2026",
-      "published_at": "2026-11-16T23:00:00+00:00",
-      "description": "November 16, 2026 Nuanez Now November 16, 2026 – Hour 1 – Montana Football Hour with Bobby Kennedy, Brent Vigen & Justin Lamson",
-      "source": "Skyline Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Landon-Ransom-Goelz-sprints-in-open-field-looking-jacked.jpeg",
-      "is_video": true,
-      "youtube_id": "4rhGXW0-9cQ",
-      "video_url": "https://www.youtube.com/watch?v=4rhGXW0-9cQ",
-      "video_thumbnail": "https://i.ytimg.com/vi/4rhGXW0-9cQ/hqdefault.jpg"
-    },
-    {
-      "title": "For Grizzlies coach Bobby Kennedy, the Brawl 'rivals any game that I've been in'",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/for-grizzlies-coach-bobby-kennedy-the-brawl-rivals-any-game-that-ive-been-in/article_f9cfe89a-9c5c-457d-8ef1-f51438f801d3.html",
-      "date": "Nov. 15, 2026",
-      "published_at": "2026-11-15T23:00:00+00:00",
-      "description": "For Grizzlies coach Bobby Kennedy, the Brawl 'rivals any game that I've been in'",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/9c/f9cfe89a-9c5c-457d-8ef1-f51438f801d3/6af96b648e12c.preview.jpg?crop=1475%2C775%2C105%2C285&resize=1200%2C631&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/9c/f9cfe89a-9c5c-457d-8ef1-f51438f801d3/6af96b648e12c.preview.jpg?crop=1475%2C775%2C105%2C285&resize=1200%2C631&order=crop%2Cresize"
     }
   ]
 }
