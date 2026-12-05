@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:45:11.110730+00:00",
+  "updated": "2026-12-05T21:32:48.147483+00:00",
   "posts": [
     {
       "title": "\"This team is built for this time of year\" - Montana State senior cornerback @takharicarr4 talking",
@@ -26,6 +26,19 @@
       "platform": "youtube",
       "youtube_id": "RiLDx9Q87Fo",
       "published_at": "2026-12-05T00:00:00+00:00"
+    },
+    {
+      "title": "RELIVE the Brawl from yesterday in Bozeman as Montana State beat Montana 42-16.",
+      "url": "https://www.youtube.com/watch?v=k9_4L1M11qk",
+      "image": "https://i.ytimg.com/vi/k9_4L1M11qk/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 4, 2026",
+      "platform": "youtube",
+      "youtube_id": "k9_4L1M11qk",
+      "published_at": "2026-12-04T21:32:49.185121+00:00"
     },
     {
       "title": "Montana head coach Nate Harris targeted rebounding as a huge area to improve on this last off-season",
@@ -169,19 +182,6 @@
       "platform": "youtube",
       "youtube_id": "LMps8WUiUhg",
       "published_at": "2026-11-29T00:00:00+00:00"
-    },
-    {
-      "title": "RELIVE the Brawl from yesterday in Bozeman as Montana State beat Montana 42-16.",
-      "url": "https://www.youtube.com/watch?v=k9_4L1M11qk",
-      "image": "https://i.ytimg.com/vi/k9_4L1M11qk/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Nov. 28, 2026",
-      "platform": "youtube",
-      "youtube_id": "k9_4L1M11qk",
-      "published_at": "2026-11-28T18:57:53.334258+00:00"
     }
   ],
   "profiles": [
