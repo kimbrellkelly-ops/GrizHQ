@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:59:57.400586+00:00",
+  "updated": "2026-12-06T08:53:17.928799+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-5",
@@ -183,6 +183,12 @@
   ],
   "news": [
     {
+      "title": "Griz season comes to a close in Texas",
+      "url": "https://gogriz.com/news/2026/12/5/football-griz-season-comes-to-a-close-in-texas",
+      "date": "Sat, 5 Dec 2026 18:46:00 MST",
+      "description": "STEPHENVILLE, Texas – Montana's season came to a close on Saturday night in Texas as the No. 15 Grizzlies fell to the No. 2 Tarleton State Texans 49-14 in the second round of the F"
+    },
+    {
       "title": "Griz add 28 in early signing period",
       "url": "https://gogriz.com/news/2026/12/2/football-griz-add-27-on-first-day-of-early-signing-period",
       "date": "Wed, 2 Dec 2026 15:09:00 MST",
@@ -223,12 +229,6 @@
       "url": "https://gogriz.com/news/2026/11/24/football-king-a-finalist-for-the-buck-buchanan-award",
       "date": "Tue, 24 Nov 2026 09:53:00 MST",
       "description": "MISSOULA - Grizzly senior defensive end Tyler King has been named a finalist for the 2026 Buck Buchanan Award, given annually to the top defender in the Football Championship Subdi"
-    },
-    {
-      "title": "Griz to host UIW in first round of FCS Playoffs",
-      "url": "https://gogriz.com/news/2026/11/22/football-griz-to-host-uiw-in-first-round-of-fcs-playoffs",
-      "date": "Sun, 22 Nov 2026 11:33:00 MST",
-      "description": "MISSOULA - The Montana Grizzlies earned a postseason home game as the No. 15 seed in the 2026 FCS football playoff bracket, the NCAA announced Sunday during the annual selection sh"
     }
   ],
   "depth_chart": {
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-06T01:00:25.035748+00:00"
+    "checked_at": "2026-12-06T08:53:49.380026+00:00"
   },
   "resources": [
     {
@@ -2966,7 +2966,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-12-06T01:00:02.577372+00:00",
+    "source_checked_at": "2026-12-06T08:53:24.048850+00:00",
     "team_summary": [
       {
         "value": "9–5",
@@ -27720,13 +27720,13 @@
       "rank": 1,
       "team": "Montana State $*",
       "conference_record": "8-1",
-      "overall_record": "11-1",
-      "home": "6-0",
+      "overall_record": "12-1",
+      "home": "7-0",
       "away": "5-1",
       "conference_points": "372-172",
-      "points": "478-233",
+      "points": "526-252",
       "conference_streak": "W6",
-      "overall_streak": "W6",
+      "overall_streak": "W7",
       "schedule_url": "https://bigskyconf.com/schedule.aspx?schedule=2539"
     },
     {
@@ -27956,9 +27956,9 @@
       {
         "name": "Pennington,Ty",
         "school": "Northern Arizona",
-        "value": "3235",
-        "secondary": "20",
-        "rate": "248.8"
+        "value": "3471",
+        "secondary": "22",
+        "rate": "247.9"
       }
     ],
     "receiving": [
@@ -28016,9 +28016,9 @@
       {
         "name": "Sansted,Myles",
         "school": "Montana State",
-        "value": "98",
+        "value": "110",
         "secondary": "0",
-        "rate": "8.2"
+        "rate": "8.5"
       },
       {
         "name": "Dellenbach,David",
@@ -28074,18 +28074,18 @@
     ],
     "sacks": [
       {
+        "name": "Murphy,Devin",
+        "school": "Northern Arizona",
+        "value": "59",
+        "secondary": "",
+        "rate": ".68"
+      },
+      {
         "name": "King,Tyler",
         "school": "Montana",
         "value": "72",
         "secondary": "",
         "rate": ".68"
-      },
-      {
-        "name": "Murphy,Devin",
-        "school": "Northern Arizona",
-        "value": "57",
-        "secondary": "",
-        "rate": ".65"
       },
       {
         "name": "Alovao,Will",
