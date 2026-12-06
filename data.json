@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T19:15:40.878713+00:00",
+  "updated": "2026-12-06T00:59:57.400586+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
-    "record": "9-4",
+    "record": "9-5",
     "conference_record": "6-3",
-    "streak": "W13"
+    "streak": "L14"
   },
   "next_game": {
     "opponent": "#2 Tarleton State",
@@ -122,7 +122,7 @@
       "date": "Dec 5 (Sat)",
       "opponent": "#2 Tarleton State",
       "location": "Away",
-      "result": "",
+      "result": "L 14-49",
       "time": "2 PM (MT)",
       "conference": false
     }
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-05T19:16:14.370335+00:00"
+    "checked_at": "2026-12-06T01:00:25.035748+00:00"
   },
   "resources": [
     {
@@ -2943,9 +2943,9 @@
     }
   ],
   "stats": {
-    "through": "Official cumulative source: https://gogriz.com/sports/football/stats/2026; pending box-score verification for 13 completed game(s)",
+    "through": "Official cumulative source: https://gogriz.com/sports/football/stats/2026; pending box-score verification for 14 completed game(s)",
     "coverage": {
-      "completed_games": 13,
+      "completed_games": 14,
       "verified_boxscores": 0,
       "source_of_truth": "https://gogriz.com/sports/football/stats/2026",
       "pending": [
@@ -2961,14 +2961,15 @@
         "Portland State",
         "#21 Idaho State",
         "#2 Montana State",
-        "Incarnate Word"
+        "Incarnate Word",
+        "#2 Tarleton State"
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-12-05T19:15:47.779524+00:00",
+    "source_checked_at": "2026-12-06T01:00:02.577372+00:00",
     "team_summary": [
       {
-        "value": "9–4",
+        "value": "9–5",
         "label": "RECORD",
         "note": "Official GoGriz 2026 schedule"
       },
@@ -3262,6 +3263,12 @@
         "week": "Wk 13",
         "opponent": "Incarnate Word",
         "result": "W 48-32",
+        "notes": "Official GoGriz schedule result"
+      },
+      {
+        "week": "Wk 14",
+        "opponent": "#2 Tarleton State",
+        "result": "L 14-49",
         "notes": "Official GoGriz schedule result"
       }
     ],
@@ -27705,7 +27712,7 @@
     "title": "WATCH – Montana State head coach Brent Vigen weekly press conference previewing Montana in the Brawl of the Wild",
     "date": "Tue, 17 Nov 2026 00:14:18 +0000",
     "url": "https://skylinesportsmt.com/watch-montana-state-head-coach-brent-vigen-weekly-press-conference-previewing-montana-in-the-brawl-of-the-wild/",
-    "youtube_id": ""
+    "youtube_id": "jKosj3ZAow4"
   },
   "fcs_scores_updated": "2026-09-16T06:34:43.966639+00:00",
   "big_sky_standings": [
@@ -27752,13 +27759,13 @@
       "rank": 4,
       "team": "Montana *",
       "conference_record": "6-3",
-      "overall_record": "9-4",
+      "overall_record": "9-5",
       "home": "7-1",
-      "away": "2-3",
+      "away": "2-4",
       "conference_points": "358-277",
-      "points": "503-385",
+      "points": "517-434",
       "conference_streak": "L1",
-      "overall_streak": "W1",
+      "overall_streak": "L1",
       "schedule_url": "https://bigskyconf.com/schedule.aspx?schedule=2538"
     },
     {
@@ -27882,18 +27889,18 @@
   "big_sky_leaders": {
     "rushing": [
       {
-        "name": "Gillman,Eli",
-        "school": "Montana",
-        "value": "1598",
-        "secondary": "20",
-        "rate": "122.9"
-      },
-      {
         "name": "Chalk,Floyd",
         "school": "Southern Utah",
         "value": "1433",
         "secondary": "15",
         "rate": "119.4"
+      },
+      {
+        "name": "Gillman,Eli",
+        "school": "Montana",
+        "value": "1631",
+        "secondary": "21",
+        "rate": "116.5"
       },
       {
         "name": "Fisher,Jordan",
@@ -27921,9 +27928,9 @@
       {
         "name": "Ah Yat,Keali'i",
         "school": "Montana",
-        "value": "3830",
-        "secondary": "35",
-        "rate": "294.6"
+        "value": "4047",
+        "secondary": "36",
+        "rate": "289.1"
       },
       {
         "name": "Bell,Nate",
@@ -27958,16 +27965,16 @@
       {
         "name": "Davis,Brooks",
         "school": "Montana",
-        "value": "1499",
-        "secondary": "13",
-        "rate": "115.3"
+        "value": "1511",
+        "secondary": "14",
+        "rate": "107.9"
       },
       {
         "name": "Kjar,Noah",
         "school": "Weber State",
-        "value": "1265",
-        "secondary": "15",
-        "rate": "97.3"
+        "value": "1430",
+        "secondary": "17",
+        "rate": "102.1"
       },
       {
         "name": "Gbatu, Jr.,Samuel",
@@ -27995,9 +28002,9 @@
       {
         "name": "Gillman,Eli",
         "school": "Montana",
-        "value": "168",
-        "secondary": "28",
-        "rate": "12.9"
+        "value": "174",
+        "secondary": "29",
+        "rate": "12.4"
       },
       {
         "name": "Lindberg,Mason",
@@ -28016,9 +28023,9 @@
       {
         "name": "Dellenbach,David",
         "school": "Weber State",
-        "value": "99",
+        "value": "108",
         "secondary": "0",
-        "rate": "7.6"
+        "rate": "7.7"
       },
       {
         "name": "McKee,Soren",
@@ -28071,7 +28078,7 @@
         "school": "Montana",
         "value": "72",
         "secondary": "",
-        "rate": ".73"
+        "rate": ".68"
       },
       {
         "name": "Murphy,Devin",
