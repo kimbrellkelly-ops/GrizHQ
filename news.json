@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:53:05.072196+00:00",
+  "updated": "2026-12-07T00:47:54.304765+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Week 14: No. 15 Montana Grizzlies fall at Tarleton State in FCS 2nd round",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/week-14-no-15-montana-grizzlies-fall-at-tarleton-state-in-fcs-2nd-round/collection_6e2b83b4-b0a5-491e-9711-ba387849b46b.html",
+      "date": "Dec. 6, 2026",
+      "published_at": "2026-12-06T21:00:00+00:00",
+      "description": "Week 14: No. 15 Montana Grizzlies fall at Tarleton State in FCS 2nd round",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/e2/6e2b83b4-b0a5-491e-9711-ba387849b46b/6b14a716a0d48.preview.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/e2/6e2b83b4-b0a5-491e-9711-ba387849b46b/6b14a716a0d48.preview.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize"
+    },
     {
       "title": "3 takeaways: Grizzlies' first season under Bobby Kennedy ends in second round",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/3-takeaways-grizzlies-first-season-under-bobby-kennedy-ends-in-second-round/article_67d341d1-ea0a-45ac-aab7-2a1a9a29a2de.html",
@@ -1494,21 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2025/11/Caleb-Otlewski-Cade-Cutler-absoluetly-smash-Dane-Steele-scaled.jpeg"
-    },
-    {
-      "title": "Former Belgrade standout Josie Blazina has stepped up both physically and mentally this fall for the Griz",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/former-belgrade-standout-josie-blazina-has-stepped-up-both-physically-and-mentally-this-fall-for/article_ba5478c6-f8c5-540d-b5a7-6b91d6c5109a.html",
-      "date": "Nov. 18, 2026",
-      "published_at": "2026-11-18T14:16:00+00:00",
-      "description": "Former Belgrade standout Josie Blazina has stepped up both physically and mentally this fall for the Griz",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/b/a5/ba5478c6-f8c5-540d-b5a7-6b91d6c5109a/6afe41c071f9c.preview.jpg?crop=1703%2C894%2C0%2C160&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/b/a5/ba5478c6-f8c5-540d-b5a7-6b91d6c5109a/6afe41c071f9c.preview.jpg?crop=1703%2C894%2C0%2C160&resize=1200%2C630&order=crop%2Cresize"
     }
   ]
 }
