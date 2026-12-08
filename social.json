@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-07T23:47:59.014623+00:00",
+  "updated": "2026-12-08T09:20:25.319481+00:00",
   "posts": [
+    {
+      "title": "Montana State's Brent Vigen previews Mercer in the FCS quarterfinals",
+      "url": "https://www.youtube.com/watch?v=casjtAMFrdU",
+      "image": "https://i.ytimg.com/vi/casjtAMFrdU/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 7, 2026",
+      "platform": "youtube",
+      "youtube_id": "casjtAMFrdU",
+      "published_at": "2026-12-07T00:00:00+00:00"
+    },
     {
       "title": "Brent Vigen, Dane Steel, Zac Crews, Andrew Aurich postgame – Harvard at Montana State (Dec. 5, 2026)",
       "url": "https://www.youtube.com/watch?v=LzIJTQfTHRo",
@@ -143,45 +156,6 @@
       "platform": "youtube",
       "youtube_id": "6kNN_7WV9V8",
       "published_at": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "title": "Big Sky Breakdown with Brooks Nuanez: Lamson's All-Big Sky snub, the UIW circus & Tarleton State",
-      "url": "https://www.youtube.com/watch?v=YKXom6-SiKk",
-      "image": "https://i.ytimg.com/vi/YKXom6-SiKk/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 1, 2026",
-      "platform": "youtube",
-      "youtube_id": "YKXom6-SiKk",
-      "published_at": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "title": "Montana's Bobby Kennedy, Clay Oven & Dylan Paine preview Tarleton State in the FCS playoffs",
-      "url": "https://www.youtube.com/watch?v=_oIzfoZseFo",
-      "image": "https://i.ytimg.com/vi/_oIzfoZseFo/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 1, 2026",
-      "platform": "youtube",
-      "youtube_id": "_oIzfoZseFo",
-      "published_at": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "title": "Montana State's Brent Vigen, Takhari Carr & Adam Jones preview Harvard in the FCS playoffs",
-      "url": "https://www.youtube.com/watch?v=7XYVAIusnag",
-      "image": "https://i.ytimg.com/vi/7XYVAIusnag/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 1, 2026",
-      "platform": "youtube",
-      "youtube_id": "7XYVAIusnag",
-      "published_at": "2026-12-01T00:00:00+00:00"
     }
   ],
   "profiles": [
