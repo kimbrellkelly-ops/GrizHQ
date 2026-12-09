@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:32:27.283039+00:00",
+  "updated": "2026-12-09T18:24:46.144125+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,36 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Cat-Griz Insider Podcast: Montana's season ends in stunning fashion",
+      "url": "https://406mtsports.com/podcasts/cat-griz/cat-griz-insider-podcast-montanas-season-ends-in-stunning-fashion/article_2d031a1c-84c0-4fad-9ce9-0141b45fcce2.html",
+      "date": "Dec. 9, 2026",
+      "published_at": "2026-12-09T05:15:00+00:00",
+      "description": "Cat-Griz Insider Podcast: Montana's season ends in stunning fashion",
+      "source": "406 MT Sports",
+      "badge": "INSIDER",
+      "short": "INSIDE",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/2/d0/2d031a1c-84c0-4fad-9ce9-0141b45fcce2/6afd2587534a3.preview.png?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": true,
+      "youtube_id": "",
+      "video_url": "https://406mtsports.com/podcasts/cat-griz/cat-griz-insider-podcast-montanas-season-ends-in-stunning-fashion/article_2d031a1c-84c0-4fad-9ce9-0141b45fcce2.html",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/2/d0/2d031a1c-84c0-4fad-9ce9-0141b45fcce2/6afd2587534a3.preview.png?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "Grizzlies DL Manase Tupou announces return for 2027 season",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-dl-manase-tupou-announces-return-for-2027-season/article_30ef331a-e324-480d-88bd-a97085e977db.html",
+      "date": "Dec. 9, 2026",
+      "published_at": "2026-12-09T02:15:00+00:00",
+      "description": "Grizzlies DL Manase Tupou announces return for 2027 season",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/0e/30ef331a-e324-480d-88bd-a97085e977db/6b18bc4b1a5d8.preview.jpg?crop=1761%2C925%2C0%2C99&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/0e/30ef331a-e324-480d-88bd-a97085e977db/6b18bc4b1a5d8.preview.jpg?crop=1761%2C925%2C0%2C99&resize=1200%2C630&order=crop%2Cresize"
+    },
     {
       "title": "Grizzlies safety Braeden Orlandi to return for final season in 2027",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-safety-braeden-orlandi-to-return-for-final-season-in-2027/article_d76af914-f4f9-4eb0-8b00-e50018e6ce8a.html",
@@ -69,6 +99,21 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/56/356067a1-e8af-4e33-a2a9-e0695fd45e12/6b1884d279074.preview.jpg?crop=1760%2C924%2C2%2C85&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "South Dakota rallies past Griz men",
+      "url": "https://dailyinterlake.com/news/2026/dec/08/south-dakota-rallies-past-griz-men/",
+      "date": "Dec. 8, 2026",
+      "published_at": "2026-12-08T08:30:00+00:00",
+      "description": "Updated 14 hours, 47 minutes ago South Dakota rallies past Griz men Jahni Summers led four South Dakota players in double figures with 12 points, and the Coyotes got a dagger 3-pointer from Iliam Fevry with 17 seconds left in a 65-58 men’s",
+      "source": "Daily Inter Lake",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://hagadone.media.clients.ellingtoncms.com/static-4/dailyinterlake/images/default-social.jpg?v=2",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://hagadone.media.clients.ellingtoncms.com/static-4/dailyinterlake/images/default-social.jpg?v=2"
     },
     {
       "title": "Grizzlies have their first player to announce transfer portal entry",
@@ -1464,51 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gogriz.com/images/2026/9/5/20260905_fb_v_Drake_4405_rb_AFMpW.jpg"
-    },
-    {
-      "title": "Cat-Griz Insider Podcast: Signs point to high-scoring Brawl of the Wild",
-      "url": "https://406mtsports.com/podcasts/cat-griz/cat-griz-insider-podcast-signs-point-to-high-scoring-brawl-of-the-wild/article_afc9d57a-08ed-4603-a077-d203109308db.html",
-      "date": "Nov. 19, 2026",
-      "published_at": "2026-11-19T01:30:00+00:00",
-      "description": "Cat-Griz Insider Podcast: Signs point to high-scoring Brawl of the Wild",
-      "source": "406 MT Sports",
-      "badge": "INSIDER",
-      "short": "INSIDE",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/a/fc/afc9d57a-08ed-4603-a077-d203109308db/6afd2587534a3.preview.png?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": true,
-      "youtube_id": "",
-      "video_url": "https://406mtsports.com/podcasts/cat-griz/cat-griz-insider-podcast-signs-point-to-high-scoring-brawl-of-the-wild/article_afc9d57a-08ed-4603-a077-d203109308db.html",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/a/fc/afc9d57a-08ed-4603-a077-d203109308db/6afd2587534a3.preview.png?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Cat-Griz Insider Podcast: Signs point to high-scoring Brawl of the Wild",
-      "url": "https://missoulian.com/sports/podcasts/article_3dbb770e-ce9f-5677-940b-bde41183cf51.html",
-      "date": "Nov. 19, 2026",
-      "published_at": "2026-11-19T01:30:00+00:00",
-      "description": "This episode previews the 126th Brawl of the Wild.",
-      "source": "Missoulian",
-      "badge": "INSIDER",
-      "short": "INSIDE",
-      "image": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gogriz.com/images/2026/8/31/Mason_ST_POW_Web.png",
-      "is_video": true,
-      "youtube_id": "",
-      "video_url": "https://missoulian.com/sports/podcasts/article_3dbb770e-ce9f-5677-940b-bde41183cf51.html",
-      "video_thumbnail": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gogriz.com/images/2026/8/31/Mason_ST_POW_Web.png"
-    },
-    {
-      "title": "Grizzlies to honor longtime strength coach Bruce Wallwork with new team award",
-      "url": "https://gogriz.com/news/2026/11/18/football-grizzlies-to-honor-longtime-strength-coach-bruce-wallwork-with-new-team-award",
-      "date": "Nov. 18, 2026",
-      "published_at": "2026-11-18T23:40:00+00:00",
-      "description": "MISSOULA - Montana head football coach Bobby Kennedy has announced a new annual award honoring Bruce Wallwork, a former Grizzly player, the University of Montana's first strength and conditioning coach and a staple of the Missoula community",
-      "source": "GoGriz",
-      "badge": "HONOR",
-      "short": "HONOR",
-      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/18/Bruce_Wallwork_Award_-_web.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/18/Bruce_Wallwork_Award_-_web.jpg"
     }
   ]
 }
