@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-09T20:48:14.594416+00:00",
+  "updated": "2026-12-10T09:08:58.550559+00:00",
   "posts": [
+    {
+      "title": "Ridin' with Rider - Montana State coaching tree, SoCon teams coming to Bozeman & memories of 2006",
+      "url": "https://www.youtube.com/watch?v=fBmr-Jo9JsM",
+      "image": "https://i.ytimg.com/vi/fBmr-Jo9JsM/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 10, 2026",
+      "platform": "youtube",
+      "youtube_id": "fBmr-Jo9JsM",
+      "published_at": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "title": "Big Sky Breakdown: JP Flynn on Montana State's Harvard win, the run game & Mercer",
+      "url": "https://www.youtube.com/watch?v=Tlh35BPOVgo",
+      "image": "https://i.ytimg.com/vi/Tlh35BPOVgo/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 10, 2026",
+      "platform": "youtube",
+      "youtube_id": "Tlh35BPOVgo",
+      "published_at": "2026-12-10T00:00:00+00:00"
+    },
     {
       "title": "Montana State OT Titan Fleischmann at the NFF Annual Awards Dinner",
       "url": "https://www.youtube.com/watch?v=RUIossqRAZc",
@@ -91,45 +117,6 @@
       "platform": "youtube",
       "youtube_id": "h2EYXglLEuE",
       "published_at": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "title": "Lady Griz head coach Nate Harris postgame – Northern Arizona at Montana (Dec. 3, 2026)",
-      "url": "https://www.youtube.com/watch?v=qhfRGcBbWDs",
-      "image": "https://i.ytimg.com/vi/qhfRGcBbWDs/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 3, 2026",
-      "platform": "youtube",
-      "youtube_id": "qhfRGcBbWDs",
-      "published_at": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "title": "Big Sky Breakdown: Jordan Tripp on Montana's Texas pipeline & the Griz at Tarleton State",
-      "url": "https://www.youtube.com/watch?v=wQ9RrUw13Io",
-      "image": "https://i.ytimg.com/vi/wQ9RrUw13Io/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 3, 2026",
-      "platform": "youtube",
-      "youtube_id": "wQ9RrUw13Io",
-      "published_at": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "title": "Tarleton State's Todd Whitten previews hosting Montana in the FCS playoffs",
-      "url": "https://www.youtube.com/watch?v=2OuhyEfw4mQ",
-      "image": "https://i.ytimg.com/vi/2OuhyEfw4mQ/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 3, 2026",
-      "platform": "youtube",
-      "youtube_id": "2OuhyEfw4mQ",
-      "published_at": "2026-12-03T00:00:00+00:00"
     }
   ],
   "profiles": [
