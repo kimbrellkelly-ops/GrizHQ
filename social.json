@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-11T02:33:38.153147+00:00",
+  "updated": "2026-12-11T18:40:40.293520+00:00",
   "posts": [
+    {
+      "title": "Tennessee Tech has become competitive in the #FCS recently. How has the new SoCon competitor done it",
+      "url": "https://www.youtube.com/watch?v=XdPan6RHH4Y",
+      "image": "https://i.ytimg.com/vi/XdPan6RHH4Y/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 11, 2026",
+      "platform": "youtube",
+      "youtube_id": "XdPan6RHH4Y",
+      "published_at": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "title": "Big Sky Breakdown: Brooks Nuanez on the Griz rebuild, staff changes & Montana State's title push",
+      "url": "https://www.youtube.com/watch?v=3gkMJyc_U0w",
+      "image": "https://i.ytimg.com/vi/3gkMJyc_U0w/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 11, 2026",
+      "platform": "youtube",
+      "youtube_id": "3gkMJyc_U0w",
+      "published_at": "2026-12-11T00:00:00+00:00"
+    },
     {
       "title": "Big Sky Breakdown: Jordan Tripp on the Griz season ending at Tarleton State & UM's coaching changes",
       "url": "https://www.youtube.com/watch?v=76viVhYjD0c",
