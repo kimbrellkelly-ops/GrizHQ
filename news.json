@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T00:51:10.409279+00:00",
+  "updated": "2026-12-11T15:56:44.275642+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,36 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Grizzlies DB Garrett Speer did it 'the hard way' as tryout player turned walk-on",
+      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_553a9adf-f7c4-5ac2-8d26-28b68e03bbc6.html",
+      "date": "Dec. 11, 2026",
+      "published_at": "2026-12-11T14:00:00+00:00",
+      "description": "The grind never stopped for the tryout player who earned a walk-on spot and gained a special teams role in his final season.",
+      "source": "Missoulian",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/2/65/265b5108-0fd1-5477-926d-c8fbb6056141/6b1b5226903b3.image.jpg?resize=300%2C200",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/2/65/265b5108-0fd1-5477-926d-c8fbb6056141/6b1b5226903b3.image.jpg?resize=300%2C200"
+    },
+    {
+      "title": "Grizzlies DB Garrett Speer did it 'the hard way' as tryout player turned walk-on",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-db-garrett-speer-did-it-the-hard-way-as-tryout-player-turned-walk-on/article_1f25f887-ce7b-4745-abef-bbeefc9ad948.html",
+      "date": "Dec. 11, 2026",
+      "published_at": "2026-12-11T14:00:00+00:00",
+      "description": "Grizzlies DB Garrett Speer did it 'the hard way' as tryout player turned walk-on",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/1/f2/1f25f887-ce7b-4745-abef-bbeefc9ad948/6b1b4f19d0a12.preview.jpg?crop=1172%2C615%2C3%2C135",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/1/f2/1f25f887-ce7b-4745-abef-bbeefc9ad948/6b1b4f19d0a12.preview.jpg?crop=1172%2C615%2C3%2C135"
+    },
     {
       "title": "Grizzlies All-Big Sky long snapper Jace Eastlick announces 2027 return",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-all-big-sky-long-snapper-jace-eastlick-announces-2027-return/article_ab84b377-607b-4796-b27e-3a1b1434ce42.html",
@@ -234,6 +264,21 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/2/6d/26d5215f-e827-4624-a28e-05bdb44d32ce/6b17624134bc0.preview.jpg?crop=1760%2C924%2C3%2C33&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "Big Sky Conference",
+      "url": "https://skylinesportsmt.com/nuanez-now-december-7-2026-hour-2-monday-afternoon-qb-with-marty-mornhinweg/",
+      "date": "Dec. 8, 2026",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "description": "Big Sky Conference December 7, 2026 Nuanez Now December 7, 2026 – Hour 2 – Monday Afternoon QB with Marty Mornhinweg Longtime NFL coach and Griz football alum Marty Mornhinweg joins Colter Nuanez for Monday Afternoon QB on Nuanez Now to… Re",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/04/Marty-Mornhinweg-laughs-with-Bobby-Kennedy-scaled.jpeg",
+      "is_video": true,
+      "youtube_id": "q1K5V55Wsqw",
+      "video_url": "https://www.youtube.com/watch?v=q1K5V55Wsqw",
+      "video_thumbnail": "https://i.ytimg.com/vi/q1K5V55Wsqw/hqdefault.jpg"
     },
     {
       "title": "Nuanez Now December 7, 2026 – Hour 1 – Montana Football Hour with reaction from the Cat win & Griz loss",
@@ -1464,51 +1509,6 @@
       "youtube_id": "KtWpFTddQnI",
       "video_url": "https://www.youtube.com/watch?v=KtWpFTddQnI",
       "video_thumbnail": "https://i.ytimg.com/vi/KtWpFTddQnI/hqdefault.jpg"
-    },
-    {
-      "title": "Cussin’ & Discussin’ – Former Griz All-American tackle and NFL veteran Levi Horn",
-      "url": "https://skylinesportsmt.com/cussin-discussin-former-griz-all-american-tackle-and-nfl-veteran-levi-horn/",
-      "date": "Nov. 20, 2026",
-      "published_at": "2026-11-20T05:16:53+00:00",
-      "description": "November 19, 2026 Cussin’ & Discussin’ – Former Griz All-American tackle and NFL veteran Levi Horn",
-      "source": "Skyline Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/levi-horn-photo.webp",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/levi-horn-photo.webp"
-    },
-    {
-      "title": "Grizzly Athletics launches the 406 Fund to support Montana-born athletes",
-      "url": "https://gogriz.com/news/2026/11/19/football-grizzly-athletics-launches-the-406-fund-to-support-montana-born-athletes",
-      "date": "Nov. 19, 2026",
-      "published_at": "2026-11-19T17:38:00+00:00",
-      "description": "MISSOULA – Grizzly Athletics has launched the 406 Fund, a new giving campaign to invest in student-athletes from the state of Montana, helping keep Montana talent in-state.",
-      "source": "GoGriz",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/19/406_Fund_Generic_-_web.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/19/406_Fund_Generic_-_web.jpg"
-    },
-    {
-      "title": "Built Sandford Tough: Grizzlies OL Wyatt Sandford beats flesh-eating bacteria",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/built-sandford-tough-grizzlies-ol-wyatt-sandford-beats-flesh-eating-bacteria/article_b48dc58c-2aaa-4761-ba0e-8585262a449d.html",
-      "date": "Nov. 19, 2026",
-      "published_at": "2026-11-19T14:05:00+00:00",
-      "description": "Built Sandford Tough: Grizzlies OL Wyatt Sandford beats flesh-eating bacteria",
-      "source": "406 MT Sports",
-      "badge": "GAME STORY",
-      "short": "GAME S",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/b/48/b48dc58c-2aaa-4761-ba0e-8585262a449d/6afab6e10c8a7.preview.jpg?crop=1762%2C925%2C1%2C127&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/b/48/b48dc58c-2aaa-4761-ba0e-8585262a449d/6afab6e10c8a7.preview.jpg?crop=1762%2C925%2C1%2C127&resize=1200%2C630&order=crop%2Cresize"
     }
   ]
 }
