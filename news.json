@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:46:11.247161+00:00",
+  "updated": "2026-12-11T00:51:10.409279+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,66 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Grizzlies All-Big Sky long snapper Jace Eastlick announces 2027 return",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-all-big-sky-long-snapper-jace-eastlick-announces-2027-return/article_ab84b377-607b-4796-b27e-3a1b1434ce42.html",
+      "date": "Dec. 11, 2026",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "description": "Grizzlies All-Big Sky long snapper Jace Eastlick announces 2027 return",
+      "source": "406 MT Sports",
+      "badge": "HONOR",
+      "short": "HONOR",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/a/b8/ab84b377-607b-4796-b27e-3a1b1434ce42/6b1b3a91b6909.preview.jpg?crop=1149%2C604%2C0%2C549",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/a/b8/ab84b377-607b-4796-b27e-3a1b1434ce42/6b1b3a91b6909.preview.jpg?crop=1149%2C604%2C0%2C549"
+    },
+    {
+      "title": "2026 Griz Football Year in Review",
+      "url": "https://gogriz.com/news/2026/12/10/2026-griz-football-year-in-review",
+      "date": "Dec. 10, 2026",
+      "published_at": "2026-12-10T23:10:00+00:00",
+      "description": "MISSOULA - The Montana Grizzlies completed a year of transition with the program's 30th trip to the postseason last week as the No. 15 Grizzlies fell at No. 2 Tarleton State in the second round of the FCS Playoffs.",
+      "source": "GoGriz",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/10/20261115_vsisu_3985_tm.jpg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/10/20261115_vsisu_3985_tm.jpg"
+    },
+    {
+      "title": "Grizzlies safety Brock Beaner announces return for 2027 season",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-safety-brock-beaner-announces-return-for-2027-season/article_e89d2498-865a-4006-aba5-3c73b1fafe2f.html",
+      "date": "Dec. 10, 2026",
+      "published_at": "2026-12-10T22:30:00+00:00",
+      "description": "Grizzlies safety Brock Beaner announces return for 2027 season",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/e/89/e89d2498-865a-4006-aba5-3c73b1fafe2f/6b1b272c7cbd9.preview.jpg?crop=1759%2C924%2C4%2C218&resize=1200%2C631&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/e/89/e89d2498-865a-4006-aba5-3c73b1fafe2f/6b1b272c7cbd9.preview.jpg?crop=1759%2C924%2C4%2C218&resize=1200%2C631&order=crop%2Cresize"
+    },
+    {
+      "title": "Big Sky Breakdown: Jordan Tripp on the Griz season ending at Tarleton State & Montana’s coaching changes",
+      "url": "https://skylinesportsmt.com/big-sky-breakdown-jordan-tripp-on-the-griz-season-ending-at-tarleton-state-montanas-coaching-changes/",
+      "date": "Dec. 10, 2026",
+      "published_at": "2026-12-10T20:49:43+00:00",
+      "description": "December 10, 2026 Big Sky Breakdown: Jordan Tripp on the Griz season ending at Tarleton State & Montana’s coaching changes",
+      "source": "Skyline Sports",
+      "badge": "ANALYSIS",
+      "short": "ANALYS",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/10/Bobby-Kennedy-yells-from-the-sideline-Brooks-Nuanez.jpg",
+      "is_video": true,
+      "youtube_id": "76viVhYjD0c",
+      "video_url": "https://www.youtube.com/watch?v=76viVhYjD0c",
+      "video_thumbnail": "https://i.ytimg.com/vi/76viVhYjD0c/hqdefault.jpg"
+    },
     {
       "title": "Montana football announces DC Sanders, three other assistants not returning for 2027",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-football-announces-dc-sanders-three-other-assistants-not-returning-for-2027/article_eacd562e-5f0f-432b-9638-32722e55b3cd.html",
@@ -1449,66 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/b/48/b48dc58c-2aaa-4761-ba0e-8585262a449d/6afab6e10c8a7.preview.jpg?crop=1762%2C925%2C1%2C127&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Big Sky Breakdown: Jordan Tripp & Ty Gregorak on Brawl of the Wild legacies, the trenches & slowing down the Griz",
-      "url": "https://skylinesportsmt.com/big-sky-breakdown-jordan-tripp-ty-gregorak-on-brawl-of-the-wild-legacies-the-trenches-slowing-down-the-griz/",
-      "date": "Nov. 19, 2026",
-      "published_at": "2026-11-19T07:14:38+00:00",
-      "description": "Colter Nuanez November 19, 2026 Big Sky Breakdown: Jordan Tripp & Ty Gregorak on Brawl of the Wild legacies, the trenches & slowing down the Griz It’s a Brawl Week reunion as Skyline Sports analyst and former Griz linebacker Jordan Tripp an",
-      "source": "Skyline Sports",
-      "badge": "ANALYSIS",
-      "short": "ANALYS",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/01/Brooks-Nuanez-2025-national-championship-Ty-Gregorak-sidelien-scaled.jpeg",
-      "is_video": true,
-      "youtube_id": "iPADkmSs_Nw",
-      "video_url": "https://www.youtube.com/watch?v=iPADkmSs_Nw",
-      "video_thumbnail": "https://i.ytimg.com/vi/iPADkmSs_Nw/hqdefault.jpg"
-    },
-    {
-      "title": "Ridin’ with Rider – Brawl of the Wild preview: coaching the rivalry, the battle up front & the Cats’ recipe vs. the Griz",
-      "url": "https://skylinesportsmt.com/ridin-with-rider-brawl-of-the-wild-preview-coaching-the-rivalry-the-battle-up-front-the-cats-recipe-vs-the-griz/",
-      "date": "Nov. 19, 2026",
-      "published_at": "2026-11-19T07:14:35+00:00",
-      "description": "November 19, 2026 Ridin’ with Rider – Brawl of the Wild preview: coaching the rivalry, the battle up front & the Cats’ recipe vs. the Griz",
-      "source": "Skyline Sports",
-      "badge": "GAME DAY",
-      "short": "GAME D",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2015/11/Michael-Rider-coaches-Trace-Timmer.jpg",
-      "is_video": true,
-      "youtube_id": "JQsjMwFXZSw",
-      "video_url": "https://www.youtube.com/watch?v=JQsjMwFXZSw",
-      "video_thumbnail": "https://i.ytimg.com/vi/JQsjMwFXZSw/hqdefault.jpg"
-    },
-    {
-      "title": "Griz Game Day 11-19-26",
-      "url": "https://missoulian.com/special-section/pdf_7a8dedcc-2efd-4058-997d-641c1028242d.html",
-      "date": "Nov. 19, 2026",
-      "published_at": "2026-11-19T07:00:00+00:00",
-      "description": "Latest Montana football coverage.",
-      "source": "Missoulian",
-      "badge": "GAME DAY",
-      "short": "GAME D",
-      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/7/a8/7a8dedcc-2efd-4058-997d-641c1028242d/6afcd9abe2a20.preview.jpg?resize=300%2C303",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/7/a8/7a8dedcc-2efd-4058-997d-641c1028242d/6afcd9abe2a20.preview.jpg?resize=300%2C303"
-    },
-    {
-      "title": "Griz Game Day 11-19-26",
-      "url": "https://missoulian.com/image_7293beb7-e7d5-464e-bcf8-dbec41b310c1.html",
-      "date": "Nov. 19, 2026",
-      "published_at": "2026-11-19T07:00:00+00:00",
-      "description": "Latest Montana football coverage.",
-      "source": "Missoulian",
-      "badge": "GAME DAY",
-      "short": "GAME D",
-      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/7/29/7293beb7-e7d5-464e-bcf8-dbec41b310c1/6afcda03e0a65.image.jpg?resize=300%2C303",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/7/29/7293beb7-e7d5-464e-bcf8-dbec41b310c1/6afcda03e0a65.image.jpg?resize=300%2C303"
     }
   ]
 }
