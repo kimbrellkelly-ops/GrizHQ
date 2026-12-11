@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:40:35.326052+00:00",
+  "updated": "2026-12-11T03:30:42.732076+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-5",
@@ -183,6 +183,12 @@
   ],
   "news": [
     {
+      "title": "2026 Griz Football Year in Review",
+      "url": "https://gogriz.com/news/2026/12/10/2026-griz-football-year-in-review",
+      "date": "Thu, 10 Dec 2026 16:10:00 MST",
+      "description": "MISSOULA - The Montana Grizzlies completed a year of transition with the program's 30th trip to the postseason last week as the No. 15 Grizzlies fell at No. 2 Tarleton State in the"
+    },
+    {
       "title": "Griz season comes to a close in Texas",
       "url": "https://gogriz.com/news/2026/12/5/football-griz-season-comes-to-a-close-in-texas",
       "date": "Sat, 5 Dec 2026 18:46:00 MST",
@@ -223,12 +229,6 @@
       "url": "https://gogriz.com/news/2026/11/24/football-ah-yat-davis-and-gillman-named-finalists-for-walter-payton-award",
       "date": "Tue, 24 Nov 2026 11:53:00 MST",
       "description": "MISSOULA – Montana's record-setting, \"three-headed monster\" offensive trio of quarterback Keali'i Ah Yat, receiver Brooks Davis and running back Eli Gillman have all been named fin"
-    },
-    {
-      "title": "King a finalist for the Buck Buchanan Award",
-      "url": "https://gogriz.com/news/2026/11/24/football-king-a-finalist-for-the-buck-buchanan-award",
-      "date": "Tue, 24 Nov 2026 09:53:00 MST",
-      "description": "MISSOULA - Grizzly senior defensive end Tyler King has been named a finalist for the 2026 Buck Buchanan Award, given annually to the top defender in the Football Championship Subdi"
     }
   ],
   "depth_chart": {
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-10T09:41:07.622176+00:00"
+    "checked_at": "2026-12-11T03:31:25.145205+00:00"
   },
   "resources": [
     {
@@ -2966,7 +2966,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-12-10T09:40:42.171543+00:00",
+    "source_checked_at": "2026-12-11T03:30:53.388760+00:00",
     "team_summary": [
       {
         "value": "9–5",
@@ -27712,7 +27712,7 @@
     "title": "WATCH – Montana State head coach Brent Vigen weekly press conference previewing Montana in the Brawl of the Wild",
     "date": "Tue, 17 Nov 2026 00:14:18 +0000",
     "url": "https://skylinesportsmt.com/watch-montana-state-head-coach-brent-vigen-weekly-press-conference-previewing-montana-in-the-brawl-of-the-wild/",
-    "youtube_id": "jKosj3ZAow4"
+    "youtube_id": ""
   },
   "fcs_scores_updated": "2026-09-16T06:34:43.966639+00:00",
   "big_sky_standings": [
