@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-11T18:40:40.293520+00:00",
+  "updated": "2026-12-12T09:55:26.061259+00:00",
   "posts": [
+    {
+      "title": "FCS Playoffs - Mercer head coach Joel Taylor, Jyarius Carter and Brayden Smith",
+      "url": "https://www.youtube.com/watch?v=2We1_BpqBQo",
+      "image": "https://i.ytimg.com/vi/2We1_BpqBQo/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 12, 2026",
+      "platform": "youtube",
+      "youtube_id": "2We1_BpqBQo",
+      "published_at": "2026-12-12T00:00:00+00:00"
+    },
+    {
+      "title": "RELIVE the Brawl from yesterday in Bozeman as Montana State beat Montana 42-16.",
+      "url": "https://www.youtube.com/watch?v=k9_4L1M11qk",
+      "image": "https://i.ytimg.com/vi/k9_4L1M11qk/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 11, 2026",
+      "platform": "youtube",
+      "youtube_id": "k9_4L1M11qk",
+      "published_at": "2026-12-11T09:55:26.765230+00:00"
+    },
     {
       "title": "Tennessee Tech has become competitive in the #FCS recently. How has the new SoCon competitor done it",
       "url": "https://www.youtube.com/watch?v=XdPan6RHH4Y",
@@ -104,58 +130,6 @@
       "platform": "youtube",
       "youtube_id": "casjtAMFrdU",
       "published_at": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "title": "Brent Vigen, Dane Steel, Zac Crews, Andrew Aurich postgame – Harvard at Montana State (Dec. 5, 2026)",
-      "url": "https://www.youtube.com/watch?v=LzIJTQfTHRo",
-      "image": "https://i.ytimg.com/vi/LzIJTQfTHRo/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 5, 2026",
-      "platform": "youtube",
-      "youtube_id": "LzIJTQfTHRo",
-      "published_at": "2026-12-05T00:00:00+00:00"
-    },
-    {
-      "title": "\"This team is built for this time of year\" - Montana State senior cornerback @takharicarr4 talking",
-      "url": "https://www.youtube.com/watch?v=WxSkBoTk4Xc",
-      "image": "https://i.ytimg.com/vi/WxSkBoTk4Xc/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 5, 2026",
-      "platform": "youtube",
-      "youtube_id": "WxSkBoTk4Xc",
-      "published_at": "2026-12-05T00:00:00+00:00"
-    },
-    {
-      "title": "Ridin' with Rider - Brawl takeaways, respect in the rivalry & previewing Harvard in FCS playoffs",
-      "url": "https://www.youtube.com/watch?v=RiLDx9Q87Fo",
-      "image": "https://i.ytimg.com/vi/RiLDx9Q87Fo/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 5, 2026",
-      "platform": "youtube",
-      "youtube_id": "RiLDx9Q87Fo",
-      "published_at": "2026-12-05T00:00:00+00:00"
-    },
-    {
-      "title": "RELIVE the Brawl from yesterday in Bozeman as Montana State beat Montana 42-16.",
-      "url": "https://www.youtube.com/watch?v=k9_4L1M11qk",
-      "image": "https://i.ytimg.com/vi/k9_4L1M11qk/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 4, 2026",
-      "platform": "youtube",
-      "youtube_id": "k9_4L1M11qk",
-      "published_at": "2026-12-04T21:32:49.185121+00:00"
     }
   ],
   "profiles": [
