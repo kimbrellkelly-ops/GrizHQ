@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:57:37.797351+00:00",
+  "updated": "2026-12-12T23:36:51.040761+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -204,6 +204,21 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/d/76/d76af914-f4f9-4eb0-8b00-e50018e6ce8a/6b18b1e35545e.preview.jpg?crop=1105%2C580%2C125%2C79"
+    },
+    {
+      "title": "Big Sky Conference",
+      "url": "https://skylinesportsmt.com/nuanez-now-december-8-2026-hour-2-inside-the-fcs-with-samuel-akem/",
+      "date": "Dec. 9, 2026",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "description": "Big Sky Conference December 8, 2026 Nuanez Now December 8, 2026 – Hour 2 – Inside the FCS with Samuel Akem Former Griz receiver Samuel Akem joins Colter Nuanez for Inside the FCS, the weekly Nuanez Now segment breaking down the… Read More »",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2021/12/Sammy-Akem-breaks-free-on-long-touchdown-scaled.jpeg",
+      "is_video": true,
+      "youtube_id": "sv64th2TXhA",
+      "video_url": "https://www.youtube.com/watch?v=sv64th2TXhA",
+      "video_thumbnail": "https://i.ytimg.com/vi/sv64th2TXhA/hqdefault.jpg"
     },
     {
       "title": "Grizzlies starting CB Sage Salopek will be back for 2027 season",
@@ -1494,21 +1509,6 @@
       "youtube_id": "",
       "video_url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/highlights-montana-grizzlies-beat-montana-state-bobcats-in-bozeman/video_021d2597-8341-4ad4-8654-e4583e0d46ae.html",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/0/21/021d2597-8341-4ad4-8654-e4583e0d46ae/6b012ac4e69a2.preview.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "3 questions: No. 8 Grizzlies seek title-clinching upset in Brawl of the Wild",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/3-questions-no-8-grizzlies-seek-title-clinching-upset-in-brawl-of-the-wild/article_73a7c331-3d3c-4f98-888e-7d6d544280a9.html",
-      "date": "Nov. 20, 2026",
-      "published_at": "2026-11-20T19:00:00+00:00",
-      "description": "3 questions: No. 8 Grizzlies seek title-clinching upset in Brawl of the Wild",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/7/3a/73a7c331-3d3c-4f98-888e-7d6d544280a9/6affb11742ec3.preview.jpg?crop=1760%2C924%2C3%2C134&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/7/3a/73a7c331-3d3c-4f98-888e-7d6d544280a9/6affb11742ec3.preview.jpg?crop=1760%2C924%2C3%2C134&resize=1200%2C630&order=crop%2Cresize"
     }
   ]
 }
