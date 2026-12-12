@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:56:44.275642+00:00",
+  "updated": "2026-12-12T07:57:37.797351+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -11,19 +11,34 @@
   ],
   "stories": [
     {
-      "title": "Grizzlies DB Garrett Speer did it 'the hard way' as tryout player turned walk-on",
-      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_553a9adf-f7c4-5ac2-8d26-28b68e03bbc6.html",
-      "date": "Dec. 11, 2026",
-      "published_at": "2026-12-11T14:00:00+00:00",
-      "description": "The grind never stopped for the tryout player who earned a walk-on spot and gained a special teams role in his final season.",
-      "source": "Missoulian",
+      "title": "Montana Grizzly men's club rugby team reaches NCR Division III national title game",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-grizzly-mens-club-rugby-team-reaches-ncr-division-iii-national-title-game/article_7fefd0b0-985a-4bbc-983c-cfe4b1b45267.html",
+      "date": "Dec. 12, 2026",
+      "published_at": "2026-12-12T03:00:00+00:00",
+      "description": "Montana Grizzly men's club rugby team reaches NCR Division III national title game",
+      "source": "406 MT Sports",
       "badge": "GRIZ NEWS",
       "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/2/65/265b5108-0fd1-5477-926d-c8fbb6056141/6b1b5226903b3.image.jpg?resize=300%2C200",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/7/fe/7fefd0b0-985a-4bbc-983c-cfe4b1b45267/6b1cc0fc521d7.preview.jpg?crop=1065%2C560%2C390%2C70",
       "is_video": false,
       "youtube_id": "",
       "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/2/65/265b5108-0fd1-5477-926d-c8fbb6056141/6b1b5226903b3.image.jpg?resize=300%2C200"
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/7/fe/7fefd0b0-985a-4bbc-983c-cfe4b1b45267/6b1cc0fc521d7.preview.jpg?crop=1065%2C560%2C390%2C70"
+    },
+    {
+      "title": "Grizzlies land first commit for 2028 high school football recruiting class",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-land-first-commit-for-2028-high-school-football-recruiting-class/article_535a7473-a2e9-4f23-9542-4441617bb44d.html",
+      "date": "Dec. 12, 2026",
+      "published_at": "2026-12-12T01:15:00+00:00",
+      "description": "Grizzlies land first commit for 2028 high school football recruiting class",
+      "source": "406 MT Sports",
+      "badge": "RECRUITING",
+      "short": "RECRUI",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/5/35/535a7473-a2e9-4f23-9542-4441617bb44d/6b1c9f89ed634.preview.jpg?crop=1173%2C616%2C0%2C22",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/5/35/535a7473-a2e9-4f23-9542-4441617bb44d/6b1c9f89ed634.preview.jpg?crop=1173%2C616%2C0%2C22"
     },
     {
       "title": "Grizzlies DB Garrett Speer did it 'the hard way' as tryout player turned walk-on",
@@ -39,6 +54,21 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/1/f2/1f25f887-ce7b-4745-abef-bbeefc9ad948/6b1b4f19d0a12.preview.jpg?crop=1172%2C615%2C3%2C135"
+    },
+    {
+      "title": "Grizzlies DB Garrett Speer did it 'the hard way' as tryout player turned walk-on",
+      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_553a9adf-f7c4-5ac2-8d26-28b68e03bbc6.html",
+      "date": "Dec. 11, 2026",
+      "published_at": "2026-12-11T14:00:00+00:00",
+      "description": "The grind never stopped for the tryout player who earned a walk-on spot and gained a special teams role in his final season.",
+      "source": "Missoulian",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/2/65/265b5108-0fd1-5477-926d-c8fbb6056141/6b1b5226903b3.image.jpg?resize=300%2C200",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/2/65/265b5108-0fd1-5477-926d-c8fbb6056141/6b1b5226903b3.image.jpg?resize=300%2C200"
     },
     {
       "title": "Grizzlies All-Big Sky long snapper Jace Eastlick announces 2027 return",
@@ -1479,36 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/7/3a/73a7c331-3d3c-4f98-888e-7d6d544280a9/6affb11742ec3.preview.jpg?crop=1760%2C924%2C3%2C134&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "THE MATCHUPS: Brent Vigen, the Brawl veteran, vs. Bobby Kennedy, the rivalry rookie",
-      "url": "https://skylinesportsmt.com/the-matchups-brent-vigen-the-brawl-veteran-vs-bobby-kennedy-the-rivalry-rookie/",
-      "date": "Nov. 20, 2026",
-      "published_at": "2026-11-20T14:30:00+00:00",
-      "description": "Colter Nuanez November 20, 2026 THE MATCHUPS: Brent Vigen, the Brawl veteran, vs. Bobby Kennedy, the rivalry rookie For Brent Vigen’s first six matchups against archrival Montana, he was the “less experienced” head coach in the rivalry. Mon",
-      "source": "Skyline Sports",
-      "badge": "GAME DAY",
-      "short": "GAME D",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/THE-MATCHUPS-Bobby-Kennedy-vs-Brent-Vigen-Brawl-2026.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/THE-MATCHUPS-Bobby-Kennedy-vs-Brent-Vigen-Brawl-2026.jpg"
-    },
-    {
-      "title": "Cat-Griz Football",
-      "url": "https://skylinesportsmt.com/inside-the-fcs-with-samuel-akem-brawl-of-the-wild-edition-the-matchup-the-key-players-whats-at-stake/",
-      "date": "Nov. 20, 2026",
-      "published_at": "2026-11-20T06:06:06+00:00",
-      "description": "Cat-Griz Football November 19, 2026 Inside the FCS with Samuel Akem – Brawl of the Wild edition: the matchup, the key players & what’s at stake Skyline Sports analyst Samuel Akem joins Colter Nuanez for a special Brawl of the Wild edition o",
-      "source": "Skyline Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2025/12/Brooks-Nuanez-Cat-Griz-2025-Zac-Crews-tracks-down-Kealii-Ah-Yat--scaled.jpeg",
-      "is_video": true,
-      "youtube_id": "KtWpFTddQnI",
-      "video_url": "https://www.youtube.com/watch?v=KtWpFTddQnI",
-      "video_thumbnail": "https://i.ytimg.com/vi/KtWpFTddQnI/hqdefault.jpg"
     }
   ]
 }
