@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-13T15:03:16.869428+00:00",
+  "updated": "2026-12-14T05:39:09.314010+00:00",
   "posts": [
+    {
+      "title": "Taco Dowler: Why I stayed at Montana State",
+      "url": "https://www.youtube.com/watch?v=HCjr6ExnHNM",
+      "image": "https://i.ytimg.com/vi/HCjr6ExnHNM/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 14, 2026",
+      "platform": "youtube",
+      "youtube_id": "HCjr6ExnHNM",
+      "published_at": "2026-12-14T00:00:00+00:00"
+    },
     {
       "title": "FCS Playoffs - Montana State's Brent Vigen, RB Adam Jones, TE Rocky Lencioni following Mercer win",
       "url": "https://www.youtube.com/watch?v=EenvVOJlixM",
@@ -130,19 +143,6 @@
       "platform": "youtube",
       "youtube_id": "RUIossqRAZc",
       "published_at": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "title": "Montana State's Brent Vigen previews Mercer in the FCS quarterfinals",
-      "url": "https://www.youtube.com/watch?v=casjtAMFrdU",
-      "image": "https://i.ytimg.com/vi/casjtAMFrdU/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 7, 2026",
-      "platform": "youtube",
-      "youtube_id": "casjtAMFrdU",
-      "published_at": "2026-12-07T00:00:00+00:00"
     }
   ],
   "profiles": [
