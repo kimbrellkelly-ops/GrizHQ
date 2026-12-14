@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:17:09.841106+00:00",
+  "updated": "2026-12-14T02:04:32.725033+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,51 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Montana Grizzly men's rugby team wins Division III national championship",
+      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_cd8087e1-46cb-530e-92c8-17b10f1afaf2.html",
+      "date": "Dec. 13, 2026",
+      "published_at": "2026-12-13T20:30:00+00:00",
+      "description": "The Montana men's club rugby team outlasted Nichols in the National Collegiate Rugby DIII championship game on Sunday in Houston, Texas.",
+      "source": "Missoulian",
+      "badge": "GAME STORY",
+      "short": "GAME S",
+      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/c/d8/cd8087e1-46cb-530e-92c8-17b10f1afaf2/6b1f04079a4b6.preview.jpg?crop=1488%2C781%2C170%2C284&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/c/d8/cd8087e1-46cb-530e-92c8-17b10f1afaf2/6b1f04079a4b6.preview.jpg?crop=1488%2C781%2C170%2C284&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "Montana Grizzly men's rugby team wins Division III national championship",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-grizzly-mens-rugby-team-wins-division-iii-national-championship/article_c7b2bf50-6228-4fe9-9bb1-5fd13e5703f8.html",
+      "date": "Dec. 13, 2026",
+      "published_at": "2026-12-13T20:30:00+00:00",
+      "description": "Montana Grizzly men's rugby team wins Division III national championship",
+      "source": "406 MT Sports",
+      "badge": "GAME STORY",
+      "short": "GAME S",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/c/7b/c7b2bf50-6228-4fe9-9bb1-5fd13e5703f8/6b1f001087de5.preview.jpg?crop=1488%2C781%2C170%2C284&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/c/7b/c7b2bf50-6228-4fe9-9bb1-5fd13e5703f8/6b1f001087de5.preview.jpg?crop=1488%2C781%2C170%2C284&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "No road is long with good company: How football found Brooks Davis",
+      "url": "https://skylinesportsmt.com/no-road-is-long-with-good-company-how-football-found-brooks-davis/",
+      "date": "Dec. 13, 2026",
+      "published_at": "2026-12-13T14:19:48+00:00",
+      "description": "December 13, 2026 No road is long with good company: How football found Brooks Davis",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Brooks-Davis-breaks-Takhari-Carr-takes-off-down-the-sideline.jpeg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Brooks-Davis-breaks-Takhari-Carr-takes-off-down-the-sideline.jpeg"
+    },
     {
       "title": "Montana Grizzly men's club rugby team reaches NCR Division III national title game",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-grizzly-mens-club-rugby-team-reaches-ncr-division-iii-national-title-game/article_7fefd0b0-985a-4bbc-983c-cfe4b1b45267.html",
@@ -1464,51 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/d/d3/dd38015f-cfe7-5860-ad51-7dab5a17f107/6b0206eda3632.image.jpg?resize=300%2C234"
-    },
-    {
-      "title": "Live updates: Montana State Bobcats host Montana Grizzlies in 126th Brawl of the Wild",
-      "url": "https://406mtsports.com/college/big-sky-conference/montana-state-university/live-updates-montana-state-bobcats-host-montana-grizzlies-in-126th-brawl-of-the-wild/article_69f12940-8c62-4c1b-9f64-2a1252e53b54.html",
-      "date": "Nov. 21, 2026",
-      "published_at": "2026-11-21T18:45:00+00:00",
-      "description": "Live updates: Montana State Bobcats host Montana Grizzlies in 126th Brawl of the Wild",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/9f/69f12940-8c62-4c1b-9f64-2a1252e53b54/6b0110ada8a8d.preview.jpg?crop=1746%2C917%2C0%2C34&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/9f/69f12940-8c62-4c1b-9f64-2a1252e53b54/6b0110ada8a8d.preview.jpg?crop=1746%2C917%2C0%2C34&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Brawl: Bobcats pull away from Griz again, win 42-16",
-      "url": "https://dailyinterlake.com/news/2026/nov/21/brawl-bobcats-pull-away-from-griz-again-win-42-16/",
-      "date": "Nov. 21, 2026",
-      "published_at": "2026-11-21T07:35:00+00:00",
-      "description": "Updated 6 hours, 12 minutes ago Brawl: Bobcats pull away from Griz again, win 42-16 For a third straight time the Montana State Bobcats outplayed the Montana Grizzlies in the second half, this time for a convincing 42-16 football win behind",
-      "source": "Daily Inter Lake",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://hagadone.media.clients.ellingtoncms.com/static-4/dailyinterlake/images/default-social.jpg?v=2",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://hagadone.media.clients.ellingtoncms.com/static-4/dailyinterlake/images/default-social.jpg?v=2"
-    },
-    {
-      "title": "Highlights: Montana Grizzlies beat Montana State Bobcats in Bozeman",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/highlights-montana-grizzlies-beat-montana-state-bobcats-in-bozeman/video_021d2597-8341-4ad4-8654-e4583e0d46ae.html",
-      "date": "Nov. 21, 2026",
-      "published_at": "2026-11-21T05:19:00+00:00",
-      "description": "Highlights: Montana Grizzlies beat Montana State Bobcats in Bozeman",
-      "source": "406 MT Sports",
-      "badge": "GAME STORY",
-      "short": "GAME S",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/0/21/021d2597-8341-4ad4-8654-e4583e0d46ae/6b012ac4e69a2.preview.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": true,
-      "youtube_id": "",
-      "video_url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/highlights-montana-grizzlies-beat-montana-state-bobcats-in-bozeman/video_021d2597-8341-4ad4-8654-e4583e0d46ae.html",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/0/21/021d2597-8341-4ad4-8654-e4583e0d46ae/6b012ac4e69a2.preview.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize"
     }
   ]
 }
