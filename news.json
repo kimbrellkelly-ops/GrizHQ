@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T02:04:32.725033+00:00",
+  "updated": "2026-12-14T17:17:21.966508+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,21 +10,6 @@
     "Skyline Sports"
   ],
   "stories": [
-    {
-      "title": "Montana Grizzly men's rugby team wins Division III national championship",
-      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_cd8087e1-46cb-530e-92c8-17b10f1afaf2.html",
-      "date": "Dec. 13, 2026",
-      "published_at": "2026-12-13T20:30:00+00:00",
-      "description": "The Montana men's club rugby team outlasted Nichols in the National Collegiate Rugby DIII championship game on Sunday in Houston, Texas.",
-      "source": "Missoulian",
-      "badge": "GAME STORY",
-      "short": "GAME S",
-      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/c/d8/cd8087e1-46cb-530e-92c8-17b10f1afaf2/6b1f04079a4b6.preview.jpg?crop=1488%2C781%2C170%2C284&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/c/d8/cd8087e1-46cb-530e-92c8-17b10f1afaf2/6b1f04079a4b6.preview.jpg?crop=1488%2C781%2C170%2C284&resize=1200%2C630&order=crop%2Cresize"
-    },
     {
       "title": "Montana Grizzly men's rugby team wins Division III national championship",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-grizzly-mens-rugby-team-wins-division-iii-national-championship/article_c7b2bf50-6228-4fe9-9bb1-5fd13e5703f8.html",
@@ -39,6 +24,21 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/c/7b/c7b2bf50-6228-4fe9-9bb1-5fd13e5703f8/6b1f001087de5.preview.jpg?crop=1488%2C781%2C170%2C284&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "Montana Grizzly men's rugby team wins Division III national championship",
+      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_cd8087e1-46cb-530e-92c8-17b10f1afaf2.html",
+      "date": "Dec. 13, 2026",
+      "published_at": "2026-12-13T20:30:00+00:00",
+      "description": "The Montana men's club rugby team outlasted Nichols in the National Collegiate Rugby DIII championship game on Sunday in Houston, Texas.",
+      "source": "Missoulian",
+      "badge": "GAME STORY",
+      "short": "GAME S",
+      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/c/d8/cd8087e1-46cb-530e-92c8-17b10f1afaf2/6b1f04079a4b6.preview.jpg?crop=1488%2C781%2C170%2C284&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/c/d8/cd8087e1-46cb-530e-92c8-17b10f1afaf2/6b1f04079a4b6.preview.jpg?crop=1488%2C781%2C170%2C284&resize=1200%2C630&order=crop%2Cresize"
     },
     {
       "title": "No road is long with good company: How football found Brooks Davis",
