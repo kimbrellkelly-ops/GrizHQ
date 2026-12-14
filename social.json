@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-14T05:39:09.314010+00:00",
+  "updated": "2026-12-14T23:26:14.875210+00:00",
   "posts": [
+    {
+      "title": "Montana State Harvard 2026 Playoffs",
+      "url": "https://www.youtube.com/watch?v=RUCJ1WQ5ohs",
+      "image": "https://i.ytimg.com/vi/RUCJ1WQ5ohs/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 14, 2026",
+      "platform": "youtube",
+      "youtube_id": "RUCJ1WQ5ohs",
+      "published_at": "2026-12-14T00:00:00+00:00"
+    },
     {
       "title": "Taco Dowler: Why I stayed at Montana State",
       "url": "https://www.youtube.com/watch?v=HCjr6ExnHNM",
