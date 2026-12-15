@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:17:21.966508+00:00",
+  "updated": "2026-12-15T13:23:37.950274+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Griz WR Monte Gillman appreciative for larger role in 2026 season",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/griz-wr-monte-gillman-appreciative-for-larger-role-in-2026-season/article_74aba866-e539-418b-a1a0-9f2e33fbd5b1.html",
+      "date": "Dec. 14, 2026",
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "description": "Griz WR Monte Gillman appreciative for larger role in 2026 season",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/7/4a/74aba866-e539-418b-a1a0-9f2e33fbd5b1/6b1f83e854bce.preview.jpg?crop=1718%2C902%2C47%2C58&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/7/4a/74aba866-e539-418b-a1a0-9f2e33fbd5b1/6b1f83e854bce.preview.jpg?crop=1718%2C902%2C47%2C58&resize=1200%2C630&order=crop%2Cresize"
+    },
     {
       "title": "Montana Grizzly men's rugby team wins Division III national championship",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-grizzly-mens-rugby-team-wins-division-iii-national-championship/article_c7b2bf50-6228-4fe9-9bb1-5fd13e5703f8.html",
@@ -1494,21 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/8/17/817796f6-d7dc-4dea-ae77-f987479a0674/6b0272a84c220.preview.jpg?crop=1763%2C926%2C0%2C91&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "126th Brawl of the Wild",
-      "url": "https://missoulian.com/sports/college/big-sky-conference/montana-state-university/image_dd38015f-cfe7-5860-ad51-7dab5a17f107.html",
-      "date": "Nov. 21, 2026",
-      "published_at": "2026-11-21T20:43:00+00:00",
-      "description": "Montana's Eli Gillman carries the ball as Montana State's Gianni Edwards (15) and another Bobcat try to tackle him and Brooks Davis (3) blocks in the 126th Brawl of the Wild on Saturday, Nov. 21 at Bobcat Stadium in Bozeman.",
-      "source": "Missoulian",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/d/d3/dd38015f-cfe7-5860-ad51-7dab5a17f107/6b0206eda3632.image.jpg?resize=300%2C234",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/d/d3/dd38015f-cfe7-5860-ad51-7dab5a17f107/6b0206eda3632.image.jpg?resize=300%2C234"
     }
   ]
 }
