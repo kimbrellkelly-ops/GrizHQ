@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T05:11:20.740992+00:00",
+  "updated": "2026-12-16T01:13:38.631996+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-5",
@@ -183,6 +183,18 @@
   ],
   "news": [
     {
+      "title": "Five Grizzlies named AP All-Americans",
+      "url": "https://gogriz.com/news/2026/12/15/football-five-grizzlies-named-ap-all-americans",
+      "date": "Tue, 15 Dec 2026 16:31:00 MST",
+      "description": "Five Montana Grizzlies have been named to the Associated Press All-America Team, the AP announced on Tuesday."
+    },
+    {
+      "title": "FCS National Award Winners to be announced Thursday",
+      "url": "https://gogriz.com/news/2026/12/15/football-fcs-national-award-winners-to-be-announced-thursday",
+      "date": "Tue, 15 Dec 2026 14:08:00 MST",
+      "description": "MISSOULA - Montana's four finalists for the 2026 FCS year-end honors will find out if they have earned the subdivision's top prizes this week when Stats Perform presents its annual"
+    },
+    {
       "title": "2026 Griz Football Year in Review",
       "url": "https://gogriz.com/news/2026/12/10/2026-griz-football-year-in-review",
       "date": "Thu, 10 Dec 2026 16:10:00 MST",
@@ -217,18 +229,6 @@
       "url": "https://gogriz.com/news/2026/11/25/football-gillman-king-named-league-mvps-as-15-grizzlies-earn-all-big-sky-honors",
       "date": "Wed, 25 Nov 2026 12:44:00 MST",
       "description": "MISSOULA - The Montana Grizzlies earned Most Valuable Player awards on offense and defense for the first time in a quarter century, and a league-high 10 players earned first team a"
-    },
-    {
-      "title": "Griz to host Cardinals in first round playoff dual",
-      "url": "https://gogriz.com/news/2026/11/24/football-griz-to-host-cardinals-in-first-round-playoff-dual",
-      "date": "Tue, 24 Nov 2026 18:22:00 MST",
-      "description": "MISSOULA - The second season has arrived and for the record 30th time in program history Montana has advanced to the FCS playoffs as the No. 15 Grizzlies host the University of the"
-    },
-    {
-      "title": "Ah Yat, Davis and Gillman named finalists for Walter Payton Award",
-      "url": "https://gogriz.com/news/2026/11/24/football-ah-yat-davis-and-gillman-named-finalists-for-walter-payton-award",
-      "date": "Tue, 24 Nov 2026 11:53:00 MST",
-      "description": "MISSOULA – Montana's record-setting, \"three-headed monster\" offensive trio of quarterback Keali'i Ah Yat, receiver Brooks Davis and running back Eli Gillman have all been named fin"
     }
   ],
   "depth_chart": {
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-15T05:11:51.299423+00:00"
+    "checked_at": "2026-12-16T01:14:17.154546+00:00"
   },
   "resources": [
     {
@@ -2966,7 +2966,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-12-15T05:11:25.760447+00:00",
+    "source_checked_at": "2026-12-16T01:13:46.913773+00:00",
     "team_summary": [
       {
         "value": "9–5",
