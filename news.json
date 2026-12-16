@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:36:25.165515+00:00",
+  "updated": "2026-12-16T23:34:24.855530+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -54,6 +54,21 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/4/5a/45ab667d-689f-4bd3-a195-ba3ae0b7d541/6b21f7743d8f3.preview.jpg?crop=1701%2C893%2C0%2C31&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "Nuanez Now December 15, 2026 – Hour 2 – Inside the FCS: Samuel Akem on Vigen to Colorado State, Griz coaching changes & the FCS semifinals",
+      "url": "https://skylinesportsmt.com/nuanez-now-december-15-2026-hour-2-inside-the-fcs-samuel-akem-on-vigen-to-colorado-state-griz-coaching-changes-the-fcs-semifinals/",
+      "date": "Dec. 16, 2026",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "description": "December 15, 2026 Nuanez Now December 15, 2026 – Hour 2 – Inside the FCS: Samuel Akem on Vigen to Colorado State, Griz coaching changes & the FCS semifinals",
+      "source": "Skyline Sports",
+      "badge": "INSIDER",
+      "short": "INSIDE",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2021/10/Blake-Hempstead-Dixie-State-at-Montana-Sammy-Akem-gets-loose.jpeg",
+      "is_video": true,
+      "youtube_id": "YdGkE-n866g",
+      "video_url": "https://www.youtube.com/watch?v=YdGkE-n866g",
+      "video_thumbnail": "https://i.ytimg.com/vi/YdGkE-n866g/hqdefault.jpg"
     },
     {
       "title": "Five Grizzlies named AP All-Americans",
@@ -1494,21 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/d/16/d16d20dd-0700-4d29-b214-c7961205f458/6b04c767d1f8e.preview.jpg?crop=1760%2C924%2C3%2C180&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Montana’s Bobby Kennedy, Peyton Wing & Brooks Davis after Brawl of the Wild at Montana State",
-      "url": "https://skylinesportsmt.com/montanas-bobby-kennedy-peyton-wing-brooks-davis-after-brawl-of-the-wild-at-montana-state/",
-      "date": "Nov. 22, 2026",
-      "published_at": "2026-11-22T20:26:00+00:00",
-      "description": "Colter Nuanez November 22, 2026 Montana’s Bobby Kennedy, Peyton Wing & Brooks Davis after Brawl of the Wild at Montana State Montana head coach Bobby Kennedy, Peyton Wing and Brooks Davis meet the media after the 2026 Brawl of the Wild… Rea",
-      "source": "Skyline Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Bobby-Kennedy-celebrates-a-penalty-on-The-Cats.jpeg",
-      "is_video": true,
-      "youtube_id": "HLTgkuZ6cNI",
-      "video_url": "https://www.youtube.com/watch?v=HLTgkuZ6cNI",
-      "video_thumbnail": "https://i.ytimg.com/vi/HLTgkuZ6cNI/hqdefault.jpg"
     }
   ]
 }
