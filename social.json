@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-15T16:54:41.279810+00:00",
+  "updated": "2026-12-16T07:50:09.445362+00:00",
   "posts": [
+    {
+      "title": "\"The time is right now for the Montana Grizzlies.\" ⏰",
+      "url": "https://www.youtube.com/watch?v=ioXuRYTBWlg",
+      "image": "https://i.ytimg.com/vi/ioXuRYTBWlg/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 16, 2026",
+      "platform": "youtube",
+      "youtube_id": "ioXuRYTBWlg",
+      "published_at": "2026-12-16T00:00:00+00:00"
+    },
     {
       "title": "Big Sky Breakdown: Brooks Nuanez on Brent Vigen leaving for Colorado State & what's next for MSU, UM",
       "url": "https://www.youtube.com/watch?v=uKJ-BMFX_tA",
@@ -156,19 +169,6 @@
       "platform": "youtube",
       "youtube_id": "Tlh35BPOVgo",
       "published_at": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "title": "Montana State OT Titan Fleischmann at the NFF Annual Awards Dinner",
-      "url": "https://www.youtube.com/watch?v=RUIossqRAZc",
-      "image": "https://i.ytimg.com/vi/RUIossqRAZc/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 9, 2026",
-      "platform": "youtube",
-      "youtube_id": "RUIossqRAZc",
-      "published_at": "2026-12-09T00:00:00+00:00"
     }
   ],
   "profiles": [
