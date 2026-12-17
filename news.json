@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:56:08.822195+00:00",
+  "updated": "2026-12-17T20:52:40.323942+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -99,6 +99,36 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/15/AP_All-America_Web.jpg"
+    },
+    {
+      "title": "Big Sky Conference",
+      "url": "https://skylinesportsmt.com/potential-candidates-for-montanas-defensive-coordinator-job/",
+      "date": "Dec. 15, 2026",
+      "published_at": "2026-12-15T00:00:39+00:00",
+      "description": "Big Sky Conference December 14, 2026 Potential candidates for Montana’s defensive coordinator job MISSOULA, Montana — Bobby Kennedy’s first offseason as Montana’s head coach starts with a search for a new defensive coordinator.… Read More »",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/10/Bobby-Kennedy-pregame-on-the-field-Brooks-Nuanez-scaled.jpg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/10/Bobby-Kennedy-pregame-on-the-field-Brooks-Nuanez-scaled.jpg"
+    },
+    {
+      "title": "Nuanez Now December 14, 2026 – Hour 2 – Monday Afternoon QB with Marty Mornhinweg",
+      "url": "https://skylinesportsmt.com/nuanez-now-december-14-2026-hour-2-monday-afternoon-qb-with-marty-mornhinweg/",
+      "date": "Dec. 15, 2026",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "description": "December 14, 2026 Nuanez Now December 14, 2026 – Hour 2 – Monday Afternoon QB with Marty Mornhinweg Former NFL head coach and Griz football alum Marty Mornhinweg joins Colter Nuanez in studio for Monday Afternoon QB on…",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/04/Marty-Mornhinweg-laughs-with-Bobby-Kennedy-and-Dalton-Sneed-scaled.jpeg",
+      "is_video": true,
+      "youtube_id": "xFHqgyyVN1Y",
+      "video_url": "https://www.youtube.com/watch?v=xFHqgyyVN1Y",
+      "video_thumbnail": "https://i.ytimg.com/vi/xFHqgyyVN1Y/hqdefault.jpg"
     },
     {
       "title": "Griz WR Monte Gillman appreciative for larger role in 2026 season",
@@ -1479,36 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/4/b5/4b5c3dd0-78bd-4239-9706-c4ce0aaeaf4f/6b03ecca39456.preview.jpg?crop=1620%2C851%2C68%2C70&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Montana secures dominant win over Carroll College 10 days out from Big Sky opener",
-      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_59a566b0-4605-5eef-b144-7073cd113841.html",
-      "date": "Nov. 24, 2026",
-      "published_at": "2026-11-24T04:45:00+00:00",
-      "description": "The Grizzlies improved to 3-3 with the win.",
-      "source": "Missoulian",
-      "badge": "GAME STORY",
-      "short": "GAME S",
-      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/9/ec/9ec90420-af6c-5adf-8edd-3ffba481ee1a/6b0501828e9dd.image.jpg?resize=300%2C200",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/9/ec/9ec90420-af6c-5adf-8edd-3ffba481ee1a/6b0501828e9dd.image.jpg?resize=300%2C200"
-    },
-    {
-      "title": "WATCH – Montana’s Bobby Kennedy, Dyllan Drummond & Nai Mose preview FCS Playoffs opener vs. Incarnate Word",
-      "url": "https://skylinesportsmt.com/watch-montanas-bobby-kennedy-dyllan-drummond-nai-mose-preview-fcs-playoffs-opener-vs-incarnate-word/",
-      "date": "Nov. 24, 2026",
-      "published_at": "2026-11-24T01:19:34+00:00",
-      "description": "Colter Nuanez November 23, 2026 WATCH – Montana’s Bobby Kennedy, Dyllan Drummond & Nai Mose preview FCS Playoffs opener vs. Incarnate Word Montana head coach Bobby Kennedy, offensive lineman Dyllan Drummond and linebacker Nai Mose met the m",
-      "source": "Skyline Sports",
-      "badge": "INSIDER",
-      "short": "INSIDE",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/10/Bobby-Kennedy-walks-the-Griz-sideline-Brooks-Nuanez.jpg",
-      "is_video": true,
-      "youtube_id": "Sc09djEveHs",
-      "video_url": "https://www.youtube.com/watch?v=Sc09djEveHs",
-      "video_thumbnail": "https://i.ytimg.com/vi/Sc09djEveHs/hqdefault.jpg"
     }
   ]
 }
