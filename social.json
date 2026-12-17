@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-16T18:35:04.041393+00:00",
+  "updated": "2026-12-17T00:36:19.101853+00:00",
   "posts": [
+    {
+      "title": "Big Sky Breakdown: JP Flynn on Brent Vigen to Colorado State, MSU's next coach & Stephen F. Austin",
+      "url": "https://www.youtube.com/watch?v=458oPJC0g84",
+      "image": "https://i.ytimg.com/vi/458oPJC0g84/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 16, 2026",
+      "platform": "youtube",
+      "youtube_id": "458oPJC0g84",
+      "published_at": "2026-12-16T00:00:00+00:00"
+    },
     {
       "title": "\"The time is right now for the Montana Grizzlies.\" ⏰",
       "url": "https://www.youtube.com/watch?v=ioXuRYTBWlg",
@@ -117,58 +130,6 @@
       "platform": "youtube",
       "youtube_id": "3gkMJyc_U0w",
       "published_at": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "title": "Big Sky Breakdown: Jordan Tripp on the Griz season ending at Tarleton State & UM's coaching changes",
-      "url": "https://www.youtube.com/watch?v=76viVhYjD0c",
-      "image": "https://i.ytimg.com/vi/76viVhYjD0c/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 10, 2026",
-      "platform": "youtube",
-      "youtube_id": "76viVhYjD0c",
-      "published_at": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "title": "Brawl of the Wild Coaches' Corner - Brent Vigen on MSU hosting Mercer in quarters of FCS Playoffs",
-      "url": "https://www.youtube.com/watch?v=ANL7Of0A69g",
-      "image": "https://i.ytimg.com/vi/ANL7Of0A69g/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 10, 2026",
-      "platform": "youtube",
-      "youtube_id": "ANL7Of0A69g",
-      "published_at": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "title": "Ridin' with Rider - Montana State coaching tree, SoCon teams coming to Bozeman & memories of 2006",
-      "url": "https://www.youtube.com/watch?v=fBmr-Jo9JsM",
-      "image": "https://i.ytimg.com/vi/fBmr-Jo9JsM/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 10, 2026",
-      "platform": "youtube",
-      "youtube_id": "fBmr-Jo9JsM",
-      "published_at": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "title": "Big Sky Breakdown: JP Flynn on Montana State's Harvard win, the run game & Mercer",
-      "url": "https://www.youtube.com/watch?v=Tlh35BPOVgo",
-      "image": "https://i.ytimg.com/vi/Tlh35BPOVgo/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 10, 2026",
-      "platform": "youtube",
-      "youtube_id": "Tlh35BPOVgo",
-      "published_at": "2026-12-10T00:00:00+00:00"
     }
   ],
   "profiles": [
