@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:43:24.234369+00:00",
+  "updated": "2026-12-18T06:37:28.297504+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-5",
@@ -183,6 +183,12 @@
   ],
   "news": [
     {
+      "title": "Gillman named runner-up for Walter Payton Award",
+      "url": "https://gogriz.com/news/2026/12/17/football-gillman-named-runner-up-for-walter-payton-award",
+      "date": "Thu, 17 Dec 2026 19:04:00 MST",
+      "description": "MISSOULA - Eli Gillman, the most prolific running back in Montana history, capped his record-shattering career as the runner-up for the 2026 Walter Payton Award, Stats Perform anno"
+    },
+    {
       "title": "Five Grizzlies named AP All-Americans",
       "url": "https://gogriz.com/news/2026/12/15/football-five-grizzlies-named-ap-all-americans",
       "date": "Tue, 15 Dec 2026 16:31:00 MST",
@@ -223,12 +229,6 @@
       "url": "https://gogriz.com/news/2026/11/29/football-griz-out-dual-cardinals-earn-48-32-playoff-win",
       "date": "Sun, 29 Nov 2026 00:30:00 MST",
       "description": "MISSOULA – Montana opened the FCS playoffs with a gritty, back-and-forth, 48-32 victory over Incarnate Word in the first meeting between the two programs Saturday at Washington-Gri"
-    },
-    {
-      "title": "Gillman, King named league MVPs as 15 Grizzlies earn All-Big Sky honors",
-      "url": "https://gogriz.com/news/2026/11/25/football-gillman-king-named-league-mvps-as-15-grizzlies-earn-all-big-sky-honors",
-      "date": "Wed, 25 Nov 2026 12:44:00 MST",
-      "description": "MISSOULA - The Montana Grizzlies earned Most Valuable Player awards on offense and defense for the first time in a quarter century, and a league-high 10 players earned first team a"
     }
   ],
   "depth_chart": {
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-18T00:44:29.177645+00:00"
+    "checked_at": "2026-12-18T06:37:58.722911+00:00"
   },
   "resources": [
     {
@@ -2966,7 +2966,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-12-18T00:43:29.874669+00:00",
+    "source_checked_at": "2026-12-18T06:37:34.729406+00:00",
     "team_summary": [
       {
         "value": "9–5",
@@ -27712,7 +27712,7 @@
     "title": "WATCH – Montana State head coach Brent Vigen weekly press conference previewing Montana in the Brawl of the Wild",
     "date": "Tue, 17 Nov 2026 00:14:18 +0000",
     "url": "https://skylinesportsmt.com/watch-montana-state-head-coach-brent-vigen-weekly-press-conference-previewing-montana-in-the-brawl-of-the-wild/",
-    "youtube_id": "jKosj3ZAow4"
+    "youtube_id": ""
   },
   "fcs_scores_updated": "2026-09-16T06:34:43.966639+00:00",
   "big_sky_standings": [
