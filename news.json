@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:20:59.254649+00:00",
+  "updated": "2026-12-18T10:41:56.619122+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,51 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Nuanez Now December 17, 2026 – Hour 1 – In the Trenches with Andre Patterson on Vigen to Colorado State, the Griz staff & the NFL playoff race",
+      "url": "https://skylinesportsmt.com/nuanez-now-december-17-2026-hour-1-in-the-trenches-with-andre-patterson-on-vigen-to-colorado-state-the-griz-staff-the-nfl-playoff-race/",
+      "date": "Dec. 18, 2026",
+      "published_at": "2026-12-18T04:45:48+00:00",
+      "description": "December 17, 2026 Nuanez Now December 17, 2026 – Hour 1 – In the Trenches with Andre Patterson on Vigen to Colorado State, the Griz staff & the NFL playoff race",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Bobby-Kennedy-celebrates-a-penalty-on-The-Cats.jpeg",
+      "is_video": true,
+      "youtube_id": "SHHTdk19S_Q",
+      "video_url": "https://www.youtube.com/watch?v=SHHTdk19S_Q",
+      "video_thumbnail": "https://i.ytimg.com/vi/SHHTdk19S_Q/hqdefault.jpg"
+    },
+    {
+      "title": "Brungard edges Montana’s Gillman for second straight Payton; Bueno, Modrzewski, Whitten round out FCS national award winners",
+      "url": "https://skylinesportsmt.com/brungard-edges-montanas-gillman-for-second-straight-payton-bueno-modrzewski-whitten-round-out-fcs-national-award-winners/",
+      "date": "Dec. 18, 2026",
+      "published_at": "2026-12-18T03:42:37+00:00",
+      "description": "December 17, 2026 Brungard edges Montana’s Gillman for second straight Payton; Bueno, Modrzewski, Whitten round out FCS national award winners",
+      "source": "Skyline Sports",
+      "badge": "HONOR",
+      "short": "HONOR",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/12/FCS-National-Awards-2026-winners.jpg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/12/FCS-National-Awards-2026-winners.jpg"
+    },
+    {
+      "title": "Eli Gillman's runner-up finish highlights 9 Cats, Griz in FCS national awards",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/eli-gillmans-runner-up-finish-highlights-9-cats-griz-in-fcs-national-awards/article_225926a6-67cb-4954-a165-dce8502addb7.html",
+      "date": "Dec. 18, 2026",
+      "published_at": "2026-12-18T02:45:00+00:00",
+      "description": "Eli Gillman's runner-up finish highlights 9 Cats, Griz in FCS national awards",
+      "source": "406 MT Sports",
+      "badge": "HONOR",
+      "short": "HONOR",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/2/25/225926a6-67cb-4954-a165-dce8502addb7/6b249e1f48078.preview.jpg?crop=1702%2C894%2C0%2C31&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": true,
+      "youtube_id": "whzzuyMwkx8",
+      "video_url": "https://www.youtube.com/watch?v=whzzuyMwkx8",
+      "video_thumbnail": "https://i.ytimg.com/vi/whzzuyMwkx8/hqdefault.jpg"
+    },
     {
       "title": "Gillman named runner-up for Walter Payton Award",
       "url": "https://gogriz.com/news/2026/12/17/football-gillman-named-runner-up-for-walter-payton-award",
@@ -1464,51 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/15/20261114_montanavsidahostate_232.jpg"
-    },
-    {
-      "title": "Four Montana Grizzlies named finalists for FCS national awards",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/four-montana-grizzlies-named-finalists-for-fcs-national-awards/article_472865a9-a03b-4f42-a6e1-1e2d2ed2fda1.html",
-      "date": "Nov. 24, 2026",
-      "published_at": "2026-11-24T20:00:00+00:00",
-      "description": "Four Montana Grizzlies named finalists for FCS national awards",
-      "source": "406 MT Sports",
-      "badge": "HONOR",
-      "short": "HONOR",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/4/72/472865a9-a03b-4f42-a6e1-1e2d2ed2fda1/6b05e9e6c536d.preview.jpg?crop=1626%2C854%2C0%2C30&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/4/72/472865a9-a03b-4f42-a6e1-1e2d2ed2fda1/6b05e9e6c536d.preview.jpg?crop=1626%2C854%2C0%2C30&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Ah Yat, Davis and Gillman named finalists for Walter Payton Award",
-      "url": "https://gogriz.com/news/2026/11/24/football-ah-yat-davis-and-gillman-named-finalists-for-walter-payton-award",
-      "date": "Nov. 24, 2026",
-      "published_at": "2026-11-24T18:53:00+00:00",
-      "description": "MISSOULA – Montana's record-setting, \"three-headed monster\" offensive trio of quarterback Keali'i Ah Yat, receiver Brooks Davis and running back Eli Gillman have all been named finalists for the 2026 Walter Payton Award, Stats Perform annou",
-      "source": "GoGriz",
-      "badge": "HONOR",
-      "short": "HONOR",
-      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/24/Walter_Payton_Finalists_-_Web.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/24/Walter_Payton_Finalists_-_Web.jpg"
-    },
-    {
-      "title": "King a finalist for the Buck Buchanan Award",
-      "url": "https://gogriz.com/news/2026/11/24/football-king-a-finalist-for-the-buck-buchanan-award",
-      "date": "Nov. 24, 2026",
-      "published_at": "2026-11-24T16:53:00+00:00",
-      "description": "MISSOULA - Grizzly senior defensive end Tyler King has been named a finalist for the 2026 Buck Buchanan Award, given annually to the top defender in the Football Championship Subdivision, Stats Perform announced Tuesday.",
-      "source": "GoGriz",
-      "badge": "HONOR",
-      "short": "HONOR",
-      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/24/Buck_Buchanan_Finalist_King_-_Web.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/24/Buck_Buchanan_Finalist_King_-_Web.jpg"
     }
   ]
 }
