@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:37:03.755407+00:00",
+  "updated": "2026-12-18T14:24:26.882890+00:00",
   "posts": [
     {
       "title": "Sam Herder: How big a distraction is a coaching change in the FCS semifinals?",
@@ -26,6 +26,19 @@
       "platform": "youtube",
       "youtube_id": "VXGhCVA7h4Y",
       "published_at": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "title": "RELIVE the Brawl from yesterday in Bozeman as Montana State beat Montana 42-16.",
+      "url": "https://www.youtube.com/watch?v=k9_4L1M11qk",
+      "image": "https://i.ytimg.com/vi/k9_4L1M11qk/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 17, 2026",
+      "platform": "youtube",
+      "youtube_id": "k9_4L1M11qk",
+      "published_at": "2026-12-17T14:24:27.775105+00:00"
     },
     {
       "title": "Marty Mornhinweg: Why a coach leaves Montana State for Colorado State",
@@ -156,19 +169,6 @@
       "platform": "youtube",
       "youtube_id": "2We1_BpqBQo",
       "published_at": "2026-12-12T00:00:00+00:00"
-    },
-    {
-      "title": "RELIVE the Brawl from yesterday in Bozeman as Montana State beat Montana 42-16.",
-      "url": "https://www.youtube.com/watch?v=k9_4L1M11qk",
-      "image": "https://i.ytimg.com/vi/k9_4L1M11qk/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 11, 2026",
-      "platform": "youtube",
-      "youtube_id": "k9_4L1M11qk",
-      "published_at": "2026-12-11T09:55:26.765230+00:00"
     }
   ],
   "profiles": [
