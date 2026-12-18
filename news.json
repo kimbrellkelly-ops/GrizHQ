@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:30:18.413059+00:00",
+  "updated": "2026-12-18T20:44:13.435899+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,36 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "13 Cats, Griz make Sports Illustrated/FCS Football Central All-American Team",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/13-cats-griz-make-sports-illustrated-fcs-football-central-all-american-team/article_0750529e-fce1-4246-9d39-381df396b5fc.html",
+      "date": "Dec. 18, 2026",
+      "published_at": "2026-12-18T19:30:00+00:00",
+      "description": "13 Cats, Griz make Sports Illustrated/FCS Football Central All-American Team",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/0/75/0750529e-fce1-4246-9d39-381df396b5fc/6b2589463c2f0.preview.jpg?crop=1701%2C893%2C0%2C31&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": true,
+      "youtube_id": "whzzuyMwkx8",
+      "video_url": "https://www.youtube.com/watch?v=whzzuyMwkx8",
+      "video_thumbnail": "https://i.ytimg.com/vi/whzzuyMwkx8/hqdefault.jpg"
+    },
+    {
+      "title": "FCS Central on SI names Four Griz to All-America Teams",
+      "url": "https://gogriz.com/news/2026/12/18/football-fcs-central-on-si-names-four-griz-to-all-america-teams",
+      "date": "Dec. 18, 2026",
+      "published_at": "2026-12-18T18:35:00+00:00",
+      "description": "MISSOULA - Four Montana Grizzlies were named to one of three FCS Central on Sports Illustrated All-America teams, the publication announced Friday.",
+      "source": "GoGriz",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/18/Cover_Web.png",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/18/Cover_Web.png"
+    },
     {
       "title": "Nuanez Now December 17, 2026 – Hour 1 – In the Trenches with Andre Patterson on Vigen to Colorado State, the Griz staff & the NFL playoff race",
       "url": "https://skylinesportsmt.com/nuanez-now-december-17-2026-hour-1-in-the-trenches-with-andre-patterson-on-vigen-to-colorado-state-the-griz-staff-the-nfl-playoff-race/",
@@ -1479,36 +1509,6 @@
       "youtube_id": "_JZ3ek1U4iU",
       "video_url": "https://www.youtube.com/watch?v=_JZ3ek1U4iU",
       "video_thumbnail": "https://i.ytimg.com/vi/_JZ3ek1U4iU/hqdefault.jpg"
-    },
-    {
-      "title": "All-Big Sky: UM's Gillman, King and MSU's Crews are MVPs",
-      "url": "https://dailyinterlake.com/news/2026/nov/25/all-big-sky-ums-gillman-king-and-msus-crews-are-mvps/",
-      "date": "Nov. 25, 2026",
-      "published_at": "2026-11-25T01:30:00+00:00",
-      "description": "Updated 6 hours, 35 minutes ago All-Big Sky: UM's Gillman, King and MSU's Crews are MVPs Eli Gillman repeated as Offensive Most Valuable Player and a Montana Grizzly and Montana State Bobcat shared the defensive honor as the Big Sky Confere",
-      "source": "Daily Inter Lake",
-      "badge": "HONOR",
-      "short": "HONOR",
-      "image": "https://hagadone.media.clients.ellingtoncms.com/static-4/dailyinterlake/images/default-social.jpg?v=2",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://hagadone.media.clients.ellingtoncms.com/static-4/dailyinterlake/images/default-social.jpg?v=2"
-    },
-    {
-      "title": "Griz to host Cardinals in first round playoff dual",
-      "url": "https://gogriz.com/news/2026/11/24/football-griz-to-host-cardinals-in-first-round-playoff-dual",
-      "date": "Nov. 25, 2026",
-      "published_at": "2026-11-25T01:22:00+00:00",
-      "description": "MISSOULA - The second season has arrived and for the record 30th time in program history Montana has advanced to the FCS playoffs as the No. 15 Grizzlies host the University of the Incarnate Word Cardinals in a first-round showdown on Satur",
-      "source": "GoGriz",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/15/20261114_montanavsidahostate_232.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/15/20261114_montanavsidahostate_232.jpg"
     }
   ]
 }
