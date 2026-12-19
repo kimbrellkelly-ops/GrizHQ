@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:00:37.665489+00:00",
+  "updated": "2026-12-19T08:57:18.874358+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,66 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Griz Game Day 2026 Wrap-Up",
+      "url": "https://missoulian.com/special-section/pdf_76b75836-c19f-4b94-b92e-359c84874777.html",
+      "date": "Dec. 19, 2026",
+      "published_at": "2026-12-19T07:00:00+00:00",
+      "description": "Latest Montana football coverage.",
+      "source": "Missoulian",
+      "badge": "GAME DAY",
+      "short": "GAME D",
+      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/7/6b/76b75836-c19f-4b94-b92e-359c84874777/6b22dd4fd87f0.preview.jpg?resize=300%2C303",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/7/6b/76b75836-c19f-4b94-b92e-359c84874777/6b22dd4fd87f0.preview.jpg?resize=300%2C303"
+    },
+    {
+      "title": "Griz Game Day 2026 Wrap-Up",
+      "url": "https://missoulian.com/image_6e427779-646c-4eb6-ba2d-7c41a4e416b9.html",
+      "date": "Dec. 19, 2026",
+      "published_at": "2026-12-19T07:00:00+00:00",
+      "description": "Latest Montana football coverage.",
+      "source": "Missoulian",
+      "badge": "GAME DAY",
+      "short": "GAME D",
+      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/6/e4/6e427779-646c-4eb6-ba2d-7c41a4e416b9/6b22dd988348e.image.jpg?resize=300%2C303",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/6/e4/6e427779-646c-4eb6-ba2d-7c41a4e416b9/6b22dd988348e.image.jpg?resize=300%2C303"
+    },
+    {
+      "title": "Griz Game Day 2026 Wrap-Up",
+      "url": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/7/6b/76b75836-c19f-4b94-b92e-359c84874777/6b22dd50079ac.pdf.pdf",
+      "date": "Dec. 19, 2026",
+      "published_at": "2026-12-19T07:00:00+00:00",
+      "description": "Latest Montana football coverage.",
+      "source": "Missoulian",
+      "badge": "GAME DAY",
+      "short": "GAME D",
+      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/6/e4/6e427779-646c-4eb6-ba2d-7c41a4e416b9/6b22dd988348e.image.jpg?resize=300%2C303",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/6/e4/6e427779-646c-4eb6-ba2d-7c41a4e416b9/6b22dd988348e.image.jpg?resize=300%2C303"
+    },
+    {
+      "title": "Montana Griz take on Pepperdine",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-griz-take-on-pepperdine/video_69faf70d-b89d-50d8-8c29-227a39f07e0c.html",
+      "date": "Dec. 19, 2026",
+      "published_at": "2026-12-19T04:16:00+00:00",
+      "description": "Montana Griz take on Pepperdine",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/9f/69faf70d-b89d-50d8-8c29-227a39f07e0c/6b26085b446d5.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": true,
+      "youtube_id": "",
+      "video_url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-griz-take-on-pepperdine/video_69faf70d-b89d-50d8-8c29-227a39f07e0c.html",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/9f/69faf70d-b89d-50d8-8c29-227a39f07e0c/6b26085b446d5.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize"
+    },
     {
       "title": "13 Cats, Griz make Sports Illustrated/FCS Football Central All-American Team",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/13-cats-griz-make-sports-illustrated-fcs-football-central-all-american-team/article_0750529e-fce1-4246-9d39-381df396b5fc.html",
@@ -1449,66 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/d/64/d645b42c-b32f-432b-82b6-b8545436daf5/6b05e6b4c4f88.image.jpg?resize=300%2C303"
-    },
-    {
-      "title": "Montana Grizzlies 1st round depth chart",
-      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/pdf_89a5b11f-9639-5fe4-a315-c0629c567861.html",
-      "date": "Nov. 25, 2026",
-      "published_at": "2026-11-25T06:24:00+00:00",
-      "description": "Latest Montana football coverage.",
-      "source": "Missoulian",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/8/9a/89a5b11f-9639-5fe4-a315-c0629c567861/6b0680c74c507.preview.jpg?resize=300%2C388",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/8/9a/89a5b11f-9639-5fe4-a315-c0629c567861/6b0680c74c507.preview.jpg?resize=300%2C388"
-    },
-    {
-      "title": "Montana Grizzlies 1st round depth chart",
-      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_92b93d60-9456-583c-973d-b3f70e370ae7.html",
-      "date": "Nov. 25, 2026",
-      "published_at": "2026-11-25T06:23:00+00:00",
-      "description": "Latest Montana football coverage.",
-      "source": "Missoulian",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/9/2b/92b93d60-9456-583c-973d-b3f70e370ae7/6b0680c796dc1.preview.jpg?crop=800%2C420%2C0%2C9",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/9/2b/92b93d60-9456-583c-973d-b3f70e370ae7/6b0680c796dc1.preview.jpg?crop=800%2C420%2C0%2C9"
-    },
-    {
-      "title": "Montana Lady Griz hold off gritty Carroll College for second-straight win",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-lady-griz-hold-off-gritty-carroll-college-for-second-straight-win/article_55b70c12-0fe7-46c5-987e-fd4f0c4dcc61.html",
-      "date": "Nov. 25, 2026",
-      "published_at": "2026-11-25T04:00:00+00:00",
-      "description": "Montana Lady Griz hold off gritty Carroll College for second-straight win",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/5/5b/55b70c12-0fe7-46c5-987e-fd4f0c4dcc61/6b06592b48d9c.preview.jpg?crop=924%2C485%2C200%2C11",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/5/5b/55b70c12-0fe7-46c5-987e-fd4f0c4dcc61/6b06592b48d9c.preview.jpg?crop=924%2C485%2C200%2C11"
-    },
-    {
-      "title": "Montana Lady Griz hold off gritty Carroll College for second-straight win",
-      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_683aa03b-c4c2-5459-b4f8-56672b252d61.html",
-      "date": "Nov. 25, 2026",
-      "published_at": "2026-11-25T04:00:00+00:00",
-      "description": "Avery Waddington led the Lady Griz with a season-high 22 points on 10-for-12 shooting from the floor.",
-      "source": "Missoulian",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/3/b6/3b6c7a16-1b28-5e7b-931b-d50cd7c7ec67/6b06611182828.image.jpg?resize=300%2C200",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/3/b6/3b6c7a16-1b28-5e7b-931b-d50cd7c7ec67/6b06611182828.image.jpg?resize=300%2C200"
     }
   ]
 }
