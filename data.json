@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:13:19.128420+00:00",
+  "updated": "2026-12-19T07:57:41.212053+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-5",
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-19T02:16:21.064176+00:00"
+    "checked_at": "2026-12-19T07:59:22.081206+00:00"
   },
   "resources": [
     {
@@ -2966,7 +2966,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-12-18T18:56:18.458818+00:00",
+    "source_checked_at": "2026-12-19T07:57:47.802311+00:00",
     "team_summary": [
       {
         "value": "9–5",
