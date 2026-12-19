@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:50:49.251134+00:00",
+  "updated": "2026-12-19T18:58:24.882683+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Grizzlies starting WR Lekeldrick Bridges plans to enter transfer portal",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-starting-wr-lekeldrick-bridges-plans-to-enter-transfer-portal/article_2789fbcf-06f4-4b88-a759-fc51ab7c8750.html",
+      "date": "Dec. 19, 2026",
+      "published_at": "2026-12-19T16:00:00+00:00",
+      "description": "Grizzlies starting WR Lekeldrick Bridges plans to enter transfer portal",
+      "source": "406 MT Sports",
+      "badge": "RECRUITING",
+      "short": "RECRUI",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/2/78/2789fbcf-06f4-4b88-a759-fc51ab7c8750/6b2633e83040a.preview.jpg?crop=1761%2C925%2C2%2C107&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/2/78/2789fbcf-06f4-4b88-a759-fc51ab7c8750/6b2633e83040a.preview.jpg?crop=1761%2C925%2C2%2C107&resize=1200%2C630&order=crop%2Cresize"
+    },
     {
       "title": "Grizzlies backup cornerback Gabe Stroud to enter transfer portal",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-backup-cornerback-gabe-stroud-to-enter-transfer-portal/article_08c07919-0c94-4b9d-9ea0-7368d135cf87.html",
@@ -1494,21 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/e/c0/ec01cd4e-f1d4-4a2f-af89-7596b4606a38/6b05e665604ef.preview.jpg?resize=300%2C303"
-    },
-    {
-      "title": "Griz Game Day 11-25-26",
-      "url": "https://missoulian.com/image_d645b42c-b32f-432b-82b6-b8545436daf5.html",
-      "date": "Nov. 25, 2026",
-      "published_at": "2026-11-25T07:00:00+00:00",
-      "description": "Latest Montana football coverage.",
-      "source": "Missoulian",
-      "badge": "GAME DAY",
-      "short": "GAME D",
-      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/d/64/d645b42c-b32f-432b-82b6-b8545436daf5/6b05e6b4c4f88.image.jpg?resize=300%2C303",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/d/64/d645b42c-b32f-432b-82b6-b8545436daf5/6b05e6b4c4f88.image.jpg?resize=300%2C303"
     }
   ]
 }
