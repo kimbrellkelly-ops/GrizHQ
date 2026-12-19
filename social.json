@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-19T01:42:45.011321+00:00",
+  "updated": "2026-12-19T06:58:27.419908+00:00",
   "posts": [
+    {
+      "title": "\"Bozeman, Montana, Montana State....I've told everyone that will listen, there's not a better place",
+      "url": "https://www.youtube.com/watch?v=aImT4mvOo1I",
+      "image": "https://i.ytimg.com/vi/aImT4mvOo1I/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 19, 2026",
+      "platform": "youtube",
+      "youtube_id": "aImT4mvOo1I",
+      "published_at": "2026-12-19T00:00:00+00:00"
+    },
     {
       "title": "Zac Crews: Montana State football is \"not built on one person\"",
       "url": "https://www.youtube.com/watch?v=6Hbv3RAdPxA",
