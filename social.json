@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-20T08:01:49.802869+00:00",
+  "updated": "2026-12-20T14:29:16.512430+00:00",
   "posts": [
+    {
+      "title": "FCS Semifinals - Montana State head coach Brent Vigen, SS Caden Dowler, QB Justin Lamson on SFA win",
+      "url": "https://www.youtube.com/watch?v=40zCo-oRcyg",
+      "image": "https://i.ytimg.com/vi/40zCo-oRcyg/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 20, 2026",
+      "platform": "youtube",
+      "youtube_id": "40zCo-oRcyg",
+      "published_at": "2026-12-20T00:00:00+00:00"
+    },
+    {
+      "title": "FCS Semifinal - SFA head coach Colby Carthel, QB Gavin Rutherford, DE Lowote Jurkin after MSU loss",
+      "url": "https://www.youtube.com/watch?v=igb0y2Dg4bo",
+      "image": "https://i.ytimg.com/vi/igb0y2Dg4bo/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 20, 2026",
+      "platform": "youtube",
+      "youtube_id": "igb0y2Dg4bo",
+      "published_at": "2026-12-20T00:00:00+00:00"
+    },
     {
       "title": "\"Bozeman, Montana, Montana State....I've told everyone that will listen, there's not a better place",
       "url": "https://www.youtube.com/watch?v=aImT4mvOo1I",
