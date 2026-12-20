@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:00:27.153916+00:00",
+  "updated": "2026-12-20T19:44:42.503838+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Unfinished product: Grizzlies rarely put it all together in Bobby Kennedy's 1st season",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/unfinished-product-grizzlies-rarely-put-it-all-together-in-bobby-kennedys-1st-season/article_377ca982-2ca9-46d4-b21b-3dd5664286c5.html",
+      "date": "Dec. 20, 2026",
+      "published_at": "2026-12-20T14:00:00+00:00",
+      "description": "Unfinished product: Grizzlies rarely put it all together in Bobby Kennedy's 1st season",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/77/377ca982-2ca9-46d4-b21b-3dd5664286c5/6b1f3e09550a3.preview.jpg?crop=1760%2C924%2C3%2C119&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/77/377ca982-2ca9-46d4-b21b-3dd5664286c5/6b1f3e09550a3.preview.jpg?crop=1760%2C924%2C3%2C119&resize=1200%2C630&order=crop%2Cresize"
+    },
     {
       "title": "Avery Waddington hits a game-winning 3-pointer for Montana Lady Griz against South Dakota",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/avery-waddington-hits-a-game-winning-3-pointer-for-montana-lady-griz-against-south-dakota/video_3084788a-c418-5457-977a-726b62a96e48.html",
@@ -1494,21 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/2/c1/2c1b7278-3e76-45a0-9cfa-241227e0015b/6b0741cdc573c.image.jpg?crop=1765%2C927%2C0%2C123&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Grizzlies RB Eli Gillman repeats as Big Sky offensive MVP",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-rb-eli-gillman-repeats-as-big-sky-offensive-mvp/article_a423edbe-c9b3-4cf9-99ca-f7b90a077f8b.html",
-      "date": "Nov. 25, 2026",
-      "published_at": "2026-11-25T20:00:00+00:00",
-      "description": "Grizzlies RB Eli Gillman repeats as Big Sky offensive MVP",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/a/42/a423edbe-c9b3-4cf9-99ca-f7b90a077f8b/6b073e1434495.preview.jpg?crop=1174%2C616%2C0%2C73",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/a/42/a423edbe-c9b3-4cf9-99ca-f7b90a077f8b/6b073e1434495.preview.jpg?crop=1174%2C616%2C0%2C73"
     }
   ]
 }
