@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:16:52.275588+00:00",
+  "updated": "2026-12-20T05:26:37.688834+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,36 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Avery Waddington hits a game-winning 3-pointer for Montana Lady Griz against South Dakota",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/avery-waddington-hits-a-game-winning-3-pointer-for-montana-lady-griz-against-south-dakota/video_3084788a-c418-5457-977a-726b62a96e48.html",
+      "date": "Dec. 19, 2026",
+      "published_at": "2026-12-19T23:05:00+00:00",
+      "description": "Avery Waddington hits a game-winning 3-pointer for Montana Lady Griz against South Dakota",
+      "source": "406 MT Sports",
+      "badge": "GAME DAY",
+      "short": "GAME D",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/08/3084788a-c418-5457-977a-726b62a96e48/6b271024855a8.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": true,
+      "youtube_id": "",
+      "video_url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/avery-waddington-hits-a-game-winning-3-pointer-for-montana-lady-griz-against-south-dakota/video_3084788a-c418-5457-977a-726b62a96e48.html",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/08/3084788a-c418-5457-977a-726b62a96e48/6b271024855a8.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "Montana Lady Griz guard Rae Ehrman drives in for a bucket against South Dakota",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-lady-griz-guard-rae-ehrman-drives-in-for-a-bucket-against-south-dakota/video_4b57acd7-761e-5259-9363-574af20b22f9.html",
+      "date": "Dec. 19, 2026",
+      "published_at": "2026-12-19T22:16:00+00:00",
+      "description": "Montana Lady Griz guard Rae Ehrman drives in for a bucket against South Dakota",
+      "source": "406 MT Sports",
+      "badge": "GAME DAY",
+      "short": "GAME D",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/4/b5/4b57acd7-761e-5259-9363-574af20b22f9/6b2705cc3a5a7.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": true,
+      "youtube_id": "",
+      "video_url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-lady-griz-guard-rae-ehrman-drives-in-for-a-bucket-against-south-dakota/video_4b57acd7-761e-5259-9363-574af20b22f9.html",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/4/b5/4b57acd7-761e-5259-9363-574af20b22f9/6b2705cc3a5a7.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize"
+    },
     {
       "title": "Grizzlies QB Keali'i Ah Yat to enter transfer portal",
       "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-qb-kealii-ah-yat-to-enter-transfer-portal/article_00e5ec09-f255-4245-8394-7ea4b34d7c93.html",
@@ -1479,36 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/25/Generic_Web_FB_All-Big_Sky.jpg"
-    },
-    {
-      "title": "STILL NEW AT THIS: Late-blooming Brooks Davis rewrites the Griz record book, knocks on the door of the Big Sky’s 100-catch club",
-      "url": "https://skylinesportsmt.com/still-new-at-this-late-blooming-brooks-davis-rewrites-the-griz-record-book-knocks-on-the-door-of-the-big-skys-100-catch-club/",
-      "date": "Nov. 25, 2026",
-      "published_at": "2026-11-25T19:00:07+00:00",
-      "description": "November 25, 2026 STILL NEW AT THIS: Late-blooming Brooks Davis rewrites the Griz record book, knocks on the door of the Big Sky’s 100-catch club",
-      "source": "Skyline Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Brooks-Davis-races-down-the-sideline.jpeg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Brooks-Davis-races-down-the-sideline.jpeg"
-    },
-    {
-      "title": "Grizzlies get chance to rewrite story of their season in FCS playoffs",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-get-chance-to-rewrite-story-of-their-season-in-fcs-playoffs/article_569724fc-3779-477f-85b2-e216c2726d88.html",
-      "date": "Nov. 25, 2026",
-      "published_at": "2026-11-25T14:00:00+00:00",
-      "description": "Grizzlies get chance to rewrite story of their season in FCS playoffs",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/5/69/569724fc-3779-477f-85b2-e216c2726d88/6b0544390a15b.preview.jpg?crop=1173%2C616%2C2%2C397",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/5/69/569724fc-3779-477f-85b2-e216c2726d88/6b0544390a15b.preview.jpg?crop=1173%2C616%2C2%2C397"
     }
   ]
 }
