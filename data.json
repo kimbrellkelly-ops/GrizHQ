@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:59:28.081261+00:00",
+  "updated": "2026-12-20T06:22:03.455801+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-5",
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-20T01:00:10.302451+00:00"
+    "checked_at": "2026-12-20T06:22:43.245956+00:00"
   },
   "resources": [
     {
@@ -2966,7 +2966,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-12-20T00:59:35.460037+00:00",
+    "source_checked_at": "2026-12-20T06:22:13.204822+00:00",
     "team_summary": [
       {
         "value": "9–5",
@@ -27712,7 +27712,7 @@
     "title": "WATCH – Montana State head coach Brent Vigen weekly press conference previewing Montana in the Brawl of the Wild",
     "date": "Tue, 17 Nov 2026 00:14:18 +0000",
     "url": "https://skylinesportsmt.com/watch-montana-state-head-coach-brent-vigen-weekly-press-conference-previewing-montana-in-the-brawl-of-the-wild/",
-    "youtube_id": "jKosj3ZAow4"
+    "youtube_id": ""
   },
   "fcs_scores_updated": "2026-09-16T06:34:43.966639+00:00",
   "big_sky_standings": [
@@ -27720,13 +27720,13 @@
       "rank": 1,
       "team": "Montana State $*",
       "conference_record": "8-1",
-      "overall_record": "13-1",
-      "home": "8-0",
+      "overall_record": "14-1",
+      "home": "9-0",
       "away": "5-1",
       "conference_points": "372-172",
-      "points": "571-255",
+      "points": "603-275",
       "conference_streak": "W6",
-      "overall_streak": "W8",
+      "overall_streak": "W9",
       "schedule_url": "https://bigskyconf.com/schedule.aspx?schedule=2539"
     },
     {
@@ -28016,7 +28016,7 @@
       {
         "name": "Sansted,Myles",
         "school": "Montana State",
-        "value": "119",
+        "value": "127",
         "secondary": "0",
         "rate": "8.5"
       },
@@ -28028,11 +28028,11 @@
         "rate": "7.7"
       },
       {
-        "name": "McKee,Soren",
-        "school": "Eastern Washington",
-        "value": "91",
-        "secondary": "0",
-        "rate": "7.6"
+        "name": "Jones,Adam",
+        "school": "Montana State",
+        "value": "108",
+        "secondary": "18",
+        "rate": "7.7"
       }
     ],
     "tackles": [
