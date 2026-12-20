@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:26:37.688834+00:00",
+  "updated": "2026-12-20T10:59:25.969862+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -84,6 +84,21 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/0/8c/08c07919-0c94-4b9d-9ea0-7368d135cf87/6b262c9ec7d03.preview.jpg?crop=1760%2C924%2C3%2C105&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "Montana QB Keali'i Ah Yat entering transfer portal",
+      "url": "https://dailyinterlake.com/news/2026/dec/19/montana-qb-kealii-ah-yat-entering-transfer-portal/",
+      "date": "Dec. 19, 2026",
+      "published_at": "2026-12-19T09:55:00+00:00",
+      "description": "Updated 5 hours, 51 minutes ago Montana QB Keali'i Ah Yat entering transfer portal Keali'i Ah Yat made the rumors true Saturday, announcing on social media that he's entering the NCAA transfer portal after four seasons at the University of",
+      "source": "Daily Inter Lake",
+      "badge": "RECRUITING",
+      "short": "RECRUI",
+      "image": "https://hagadone.media.clients.ellingtoncms.com/img/photos/2026/10/03/1004_SPO_DIL_Grizzlies_vs_Northern_Colorado-15_r1200x630.jpg?b7d505e466ff31ef2a911eceee85296b69915698",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://hagadone.media.clients.ellingtoncms.com/img/photos/2026/10/03/1004_SPO_DIL_Grizzlies_vs_Northern_Colorado-15_r1200x630.jpg?b7d505e466ff31ef2a911eceee85296b69915698"
     },
     {
       "title": "Griz Game Day 2026 Wrap-Up",
@@ -1494,21 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/a/42/a423edbe-c9b3-4cf9-99ca-f7b90a077f8b/6b073e1434495.preview.jpg?crop=1174%2C616%2C0%2C73"
-    },
-    {
-      "title": "Gillman, King named league MVPs as 15 Grizzlies earn All-Big Sky honors",
-      "url": "https://gogriz.com/news/2026/11/25/football-gillman-king-named-league-mvps-as-15-grizzlies-earn-all-big-sky-honors",
-      "date": "Nov. 25, 2026",
-      "published_at": "2026-11-25T19:44:00+00:00",
-      "description": "MISSOULA - The Montana Grizzlies earned Most Valuable Player awards on offense and defense for the first time in a quarter century, and a league-high 10 players earned first team all-conference honors as the Big Sky announced its annual awa",
-      "source": "GoGriz",
-      "badge": "HONOR",
-      "short": "HONOR",
-      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/25/Generic_Web_FB_All-Big_Sky.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/25/Generic_Web_FB_All-Big_Sky.jpg"
     }
   ]
 }
