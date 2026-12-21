@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:23:57.427254+00:00",
+  "updated": "2026-12-21T23:43:35.278671+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -10,6 +10,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "END OF AN ERA: Record-setting Griz QB Ah Yat headed for transfer portal",
+      "url": "https://skylinesportsmt.com/end-of-an-era-record-setting-griz-quarterback-kealii-ah-yat-headed-for-transfer-portal/",
+      "date": "Dec. 21, 2026",
+      "published_at": "2026-12-21T18:00:30+00:00",
+      "description": "December 21, 2026 END OF AN ERA: Record-setting Griz QB Ah Yat headed for transfer portal",
+      "source": "Skyline Sports",
+      "badge": "RECRUITING",
+      "short": "RECRUI",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/10/Kealii-Ah-Yat-throws-from-a-super-clean-pocket-scaled.jpeg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/10/Kealii-Ah-Yat-throws-from-a-super-clean-pocket-scaled.jpeg"
+    },
     {
       "title": "Stats Perform names six Grizzlies All-Americans",
       "url": "https://gogriz.com/news/2026/12/21/football-stats-perform-names-six-grizzlies-all-americans",
@@ -1494,21 +1509,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2020/04/jan-stenerud.jpg"
-    },
-    {
-      "title": "Gillman goes back-to-back as Big Sky Offensive MVP; King, Crews share Defensive Player of the Year",
-      "url": "https://skylinesportsmt.com/gillman-goes-back-to-back-as-big-sky-offensive-mvp-king-crews-share-defensive-player-of-the-year/",
-      "date": "Nov. 25, 2026",
-      "published_at": "2026-11-25T20:58:59+00:00",
-      "description": "November 25, 2026 Gillman goes back-to-back as Big Sky Offensive MVP; King, Crews share Defensive Player of the Year",
-      "source": "Skyline Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-stiff-arm-on-the-sideline.jpeg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-stiff-arm-on-the-sideline.jpeg"
     }
   ]
 }
