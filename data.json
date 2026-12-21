@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:56:51.658217+00:00",
+  "updated": "2026-12-21T18:59:13.833624+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-5",
@@ -183,6 +183,12 @@
   ],
   "news": [
     {
+      "title": "Stats Perform names six Grizzlies All-Americans",
+      "url": "https://gogriz.com/news/2026/12/21/football-stats-perform-names-six-grizzlies-all-americans",
+      "date": "Mon, 21 Dec 2026 10:10:00 MST",
+      "description": "MISSOULA - Award season continues and the Montana Grizzlies continue to feature heavily on prominent All-American lists."
+    },
+    {
       "title": "FCS Central on SI names Four Griz to All-America Teams",
       "url": "https://gogriz.com/news/2026/12/18/football-fcs-central-on-si-names-four-griz-to-all-america-teams",
       "date": "Fri, 18 Dec 2026 11:35:00 MST",
@@ -223,12 +229,6 @@
       "url": "https://gogriz.com/news/2026/12/2/football-griz-add-27-on-first-day-of-early-signing-period",
       "date": "Wed, 2 Dec 2026 15:09:00 MST",
       "description": "MISSOULA - When Bobby Kennedy became Montana's 38th head coach in February, he didn't mince words. The state of Montana was going to be his top priority when it came to recruiting "
-    },
-    {
-      "title": "Montana advances to face No. 2 Tarleton State",
-      "url": "https://gogriz.com/news/2026/12/1/football-montana-advances-to-face-no-2-tarleton-state",
-      "date": "Tue, 1 Dec 2026 11:39:00 MST",
-      "description": "Montana completes the Texas two-step this week as the Grizzlies head south to face their second opponent from the Lone Star State in as many weeks when UM takes on Tarleton State i"
     }
   ],
   "depth_chart": {
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-21T08:57:31.782566+00:00"
+    "checked_at": "2026-12-21T18:59:42.862934+00:00"
   },
   "resources": [
     {
@@ -2966,7 +2966,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-12-21T08:56:59.129882+00:00",
+    "source_checked_at": "2026-12-21T18:59:20.370716+00:00",
     "team_summary": [
       {
         "value": "9–5",
