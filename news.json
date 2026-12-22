@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:16:24.728684+00:00",
+  "updated": "2026-12-22T23:25:07.542628+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -11,6 +11,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Gillman accepts invite to Senior Bowl",
+      "url": "https://gogriz.com/news/2026/12/22/football-gillman-accepts-invite-to-senior-bowl",
+      "date": "Dec. 22, 2026",
+      "published_at": "2026-12-22T19:31:00+00:00",
+      "description": "MISSOULA - Montana's record-breaking running back Eli Gillman made more history on Tuesday, officially accepting an invitation to compete alongside the most elite players in college football at the Panini Senior Bowl, the nation's premier a",
+      "source": "GoGriz",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/22/Eli_Gillman_Invite_Accepted_Poster.png",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/22/Eli_Gillman_Invite_Accepted_Poster.png"
+    },
     {
       "title": "Montana Lands Commitment from 2028 Wyoming QB Drew Wasson",
       "url": "https://www.si.com/college/fcs/big-sky/montana-football-lands-commitment-from-2028-wyoming-qb-drew-wasson",
@@ -1495,21 +1510,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/8/68/8689dd5b-cde4-4f40-a585-0431eefe3b02/6b030c977984a.preview.jpg?crop=1760%2C924%2C3%2C104&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "LIKE THE HI-LINE WIND: Mariani runs his way into Montana Football Hall of Fame",
-      "url": "https://skylinesportsmt.com/like-the-hi-line-wind-mariani-runs-his-way-into-montana-football-hall-of-fame/",
-      "date": "Nov. 26, 2026",
-      "published_at": "2026-11-26T05:37:48+00:00",
-      "description": "Montana LIKE THE HI-LINE WIND: Mariani runs his way into Montana Football Hall of Fame November 25, 2026",
-      "source": "Skyline Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2023/10/Marc-Mariani-waves-to-crowd-as-a-hall-of-famer-scaled.jpeg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2023/10/Marc-Mariani-waves-to-crowd-as-a-hall-of-famer-scaled.jpeg"
     }
   ]
 }
