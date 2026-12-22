@@ -1,15 +1,31 @@
 {
-  "updated": "2026-12-22T11:38:42.956888+00:00",
+  "updated": "2026-12-22T18:16:24.728684+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
     "406 MT Sports",
     "Daily Inter Lake",
+    "FCS Recruiting",
     "GoGriz",
     "Missoulian",
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Montana Lands Commitment from 2028 Wyoming QB Drew Wasson",
+      "url": "https://www.si.com/college/fcs/big-sky/montana-football-lands-commitment-from-2028-wyoming-qb-drew-wasson",
+      "date": "Dec. 22, 2026",
+      "published_at": "2026-12-22T17:36:14+00:00",
+      "description": "Montana Lands Commitment from 2028 Wyoming QB Drew Wasson The Gillette (WY) Campbell County High School quarterback committed to the Grizzlies on December 11.Â",
+      "source": "FCS Recruiting",
+      "badge": "RECRUITING",
+      "short": "RECRUI",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_2500,h_1406/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/fcs_football_central/01mae3e0czmg981ks2tk.jpg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_2500,h_1406/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/fcs_football_central/01mae3e0czmg981ks2tk.jpg"
+    },
     {
       "title": "END OF AN ERA: Record-setting Griz QB Ah Yat headed for transfer portal",
       "url": "https://skylinesportsmt.com/end-of-an-era-record-setting-griz-quarterback-kealii-ah-yat-headed-for-transfer-portal/",
@@ -1494,21 +1510,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2023/10/Marc-Mariani-waves-to-crowd-as-a-hall-of-famer-scaled.jpeg"
-    },
-    {
-      "title": "MONTANA FOOTBALL HALL OF FAME: Stenerud’s path from MSU to NFL HOF is unique",
-      "url": "https://skylinesportsmt.com/montana-football-hall-of-fame-steneruds-path-from-msu-to-nfl-hof-is-unique/",
-      "date": "Nov. 26, 2026",
-      "published_at": "2026-11-26T05:36:49+00:00",
-      "description": "November 25, 2026 MONTANA FOOTBALL HALL OF FAME: Stenerud’s path from MSU to NFL HOF is unique",
-      "source": "Skyline Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2020/04/jan-stenerud.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2020/04/jan-stenerud.jpg"
     }
   ]
 }
