@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:25:07.542628+00:00",
+  "updated": "2026-12-23T03:28:30.574255+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -11,6 +11,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Montana football signee and West wrestler Jack Ryan discusses injury and his team leadership role",
+      "url": "https://406mtsports.com/high-school/wrestling/montana-football-signee-and-west-wrestler-jack-ryan-discusses-injury-and-his-team-leadership-role/video_bce2926a-267c-58f4-ad5b-52a6e32b7273.html",
+      "date": "Dec. 22, 2026",
+      "published_at": "2026-12-22T19:40:00+00:00",
+      "description": "Montana football signee and West wrestler Jack Ryan discusses injury and his team leadership role",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/b/ce/bce2926a-267c-58f4-ad5b-52a6e32b7273/6b2ad35852bef.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": true,
+      "youtube_id": "",
+      "video_url": "https://406mtsports.com/high-school/wrestling/montana-football-signee-and-west-wrestler-jack-ryan-discusses-injury-and-his-team-leadership-role/video_bce2926a-267c-58f4-ad5b-52a6e32b7273.html",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/b/ce/bce2926a-267c-58f4-ad5b-52a6e32b7273/6b2ad35852bef.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize"
+    },
     {
       "title": "Gillman accepts invite to Senior Bowl",
       "url": "https://gogriz.com/news/2026/12/22/football-gillman-accepts-invite-to-senior-bowl",
@@ -1495,21 +1510,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/b/ac/bac04808-d6b2-474b-8015-e97dda1fac83/6b03343bc1c17.preview.jpg?crop=1154%2C606%2C259%2C28"
-    },
-    {
-      "title": "A real gem: Grizzlies OL Dylan Jemtegaard stays motivated through tragedy",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/a-real-gem-grizzlies-ol-dylan-jemtegaard-stays-motivated-through-tragedy/article_8689dd5b-cde4-4f40-a585-0431eefe3b02.html",
-      "date": "Nov. 26, 2026",
-      "published_at": "2026-11-26T14:00:00+00:00",
-      "description": "A real gem: Grizzlies OL Dylan Jemtegaard stays motivated through tragedy",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/8/68/8689dd5b-cde4-4f40-a585-0431eefe3b02/6b030c977984a.preview.jpg?crop=1760%2C924%2C3%2C104&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/8/68/8689dd5b-cde4-4f40-a585-0431eefe3b02/6b030c977984a.preview.jpg?crop=1760%2C924%2C3%2C104&resize=1200%2C630&order=crop%2Cresize"
     }
   ]
 }
