@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:19:43.338771+00:00",
+  "updated": "2026-12-23T22:58:12.067945+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-5",
@@ -183,6 +183,18 @@
   ],
   "news": [
     {
+      "title": "From Montana to the Mosquito Bowl and back",
+      "url": "https://gogriz.com/news/2026/12/23/football-from-montana-to-the-mosquito-bowl-and-back",
+      "date": "Wed, 23 Dec 2026 13:41:00 MST",
+      "description": "On Christmas Eve 1944, 65 American servicemen from the 4th and 29th Regiments of the 6th Marine Division stationed on Guadalcanal during World War II, decided to play a pickup foot"
+    },
+    {
+      "title": "Walter Camp Foundation names Gillman and Davis All-Americans",
+      "url": "https://gogriz.com/news/2026/12/23/football-walter-camp-foundation-names-gillman-and-davis-all-americans",
+      "date": "Wed, 23 Dec 2026 11:48:00 MST",
+      "description": "MISSOULA - Montana standouts Eli Gillman and Brooks Davis were two of just 25 players named to the Walter Camp Foundation's prestigious FCS All-America team on Wednesday."
+    },
+    {
       "title": "Gillman accepts invite to Senior Bowl",
       "url": "https://gogriz.com/news/2026/12/22/football-gillman-accepts-invite-to-senior-bowl",
       "date": "Tue, 22 Dec 2026 12:31:00 MST",
@@ -217,18 +229,6 @@
       "url": "https://gogriz.com/news/2026/12/15/football-fcs-national-award-winners-to-be-announced-thursday",
       "date": "Tue, 15 Dec 2026 14:08:00 MST",
       "description": "MISSOULA - Montana's four finalists for the 2026 FCS year-end honors will find out if they have earned the subdivision's top prizes this week when Stats Perform presents its annual"
-    },
-    {
-      "title": "2026 Griz Football Year in Review",
-      "url": "https://gogriz.com/news/2026/12/10/2026-griz-football-year-in-review",
-      "date": "Thu, 10 Dec 2026 16:10:00 MST",
-      "description": "MISSOULA - The Montana Grizzlies completed a year of transition with the program's 30th trip to the postseason last week as the No. 15 Grizzlies fell at No. 2 Tarleton State in the"
-    },
-    {
-      "title": "Griz season comes to a close in Texas",
-      "url": "https://gogriz.com/news/2026/12/5/football-griz-season-comes-to-a-close-in-texas",
-      "date": "Sat, 5 Dec 2026 18:46:00 MST",
-      "description": "STEPHENVILLE, Texas – Montana's season came to a close on Saturday night in Texas as the No. 15 Grizzlies fell to the No. 2 Tarleton State Texans 49-14 in the second round of the F"
     }
   ],
   "depth_chart": {
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-23T17:20:23.554337+00:00"
+    "checked_at": "2026-12-23T22:58:40.550998+00:00"
   },
   "resources": [
     {
@@ -2966,7 +2966,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-12-23T17:19:50.827669+00:00",
+    "source_checked_at": "2026-12-23T22:58:20.815348+00:00",
     "team_summary": [
       {
         "value": "9–5",
