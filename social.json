@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-24T08:47:10.263887+00:00",
+  "updated": "2026-12-24T16:01:57.020910+00:00",
   "posts": [
+    {
+      "title": "RELIVE the Brawl from yesterday in Bozeman as Montana State beat Montana 42-16.",
+      "url": "https://www.youtube.com/watch?v=k9_4L1M11qk",
+      "image": "https://i.ytimg.com/vi/k9_4L1M11qk/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 23, 2026",
+      "platform": "youtube",
+      "youtube_id": "k9_4L1M11qk",
+      "published_at": "2026-12-23T16:01:58.105792+00:00"
+    },
     {
       "title": "We talked plenty about the #MSUBobcatsFC coaching search and candidates today on \"Inside the #FCS\" o",
       "url": "https://www.youtube.com/watch?v=a-0ztP165iA",
@@ -143,19 +156,6 @@
       "platform": "youtube",
       "youtube_id": "VXGhCVA7h4Y",
       "published_at": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "title": "RELIVE the Brawl from yesterday in Bozeman as Montana State beat Montana 42-16.",
-      "url": "https://www.youtube.com/watch?v=k9_4L1M11qk",
-      "image": "https://i.ytimg.com/vi/k9_4L1M11qk/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 17, 2026",
-      "platform": "youtube",
-      "youtube_id": "k9_4L1M11qk",
-      "published_at": "2026-12-17T14:24:27.775105+00:00"
     }
   ],
   "profiles": [
