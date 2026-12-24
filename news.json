@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:11:20.392143+00:00",
+  "updated": "2026-12-24T02:34:06.570964+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -11,6 +11,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Two Grizzlies played in the Mosquito Bowl, then came home to coach Montana kids",
+      "url": "https://skylinesportsmt.com/two-grizzlies-played-in-the-mosquito-bowl-then-came-home-to-coach-montana-kids/",
+      "date": "Dec. 23, 2026",
+      "published_at": "2026-12-23T22:47:21+00:00",
+      "description": "December 23, 2026 Two Grizzlies played in the Mosquito Bowl, then came home to coach Montana kids",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/12/Mosquito-Bowl.webp",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/12/Mosquito-Bowl.webp"
+    },
     {
       "title": "Walter Camp Foundation names Gillman and Davis All-Americans",
       "url": "https://gogriz.com/news/2026/12/23/football-walter-camp-foundation-names-gillman-and-davis-all-americans",
@@ -1495,21 +1510,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-Senior-Spotlight-feature-1560x940-full-body.jpg"
-    },
-    {
-      "title": "NO TIME FOR THE REARVIEW: Griz flush the Brawl, open playoffs against red-hot Incarnate Word",
-      "url": "https://skylinesportsmt.com/no-time-for-the-rearview-griz-flush-the-brawl-open-playoffs-against-red-hot-incarnate-word/",
-      "date": "Nov. 28, 2026",
-      "published_at": "2026-11-28T05:35:17+00:00",
-      "description": "November 27, 2026 NO TIME FOR THE REARVIEW: Griz flush the Brawl, open playoffs against red-hot Incarnate Word",
-      "source": "Skyline Sports",
-      "badge": "GAME DAY",
-      "short": "GAME D",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Bobby-Kennedy-high-fives-players-wide.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Bobby-Kennedy-high-fives-players-wide.jpg"
     }
   ]
 }
