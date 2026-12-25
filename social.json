@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-24T21:16:06.082794+00:00",
+  "updated": "2026-12-25T01:30:13.549070+00:00",
   "posts": [
+    {
+      "title": "Brooks Nuanez on Brian Wright's \"hard-edge mentality\" at Montana State",
+      "url": "https://www.youtube.com/watch?v=cx7hXMQ52xc",
+      "image": "https://i.ytimg.com/vi/cx7hXMQ52xc/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 24, 2026",
+      "platform": "youtube",
+      "youtube_id": "cx7hXMQ52xc",
+      "published_at": "2026-12-24T00:00:00+00:00"
+    },
     {
       "title": "RELIVE the Brawl from yesterday in Bozeman as Montana State beat Montana 42-16.",
       "url": "https://www.youtube.com/watch?v=k9_4L1M11qk",
@@ -104,58 +117,6 @@
       "platform": "youtube",
       "youtube_id": "aImT4mvOo1I",
       "published_at": "2026-12-19T00:00:00+00:00"
-    },
-    {
-      "title": "Zac Crews: Montana State football is \"not built on one person\"",
-      "url": "https://www.youtube.com/watch?v=6Hbv3RAdPxA",
-      "image": "https://i.ytimg.com/vi/6Hbv3RAdPxA/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 18, 2026",
-      "platform": "youtube",
-      "youtube_id": "6Hbv3RAdPxA",
-      "published_at": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "title": "Marty Mornhinweg: What Brent Vigen leaving means for the Griz",
-      "url": "https://www.youtube.com/watch?v=2pRcteWvufM",
-      "image": "https://i.ytimg.com/vi/2pRcteWvufM/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 18, 2026",
-      "platform": "youtube",
-      "youtube_id": "2pRcteWvufM",
-      "published_at": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "title": "Sam Herder: How big a distraction is a coaching change in the FCS semifinals?",
-      "url": "https://www.youtube.com/watch?v=3J-YexLSkmI",
-      "image": "https://i.ytimg.com/vi/3J-YexLSkmI/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 18, 2026",
-      "platform": "youtube",
-      "youtube_id": "3J-YexLSkmI",
-      "published_at": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "title": "Re-live Montana State's 45-3 beat down of Mercer to punch a ticket in the semifinals of the #FCSPlay",
-      "url": "https://www.youtube.com/watch?v=VXGhCVA7h4Y",
-      "image": "https://i.ytimg.com/vi/VXGhCVA7h4Y/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 18, 2026",
-      "platform": "youtube",
-      "youtube_id": "VXGhCVA7h4Y",
-      "published_at": "2026-12-18T00:00:00+00:00"
     }
   ],
   "profiles": [
