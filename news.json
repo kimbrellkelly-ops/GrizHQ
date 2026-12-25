@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:31:56.545174+00:00",
+  "updated": "2026-12-25T01:48:15.086963+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -11,6 +11,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "How Grizzlies built Bobby Kennedy's first high school recruiting class",
+      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_0b0e39c0-4d6f-5b10-b43f-f72ff43a548d.html",
+      "date": "Dec. 24, 2026",
+      "published_at": "2026-12-24T21:00:00+00:00",
+      "description": "\"The University of Montana is open for business.\" —Grizzlies head coach Bobby Kennedy on putting together his first recruiting class",
+      "source": "Missoulian",
+      "badge": "RECRUITING",
+      "short": "RECRUI",
+      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/b/ab/bab04145-b7f4-5510-944c-24c3ccfa2520/6b10addb4d347.image.jpg?resize=300%2C200",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/b/ab/bab04145-b7f4-5510-944c-24c3ccfa2520/6b10addb4d347.image.jpg?resize=300%2C200"
+    },
     {
       "title": "Two Grizzlies played in the Mosquito Bowl, then came home to coach Montana kids",
       "url": "https://skylinesportsmt.com/two-grizzlies-played-in-the-mosquito-bowl-then-came-home-to-coach-montana-kids/",
@@ -1495,21 +1510,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Ian-Finch-Senior-Spotlight-feature-1560x940-action-Brooks-Nuanez.jpg"
-    },
-    {
-      "title": "ETERNAL ELI: Gillman’s loyalty makes him a Griz legend forever",
-      "url": "https://skylinesportsmt.com/eternal-eli-gillmans-loyalty-makes-him-a-griz-legend-forever/",
-      "date": "Nov. 28, 2026",
-      "published_at": "2026-11-28T17:00:00+00:00",
-      "description": "November 28, 2026 ETERNAL ELI: Gillman’s loyalty makes him a Griz legend forever",
-      "source": "Skyline Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-Senior-Spotlight-feature-1560x940-full-body.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Eli-Gillman-Senior-Spotlight-feature-1560x940-full-body.jpg"
     }
   ]
 }
