@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:03:29.716516+00:00",
+  "updated": "2026-12-28T02:50:06.714697+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -25,6 +25,21 @@
       "youtube_id": "4TNDCko3w3I",
       "video_url": "https://www.youtube.com/watch?v=4TNDCko3w3I",
       "video_thumbnail": "https://i.ytimg.com/vi/4TNDCko3w3I/hqdefault.jpg"
+    },
+    {
+      "title": "Grizzlies WR Brooks Davis to enter transfer portal",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-wr-brooks-davis-to-enter-transfer-portal/article_c615d1b5-96f5-405e-8996-d219da5687fe.html",
+      "date": "Dec. 26, 2026",
+      "published_at": "2026-12-26T19:00:00+00:00",
+      "description": "Grizzlies WR Brooks Davis to enter transfer portal",
+      "source": "406 MT Sports",
+      "badge": "RECRUITING",
+      "short": "RECRUI",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/c/61/c615d1b5-96f5-405e-8996-d219da5687fe/6b300ea781333.preview.jpg?crop=1083%2C569%2C387%2C20",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/c/61/c615d1b5-96f5-405e-8996-d219da5687fe/6b300ea781333.preview.jpg?crop=1083%2C569%2C387%2C20"
     },
     {
       "title": "Brooks Davis into portal; Wright introduction is Wednesday",
@@ -1495,21 +1510,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2025/12/Justin-Lamson-throws-the-greatest-ball-in-Cat-Griz-history-on-3rd-20-huck-and-chuck-to-Taco-Dowler-scaled.jpeg"
-    },
-    {
-      "title": "Live updates: No. 15 Montana Grizzlies host Incarnate Word in FCS playoffs",
-      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_fb0e3382-6e10-5253-b2f6-348bee8031f7.html",
-      "date": "Nov. 29, 2026",
-      "published_at": "2026-11-29T00:45:00+00:00",
-      "description": "15th-seeded Montana hosts Incarnate Word in the first round of the FCS playoffs in Missoula.",
-      "source": "Missoulian",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/4/c7/4c7a1dd4-d49a-503a-b2f3-a7d92be1aa41/6b0b75a483b51.image.jpg?resize=300%2C200",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/4/c7/4c7a1dd4-d49a-503a-b2f3-a7d92be1aa41/6b0b75a483b51.image.jpg?resize=300%2C200"
     }
   ]
 }
