@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-28T21:37:12.621739+00:00",
+  "updated": "2026-12-29T03:59:30.942430+00:00",
   "posts": [
+    {
+      "title": "Big Sky Breakdown - MSU beat writer Tom Stuber on why Bobcats don't flinch & the road to Nashville",
+      "url": "https://www.youtube.com/watch?v=ZMvZTaVZNxg",
+      "image": "https://i.ytimg.com/vi/ZMvZTaVZNxg/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 28, 2026",
+      "platform": "youtube",
+      "youtube_id": "ZMvZTaVZNxg",
+      "published_at": "2026-12-28T00:00:00+00:00"
+    },
     {
       "title": "Big Sky Breakdown - Brooks Nuanez on 2026 surprises, a coach with two jobs & road to Nashville",
       "url": "https://www.youtube.com/watch?v=QY4i60OvMG4",
@@ -130,19 +143,6 @@
       "platform": "youtube",
       "youtube_id": "LN4K8fpF8ZM",
       "published_at": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "title": "Ty McCullouch: Banned from CSU's stadium after transferring to Montana State",
-      "url": "https://www.youtube.com/watch?v=wN111ZsG_Gw",
-      "image": "https://i.ytimg.com/vi/wN111ZsG_Gw/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 22, 2026",
-      "platform": "youtube",
-      "youtube_id": "wN111ZsG_Gw",
-      "published_at": "2026-12-22T00:00:00+00:00"
     }
   ],
   "profiles": [
