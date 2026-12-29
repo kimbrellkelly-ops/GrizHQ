@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T09:38:49.444427+00:00",
+  "updated": "2026-12-29T18:03:07.100161+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-5",
@@ -183,6 +183,12 @@
   ],
   "news": [
     {
+      "title": "Four Grizzlies earn All-America honors from the AFCA",
+      "url": "https://gogriz.com/news/2026/12/29/football-four-grizzlies-earn-all-america-honors-from-the-afca",
+      "date": "Tue, 29 Dec 2026 10:27:00 MST",
+      "description": "MISSOULA - The postseason accolades continued to pour in for the Montana Grizzlies on Tuesday with the American Football Coaches Association (AFCA) announcing its FCS All-America t"
+    },
+    {
       "title": "From Montana to the Mosquito Bowl and back",
       "url": "https://gogriz.com/news/2026/12/23/football-from-montana-to-the-mosquito-bowl-and-back",
       "date": "Wed, 23 Dec 2026 13:41:00 MST",
@@ -223,12 +229,6 @@
       "url": "https://gogriz.com/news/2026/12/15/football-five-grizzlies-named-ap-all-americans",
       "date": "Tue, 15 Dec 2026 16:31:00 MST",
       "description": "Five Montana Grizzlies have been named to the Associated Press All-America Team, the AP announced on Tuesday."
-    },
-    {
-      "title": "FCS National Award Winners to be announced Thursday",
-      "url": "https://gogriz.com/news/2026/12/15/football-fcs-national-award-winners-to-be-announced-thursday",
-      "date": "Tue, 15 Dec 2026 14:08:00 MST",
-      "description": "MISSOULA - Montana's four finalists for the 2026 FCS year-end honors will find out if they have earned the subdivision's top prizes this week when Stats Perform presents its annual"
     }
   ],
   "depth_chart": {
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-29T09:39:18.569761+00:00"
+    "checked_at": "2026-12-29T18:03:29.760027+00:00"
   },
   "resources": [
     {
@@ -2966,7 +2966,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-12-29T09:38:56.361317+00:00",
+    "source_checked_at": "2026-12-29T18:03:13.070635+00:00",
     "team_summary": [
       {
         "value": "9–5",
