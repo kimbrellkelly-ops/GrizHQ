@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-30T15:42:18.265667+00:00",
+  "updated": "2026-12-30T21:40:26.030923+00:00",
   "posts": [
+    {
+      "title": "Big Sky Breakdown - Brooks Davis on his memories with the Griz",
+      "url": "https://www.youtube.com/watch?v=pZhH89oD7xA",
+      "image": "https://i.ytimg.com/vi/pZhH89oD7xA/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 30, 2026",
+      "platform": "youtube",
+      "youtube_id": "pZhH89oD7xA",
+      "published_at": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "title": "\"Slam dunk hire\" - Mike Rider on Montana State's Brian Wright",
+      "url": "https://www.youtube.com/watch?v=_K3aAjWYtsU",
+      "image": "https://i.ytimg.com/vi/_K3aAjWYtsU/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 30, 2026",
+      "platform": "youtube",
+      "youtube_id": "_K3aAjWYtsU",
+      "published_at": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "title": "RELIVE the Brawl from yesterday in Bozeman as Montana State beat Montana 42-16.",
+      "url": "https://www.youtube.com/watch?v=k9_4L1M11qk",
+      "image": "https://i.ytimg.com/vi/k9_4L1M11qk/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Dec. 29, 2026",
+      "platform": "youtube",
+      "youtube_id": "k9_4L1M11qk",
+      "published_at": "2026-12-29T21:40:27.295453+00:00"
+    },
     {
       "title": "Samuel Akem on Montana State's \"winner's mentality\" | Road to Nashville",
       "url": "https://www.youtube.com/watch?v=PXUVeIUWT-Q",
@@ -130,19 +169,6 @@
       "platform": "youtube",
       "youtube_id": "cx7hXMQ52xc",
       "published_at": "2026-12-24T00:00:00+00:00"
-    },
-    {
-      "title": "RELIVE the Brawl from yesterday in Bozeman as Montana State beat Montana 42-16.",
-      "url": "https://www.youtube.com/watch?v=k9_4L1M11qk",
-      "image": "https://i.ytimg.com/vi/k9_4L1M11qk/mqdefault.jpg",
-      "source": "Skyline Sports YouTube",
-      "type": "YOUTUBE",
-      "video": true,
-      "description": "Verified Montana/Big Sky video from Skyline Sports.",
-      "date": "Dec. 23, 2026",
-      "platform": "youtube",
-      "youtube_id": "k9_4L1M11qk",
-      "published_at": "2026-12-23T16:01:58.105792+00:00"
     }
   ],
   "profiles": [
