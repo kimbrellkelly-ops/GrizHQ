@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:12:50.515866+00:00",
+  "updated": "2026-12-30T21:25:59.051922+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "9-5",
@@ -183,6 +183,12 @@
   ],
   "news": [
     {
+      "title": "Montana Football Names Brock Sunderland Associate AD and General Manager",
+      "url": "https://gogriz.com/news/2026/12/30/montana-football-names-brock-sunderland-associate-ad-and-general-manager",
+      "date": "Wed, 30 Dec 2026 12:01:00 MST",
+      "description": "MISSOULA – Brock Sunderland, a Great Falls native, former Grizzly wide receiver and veteran professional football executive, has been hired as Montana's first Associate Athletic Di"
+    },
+    {
       "title": "Four Grizzlies earn All-America honors from the AFCA",
       "url": "https://gogriz.com/news/2026/12/29/football-four-grizzlies-earn-all-america-honors-from-the-afca",
       "date": "Tue, 29 Dec 2026 10:27:00 MST",
@@ -223,12 +229,6 @@
       "url": "https://gogriz.com/news/2026/12/17/football-gillman-named-runner-up-for-walter-payton-award",
       "date": "Thu, 17 Dec 2026 19:04:00 MST",
       "description": "MISSOULA - Eli Gillman, the most prolific running back in Montana history, capped his record-shattering career as the runner-up for the 2026 Walter Payton Award, Stats Perform anno"
-    },
-    {
-      "title": "Five Grizzlies named AP All-Americans",
-      "url": "https://gogriz.com/news/2026/12/15/football-five-grizzlies-named-ap-all-americans",
-      "date": "Tue, 15 Dec 2026 16:31:00 MST",
-      "description": "Five Montana Grizzlies have been named to the Associated Press All-America Team, the AP announced on Tuesday."
     }
   ],
   "depth_chart": {
@@ -382,7 +382,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2026-12-30T15:13:17.263203+00:00"
+    "checked_at": "2026-12-30T21:26:30.311261+00:00"
   },
   "resources": [
     {
@@ -2966,7 +2966,7 @@
       ]
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2026-12-30T15:12:56.537614+00:00",
+    "source_checked_at": "2026-12-30T21:26:06.024414+00:00",
     "team_summary": [
       {
         "value": "9–5",
