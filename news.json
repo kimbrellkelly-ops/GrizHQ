@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:07:43.792092+00:00",
+  "updated": "2026-12-30T00:33:53.147046+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -11,6 +11,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "BASKETBALL-NBA-POR-MEM/",
+      "url": "https://missoulian.com/image_3beb5ecb-c4d8-57ef-9ee4-8d2ccc343aa9.html",
+      "date": "Dec. 29, 2026",
+      "published_at": "2026-12-29T22:25:00+00:00",
+      "description": "Portland Trail Blazers guard Damian Lillard shoots the ball during warm ups before playing against the Memphis Grizzlies at Moda Center on Dec. 5 in Portland, Ore.",
+      "source": "Missoulian",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/3/be/3beb5ecb-c4d8-57ef-9ee4-8d2ccc343aa9/6b3433f25d87a.image.jpg?resize=300%2C200",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/3/be/3beb5ecb-c4d8-57ef-9ee4-8d2ccc343aa9/6b3433f25d87a.image.jpg?resize=300%2C200"
+    },
     {
       "title": "Four Grizzlies earn All-America honors from the AFCA",
       "url": "https://gogriz.com/news/2026/12/29/football-four-grizzlies-earn-all-america-honors-from-the-afca",
@@ -1495,21 +1510,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/28/20261128_FBvsCardinals_5438_jp.jpg"
-    },
-    {
-      "title": "Bobby Kennedy, Kade Boyd & Landon Ransom-Goelz after Montana’s 48-32 FCS playoff win over UIW",
-      "url": "https://skylinesportsmt.com/bobby-kennedy-kade-boyd-landon-ransom-goelz-after-montanas-48-32-fcs-playoff-win-over-uiw/",
-      "date": "Nov. 29, 2026",
-      "published_at": "2026-11-29T07:27:14+00:00",
-      "description": "November 29, 2026 Bobby Kennedy, Kade Boyd & Landon Ransom-Goelz after Montana’s 48-32 FCS playoff win over UIW",
-      "source": "Skyline Sports",
-      "badge": "GAME STORY",
-      "short": "GAME S",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Griz-vs-Incarnate-Word-postgame-press-conference.jpg",
-      "is_video": true,
-      "youtube_id": "LMps8WUiUhg",
-      "video_url": "https://www.youtube.com/watch?v=LMps8WUiUhg",
-      "video_thumbnail": "https://i.ytimg.com/vi/LMps8WUiUhg/hqdefault.jpg"
     }
   ]
 }
