@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:53:27.591109+00:00",
+  "updated": "2026-12-31T22:26:25.600497+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -12,6 +12,51 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Montana names Mark Tommerdahl Special Teams Coordinator",
+      "url": "https://gogriz.com/news/2026/12/31/football-montana-names-mark-tommerdahl-special-teams-coordinator",
+      "date": "Dec. 31, 2026",
+      "published_at": "2026-12-31T20:14:00+00:00",
+      "description": "MISSOULA – Montana head football coach Bobby Kennedy announced Thursday that Mark Tommerdahl has been hired as the Grizzlies' Special Teams Coordinator. Tommerdahl is a veteran of more than 25 years coaching special teams at college footbal",
+      "source": "GoGriz",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/31/Tommerdahl_WEB.png",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/31/Tommerdahl_WEB.png"
+    },
+    {
+      "title": "Montana names Jason Petrino Defensive Coordinator",
+      "url": "https://gogriz.com/news/2026/12/31/football-montana-names-jason-petrino-defensive-coordinator",
+      "date": "Dec. 31, 2026",
+      "published_at": "2026-12-31T19:12:00+00:00",
+      "description": "MISSOULA – Montana head football coach Bobby Kennedy announced Thursday that Kalispell native Jason Petrino has been hired as the Grizzlies' new defensive coordinator. Petrino arrives from Wyoming, where he has coached safeties since 2024 a",
+      "source": "GoGriz",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/31/Petrino_WEB.png",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/31/Petrino_WEB.png"
+    },
+    {
+      "title": "Highly decorated defensive end Tyler King returning to Grizzlies in 2027",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/highly-decorated-defensive-end-tyler-king-returning-to-grizzlies-in-2027/article_509fcd1c-7c08-44b5-9e82-5d7ab2cd77ee.html",
+      "date": "Dec. 31, 2026",
+      "published_at": "2026-12-31T15:00:00+00:00",
+      "description": "Highly decorated defensive end Tyler King returning to Grizzlies in 2027",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/5/09/509fcd1c-7c08-44b5-9e82-5d7ab2cd77ee/6b3603c186cb7.preview.jpg?crop=1761%2C925%2C0%2C32&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/5/09/509fcd1c-7c08-44b5-9e82-5d7ab2cd77ee/6b3603c186cb7.preview.jpg?crop=1761%2C925%2C0%2C32&resize=1200%2C630&order=crop%2Cresize"
+    },
     {
       "title": "Cussin’ & Discussin’ LIVE at Draught Works – Former Griz defensive tackle Craig Mettler",
       "url": "https://skylinesportsmt.com/cussin-discussin-live-draught-works-former-griz-defensive-tackle-craig-mettler/",
@@ -41,6 +86,21 @@
       "youtube_id": "pZhH89oD7xA",
       "video_url": "https://www.youtube.com/watch?v=pZhH89oD7xA",
       "video_thumbnail": "https://i.ytimg.com/vi/pZhH89oD7xA/hqdefault.jpg"
+    },
+    {
+      "title": "Montana football names Brock Sunderland associate AD, general manager",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-football-names-brock-sunderland-associate-ad-general-manager/article_dae063f1-ba01-42b6-be61-0d6d93dca166.html",
+      "date": "Dec. 30, 2026",
+      "published_at": "2026-12-30T21:55:00+00:00",
+      "description": "Montana football names Brock Sunderland associate AD, general manager",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/d/ae/dae063f1-ba01-42b6-be61-0d6d93dca166/6b357fbbd9141.preview.webp?crop=1920%2C1008%2C0%2C35&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/d/ae/dae063f1-ba01-42b6-be61-0d6d93dca166/6b357fbbd9141.preview.webp?crop=1920%2C1008%2C0%2C35&resize=1200%2C630&order=crop%2Cresize"
     },
     {
       "title": "3 transfer portal quarterbacks Arizona should target to replace Noah Fifita Memphis' Marcus Stokes, Montana's Keali'i Ah Yat and Alabama's Austin Mack are three potential transfer portal targets for Arizona football in 2027. Andy Patton | 29 Minutes Ago",
@@ -1451,66 +1511,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/0/93/093b7f90-7556-476d-9d95-3ce075f84e43/6b10bce3425ba.preview.jpg?crop=1765%2C927%2C0%2C126&resize=1200%2C631&order=crop%2Cresize"
-    },
-    {
-      "title": "Grizzlies take aim at historic playoff road win against Tarleton State",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-take-aim-at-historic-playoff-road-win-against-tarleton-state/article_709e82f6-47da-4f49-b060-d525bdc079d7.html",
-      "date": "Dec. 2, 2026",
-      "published_at": "2026-12-02T14:00:00+00:00",
-      "description": "Grizzlies take aim at historic playoff road win against Tarleton State",
-      "source": "406 MT Sports",
-      "badge": "GAME DAY",
-      "short": "GAME D",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/7/09/709e82f6-47da-4f49-b060-d525bdc079d7/6b0e3e759c7b2.preview.jpg?crop=1153%2C605%2C366%2C28",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/7/09/709e82f6-47da-4f49-b060-d525bdc079d7/6b0e3e759c7b2.preview.jpg?crop=1153%2C605%2C366%2C28"
-    },
-    {
-      "title": "Montana advances to face No. 2 Tarleton State",
-      "url": "https://gogriz.com/news/2026/12/1/football-montana-advances-to-face-no-2-tarleton-state",
-      "date": "Dec. 1, 2026",
-      "published_at": "2026-12-01T18:39:00+00:00",
-      "description": "Montana completes the Texas two-step this week as the Grizzlies head south to face their second opponent from the Lone Star State in as many weeks when UM takes on Tarleton State in the second round of the FCS Playoffs on Saturday.",
-      "source": "GoGriz",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/28/20261128_FBvsCardinals_6671_jp.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/28/20261128_FBvsCardinals_6671_jp.jpg"
-    },
-    {
-      "title": "Grizzlies QB Cody Schweikert finds niche role in first fully healthy season",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-qb-cody-schweikert-finds-niche-role-in-first-fully-healthy-season/article_67c48054-91ce-4771-a9d1-978739c7ddec.html",
-      "date": "Dec. 1, 2026",
-      "published_at": "2026-12-01T14:01:00+00:00",
-      "description": "Grizzlies QB Cody Schweikert finds niche role in first fully healthy season",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/7c/67c48054-91ce-4771-a9d1-978739c7ddec/6b0c0a365762b.preview.jpg?crop=1760%2C924%2C2%2C94&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/7c/67c48054-91ce-4771-a9d1-978739c7ddec/6b0c0a365762b.preview.jpg?crop=1760%2C924%2C2%2C94&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Grizzlies fall to Arizona State on the road ahead of Thursday's Big Sky opener",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-fall-to-arizona-state-on-the-road-ahead-of-thursdays-big-sky-opener/article_1bb8cf0b-96d2-43d3-89b9-9231a6775d9d.html",
-      "date": "Dec. 1, 2026",
-      "published_at": "2026-12-01T05:15:00+00:00",
-      "description": "Grizzlies fall to Arizona State on the road ahead of Thursday's Big Sky opener",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/1/bb/1bb8cf0b-96d2-43d3-89b9-9231a6775d9d/6b0e57e25076f.preview.jpg?crop=1650%2C866%2C28%2C139&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/1/bb/1bb8cf0b-96d2-43d3-89b9-9231a6775d9d/6b0e57e25076f.preview.jpg?crop=1650%2C866%2C28%2C139&resize=1200%2C630&order=crop%2Cresize"
     }
   ]
 }
