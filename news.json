@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:31:02.341196+00:00",
+  "updated": "2026-12-31T01:52:16.627705+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -12,6 +12,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Big Sky Breakdown: Brooks Davis on his memories with the Griz",
+      "url": "https://skylinesportsmt.com/big-sky-breakdown-brooks-davis-on-his-memories-with-the-griz/",
+      "date": "Dec. 31, 2026",
+      "published_at": "2026-12-31T00:29:27+00:00",
+      "description": "December 30, 2026 Big Sky Breakdown: Brooks Davis on his memories with the Griz",
+      "source": "Skyline Sports",
+      "badge": "ANALYSIS",
+      "short": "ANALYS",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/10/Brooks-Davis-hits-the-dance-celebration-in-the-endzone-scaled.jpeg",
+      "is_video": true,
+      "youtube_id": "pZhH89oD7xA",
+      "video_url": "https://www.youtube.com/watch?v=pZhH89oD7xA",
+      "video_thumbnail": "https://i.ytimg.com/vi/pZhH89oD7xA/hqdefault.jpg"
+    },
     {
       "title": "3 transfer portal quarterbacks Arizona should target to replace Noah Fifita Memphis' Marcus Stokes, Montana's Keali'i Ah Yat and Alabama's Austin Mack are three potential transfer portal targets for Arizona football in 2027. Andy Patton | 29 Minutes Ago",
       "url": "https://www.si.com/college/arizona/football/3-transfer-portal-quarterbacks-arizona-should-target-to-replace-noah-fifita",
@@ -1496,21 +1511,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/c2/6c282890-3519-44a8-810b-a38713082562/6b0dff12442fc.preview.jpg?crop=1760%2C924%2C3%2C177&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Montana women's basketball stretches win streak to three games with OT triumph at Seattle",
-      "url": "https://missoulian.com/sports/college/big-sky-conference/university-of-montana/article_f42bb091-c8a2-55f3-b859-a7fedb7fd4ed.html",
-      "date": "Nov. 30, 2026",
-      "published_at": "2026-11-30T00:15:00+00:00",
-      "description": "Junior newcomer Dominique Nesland scored 25 points and grabbed 10 rebounds in leading the Lady Griz to their first win over a Division I foe.",
-      "source": "Missoulian",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/0/94/094dc6b1-dce6-581d-805b-175c628c8367/6b09bafa5b559.image.jpg?resize=300%2C200",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/missoulian.com/content/tncms/assets/v3/editorial/0/94/094dc6b1-dce6-581d-805b-175c628c8367/6b09bafa5b559.image.jpg?resize=300%2C200"
     }
   ]
 }
