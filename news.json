@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:46:30.019863+00:00",
+  "updated": "2026-12-31T16:53:27.591109+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -12,6 +12,21 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "Cussin’ & Discussin’ LIVE at Draught Works – Former Griz defensive tackle Craig Mettler",
+      "url": "https://skylinesportsmt.com/cussin-discussin-live-draught-works-former-griz-defensive-tackle-craig-mettler/",
+      "date": "Dec. 31, 2026",
+      "published_at": "2026-12-31T06:01:08+00:00",
+      "description": "December 30, 2026 Cussin’ & Discussin’ LIVE at Draught Works – Former Griz defensive tackle Craig Mettler",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/12/Craig-Mettler-Ty-Hobbs-Cussin-Discussin-live-Draught-Works.jpg",
+      "is_video": true,
+      "youtube_id": "drcY0RASAK4",
+      "video_url": "https://www.youtube.com/watch?v=drcY0RASAK4",
+      "video_thumbnail": "https://i.ytimg.com/vi/drcY0RASAK4/hqdefault.jpg"
+    },
     {
       "title": "Big Sky Breakdown: Brooks Davis on his memories with the Griz",
       "url": "https://skylinesportsmt.com/big-sky-breakdown-brooks-davis-on-his-memories-with-the-griz/",
@@ -1496,21 +1511,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/1/bb/1bb8cf0b-96d2-43d3-89b9-9231a6775d9d/6b0e57e25076f.preview.jpg?crop=1650%2C866%2C28%2C139&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "First look: No. 15/11 Montana Grizzlies at No. 2/1 Tarleton State Texans",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/first-look-no-15-11-montana-grizzlies-at-no-2-1-tarleton-state-texans/article_6c282890-3519-44a8-810b-a38713082562.html",
-      "date": "Nov. 30, 2026",
-      "published_at": "2026-11-30T23:00:00+00:00",
-      "description": "First look: No. 15/11 Montana Grizzlies at No. 2/1 Tarleton State Texans",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/c2/6c282890-3519-44a8-810b-a38713082562/6b0dff12442fc.preview.jpg?crop=1760%2C924%2C3%2C177&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/6/c2/6c282890-3519-44a8-810b-a38713082562/6b0dff12442fc.preview.jpg?crop=1760%2C924%2C3%2C177&resize=1200%2C630&order=crop%2Cresize"
     }
   ]
 }
