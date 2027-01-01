@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:26:25.600497+00:00",
+  "updated": "2027-01-01T02:59:00.964956+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -12,6 +12,51 @@
     "Skyline Sports"
   ],
   "stories": [
+    {
+      "title": "The Growing Divide: Even in watered-down FCS, Grizzlies have more ground to make up",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/the-growing-divide-even-in-watered-down-fcs-grizzlies-have-more-ground-to-make-up/article_f5fffe0e-da68-42cf-b146-9081c1fdccf5.html",
+      "date": "Dec. 31, 2026",
+      "published_at": "2026-12-31T20:55:00+00:00",
+      "description": "The Growing Divide: Even in watered-down FCS, Grizzlies have more ground to make up",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/5f/f5fffe0e-da68-42cf-b146-9081c1fdccf5/6b34aabeac5ee.preview.jpg?crop=1761%2C925%2C0%2C32&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/5f/f5fffe0e-da68-42cf-b146-9081c1fdccf5/6b34aabeac5ee.preview.jpg?crop=1761%2C925%2C0%2C32&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "Montana football hires defensive coordinator, special teams coordinator",
+      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-football-hires-defensive-coordinator-special-teams-coordinator/article_3f6b48bb-6f0e-4548-ad6f-a727e400d2ae.html",
+      "date": "Dec. 31, 2026",
+      "published_at": "2026-12-31T20:45:00+00:00",
+      "description": "Montana football hires defensive coordinator, special teams coordinator",
+      "source": "406 MT Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/f6/3f6b48bb-6f0e-4548-ad6f-a727e400d2ae/6b36c093dcb70.preview.webp?crop=1920%2C1008%2C0%2C35&resize=1200%2C630&order=crop%2Cresize",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/3/f6/3f6b48bb-6f0e-4548-ad6f-a727e400d2ae/6b36c093dcb70.preview.webp?crop=1920%2C1008%2C0%2C35&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "BREAKING: Griz hire veteran special teams coach Mark Tommerdahl",
+      "url": "https://skylinesportsmt.com/breaking-griz-to-hire-veteran-special-teams-coach-mark-tommerdahl/",
+      "date": "Dec. 31, 2026",
+      "published_at": "2026-12-31T20:18:26+00:00",
+      "description": "BREAKING: Griz hire veteran special teams coach Mark Tommerdahl",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/12/HEADSHOT_TOMMERDAHL_MARK-09888.jpg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/12/HEADSHOT_TOMMERDAHL_MARK-09888.jpg"
+    },
     {
       "title": "Montana names Mark Tommerdahl Special Teams Coordinator",
       "url": "https://gogriz.com/news/2026/12/31/football-montana-names-mark-tommerdahl-special-teams-coordinator",
@@ -41,6 +86,21 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/31/Petrino_WEB.png"
+    },
+    {
+      "title": "BREAKING: Griz hire Kalispell native Jason Petrino as defensive coordinator",
+      "url": "https://skylinesportsmt.com/breaking-griz-to-hire-kalispell-native-jason-petrino-as-defensive-coordinator/",
+      "date": "Dec. 31, 2026",
+      "published_at": "2026-12-31T18:36:10+00:00",
+      "description": "BREAKING: Griz hire Kalispell native Jason Petrino as defensive coordinator",
+      "source": "Skyline Sports",
+      "badge": "GRIZ NEWS",
+      "short": "GRIZ N",
+      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/12/jason-petrino-ndsu-spring-practice.jpg",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/12/jason-petrino-ndsu-spring-practice.jpg"
     },
     {
       "title": "Highly decorated defensive end Tyler King returning to Grizzlies in 2027",
@@ -1451,66 +1511,6 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/bc/fbc81376-5551-49c7-94cd-d03f4d043a83/6b10a321f2a73.preview.jpg?crop=1761%2C925%2C2%2C86&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Montana’s Bobby Kennedy & Keaton Johnson on the Griz 2027 signing class",
-      "url": "https://skylinesportsmt.com/montanas-bobby-kennedy-keaton-johnson-on-the-griz-2027-signing-class/",
-      "date": "Dec. 2, 2026",
-      "published_at": "2026-12-02T23:33:00+00:00",
-      "description": "December 2, 2026 Montana’s Bobby Kennedy & Keaton Johnson on the Griz 2027 signing class Montana head coach Bobby Kennedy and director of recruiting Keaton Johnson break down the Griz’s 27-man 2027 signing class, the…",
-      "source": "Skyline Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://skylinesportsmt.com/wp-content/uploads/2026/10/Bobby-Kennedy-walks-the-Griz-sideline-Brooks-Nuanez.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/10/Bobby-Kennedy-walks-the-Griz-sideline-Brooks-Nuanez.jpg"
-    },
-    {
-      "title": "Griz add 27 on first day of early signing period",
-      "url": "https://gogriz.com/news/2026/12/2/football-griz-add-27-on-first-day-of-early-signing-period",
-      "date": "Dec. 2, 2026",
-      "published_at": "2026-12-02T22:09:00+00:00",
-      "description": "MISSOULA - When Bobby Kennedy became Montana's 38th head coach in February, he didn't mince words. The state of Montana was going to be his top priority when it came to recruiting future Grizzlies.",
-      "source": "GoGriz",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/1/Signing_Day_Generic.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://gogriz.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/1/Signing_Day_Generic.jpg"
-    },
-    {
-      "title": "Montana Grizzly men's club rugby team headed to Division III nationals",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-grizzly-mens-club-rugby-team-headed-to-division-iii-nationals/article_f2a6304a-0462-4c48-a127-d44beb2da83b.html",
-      "date": "Dec. 2, 2026",
-      "published_at": "2026-12-02T21:30:00+00:00",
-      "description": "Montana Grizzly men's club rugby team headed to Division III nationals",
-      "source": "406 MT Sports",
-      "badge": "GRIZ NEWS",
-      "short": "GRIZ N",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/2a/f2a6304a-0462-4c48-a127-d44beb2da83b/6b10876d42aa0.preview.webp?crop=640%2C336%2C46%2C31",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/2a/f2a6304a-0462-4c48-a127-d44beb2da83b/6b10876d42aa0.preview.webp?crop=640%2C336%2C46%2C31"
-    },
-    {
-      "title": "Class of 2027: Montana Grizzlies recruiting",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/montana-griz-football-recruiting-2025/collection_093b7f90-7556-476d-9d95-3ce075f84e43.html",
-      "date": "Dec. 2, 2026",
-      "published_at": "2026-12-02T15:00:00+00:00",
-      "description": "Class of 2027: Montana Grizzlies recruiting",
-      "source": "406 MT Sports",
-      "badge": "RECRUITING",
-      "short": "RECRUI",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/0/93/093b7f90-7556-476d-9d95-3ce075f84e43/6b10bce3425ba.preview.jpg?crop=1765%2C927%2C0%2C126&resize=1200%2C631&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/0/93/093b7f90-7556-476d-9d95-3ce075f84e43/6b10bce3425ba.preview.jpg?crop=1765%2C927%2C0%2C126&resize=1200%2C631&order=crop%2Cresize"
     }
   ]
 }
