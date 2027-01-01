@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:59:00.964956+00:00",
+  "updated": "2027-01-01T10:42:00.536622+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -116,6 +116,21 @@
       "youtube_id": "",
       "video_url": "",
       "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/5/09/509fcd1c-7c08-44b5-9e82-5d7ab2cd77ee/6b3603c186cb7.preview.jpg?crop=1761%2C925%2C0%2C32&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "Kalispell native Jason Petrino named Griz D-coordinator",
+      "url": "https://dailyinterlake.com/news/2026/dec/31/kalispell-native-jason-petrino-named-griz-d-coordinator/",
+      "date": "Dec. 31, 2026",
+      "published_at": "2026-12-31T07:40:00+00:00",
+      "description": "Updated 7 hours, 28 minutes ago Kalispell native Jason Petrino named Griz D-coordinator Montana Grizzlies coach Bobby Kennedy found his next defensive and special teams coordinators, both of them veteran coaches and one of them with deep Mo",
+      "source": "Daily Inter Lake",
+      "badge": "HONOR",
+      "short": "HONOR",
+      "image": "https://hagadone.media.clients.ellingtoncms.com/static-4/dailyinterlake/images/default-social.jpg?v=2",
+      "is_video": false,
+      "youtube_id": "",
+      "video_url": "",
+      "video_thumbnail": "https://hagadone.media.clients.ellingtoncms.com/static-4/dailyinterlake/images/default-social.jpg?v=2"
     },
     {
       "title": "Cussin’ & Discussin’ LIVE at Draught Works – Former Griz defensive tackle Craig Mettler",
@@ -1496,21 +1511,6 @@
       "youtube_id": "",
       "video_url": "https://skylinesportsmt.com/griz-signing-day-capsules-on-all-27-signees-in-bobby-kennedys-first-montana-class/",
       "video_thumbnail": "https://skylinesportsmt.com/wp-content/uploads/2026/11/Bobby-Kennedy-celebrates-a-penalty-on-The-Cats.jpeg"
-    },
-    {
-      "title": "Grizzlies add 27 football recruits in Class of 2027 early signing period",
-      "url": "https://406mtsports.com/college/big-sky-conference/university-of-montana/grizzlies-add-27-football-recruits-in-class-of-2027-early-signing-period/article_fbc81376-5551-49c7-94cd-d03f4d043a83.html",
-      "date": "Dec. 2, 2026",
-      "published_at": "2026-12-02T23:45:00+00:00",
-      "description": "Grizzlies add 27 football recruits in Class of 2027 early signing period",
-      "source": "406 MT Sports",
-      "badge": "RECRUITING",
-      "short": "RECRUI",
-      "image": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/bc/fbc81376-5551-49c7-94cd-d03f4d043a83/6b10a321f2a73.preview.jpg?crop=1761%2C925%2C2%2C86&resize=1200%2C630&order=crop%2Cresize",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://bloximages.chicago2.vip.townnews.com/406mtsports.com/content/tncms/assets/v3/editorial/f/bc/fbc81376-5551-49c7-94cd-d03f4d043a83/6b10a321f2a73.preview.jpg?crop=1761%2C925%2C2%2C86&resize=1200%2C630&order=crop%2Cresize"
     }
   ]
 }
