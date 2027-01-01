@@ -1,6 +1,19 @@
 {
-  "updated": "2027-01-01T03:01:23.538620+00:00",
+  "updated": "2027-01-01T10:57:59.868651+00:00",
   "posts": [
+    {
+      "title": "Brooks Davis on Montana: \"Learned to love the grind\"",
+      "url": "https://www.youtube.com/watch?v=2qrSWGqews4",
+      "image": "https://i.ytimg.com/vi/2qrSWGqews4/mqdefault.jpg",
+      "source": "Skyline Sports YouTube",
+      "type": "YOUTUBE",
+      "video": true,
+      "description": "Verified Montana/Big Sky video from Skyline Sports.",
+      "date": "Jan. 1, 2027",
+      "platform": "youtube",
+      "youtube_id": "2qrSWGqews4",
+      "published_at": "2027-01-01T00:00:00+00:00"
+    },
     {
       "title": "Colter Nuanez: Trent Greene is coming back to Montana State",
       "url": "https://www.youtube.com/watch?v=BLUPB_szqHk",
