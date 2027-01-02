@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:40:05.992347+00:00",
+  "updated": "2027-01-02T06:21:08.813868+00:00",
   "source": "Automatically refreshed from official/public sources.",
   "team": {
     "record": "0-0",
@@ -366,7 +366,7 @@
         "second": "—"
       }
     ],
-    "checked_at": "2027-01-01T23:40:30.744582+00:00"
+    "checked_at": "2027-01-02T06:21:25.022837+00:00"
   },
   "resources": [
     {
@@ -2935,7 +2935,7 @@
       "pending": []
     },
     "source": "Official GoGriz 2026 cumulative statistics",
-    "source_checked_at": "2027-01-01T23:40:13.806034+00:00",
+    "source_checked_at": "2027-01-02T06:21:14.062419+00:00",
     "team_summary": [
       {
         "value": "0–0",
@@ -28127,6 +28127,6 @@
       "news": "https://www.google.com/search?q=Weber%20State%20football/news"
     },
     "source": "ESPN team feed / official opponent athletics site",
-    "updated": "2027-01-01T23:40:13.806132+00:00"
+    "updated": "2027-01-02T06:21:14.062487+00:00"
   }
 }
