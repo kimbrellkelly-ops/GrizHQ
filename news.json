@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:31:47.125114+00:00",
+  "updated": "2027-01-02T00:09:46.009792+00:00",
   "source": "Automated Griz HQ news hub",
   "story_count": 100,
   "sources": [
@@ -187,10 +187,10 @@
       "badge": "RECRUITING",
       "short": "RECRUI",
       "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_424,w_5125,h_2882/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/inside_the_wildcats/01mb46nmcw2m3h5za6ff.jpg",
-      "is_video": false,
-      "youtube_id": "",
-      "video_url": "",
-      "video_thumbnail": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_424,w_5125,h_2882/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/inside_the_wildcats/01mb46nmcw2m3h5za6ff.jpg"
+      "is_video": true,
+      "youtube_id": "G6FuWd4wNd8",
+      "video_url": "https://www.youtube.com/watch?v=G6FuWd4wNd8",
+      "video_thumbnail": "https://i.ytimg.com/vi/G6FuWd4wNd8/hqdefault.jpg"
     },
     {
       "title": "Montana Football Names Brock Sunderland Associate AD and General Manager",
